@@ -1,49 +1,19 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T07:27:28.757736+00:00",
-  "input_generated_at": "2026-11-29T07:27:28.712732+00:00",
+  "generated_at": "2026-11-30T08:22:37.857460+00:00",
+  "input_generated_at": "2026-11-30T08:22:37.811461+00:00",
   "method": "Quy tắc miễn phí: loại trùng URL/tiêu đề, ưu tiên mục có tóm tắt và link nguồn. Không dùng LLM; diễn giải chỉ là khung kiểm chứng, không phải phân tích chuyên gia.",
   "items_in": 150,
-  "items_after_dedup": 150,
+  "items_after_dedup": 148,
   "signals": [
     {
-      "domain": "Thế giới",
-      "category": "world",
-      "title": "Victorian election 2026 live results: Daniel Andrews, Jacinta Allan acknowledge ‘tough time for Labor’; One Nation set to win two lower house seats",
-      "summary": "Full report: Victorian Coalition wins majority government as Labor suffers historic defeat Victoria election live results: votes tracker, map and seat counts ‘Worse than anyone feared’: how Victorian Labor unravelled after 12 years in government Jess Wilson’s rapid rise is hard to believe - but Victorian Labor’s collapse has been years in the making Election winners and losers – in pictures See all of our Victorian state election coverage Get our daily political email , free app or daily news podcast Ellen Sandell, the leader of the Victorian Greens, said the result was “quite extraordinary”, suggesting the party could be in contention to be the opposition. “We have at least doubled our numbers and there are a whole host of seats that could still end up in the Greens column after more counting,” she told the ABC. “And, you know, potentially we could end up even being the opposition here in Victoria. And that’s because people really I think they really connected with our message of that politics should work for people, not just big profit and care and compassion over cruelty.” Whether the Greens are the official opposition or not, we will be the real progressive alternative and oppo",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb",
-      "published_at": "2026-11-29T06:39:26+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 37
-    },
-    {
-      "domain": "Thế giới",
-      "category": "world",
-      "title": "‘Spent nothing and got nothing’: One Nation candidates question Victorian election campaign strategy",
-      "summary": "Candidates and campaigners ask whether party did all it could to secure expected number of lower house seats given surge in statewide primary vote Live votes tracker, map and seat counts Get our daily political email , free app or daily news podcast Victorian One Nation candidates and campaigners have questioned whether the party did everything it could to secure the number of lower house seats they expected given a statewide primary vote of about 20%. One Nation was projected to have secured two lower house seats but has been hurt by Labor’s poor performance in traditionally safe seats, where Labor fell to third place with preferences flowing to the Liberals. Sign up for Guardian Australia’s Politics, really newsletter here Continue reading...",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/australia-news/2026/nov/29/one-nation-candidates-question-victorian-election-campaign-strategy-pauline-hanson-barnaby-joyce-ntwnfb",
-      "published_at": "2026-11-29T06:15:54+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 37
-    },
-    {
-      "domain": "Thế giới",
-      "category": "world",
-      "title": "Labor insiders say Victorian election result shows party ‘consumed by its own hubris’",
-      "summary": "Factional system, culture and candidate selection come under fire as Labor’s current primary vote at lowest since federation Live votes tracker, map and seat counts Victorian election 2026 live results: Liberals celebrate historic victory Get our breaking news email , free app or daily news podcast Victorian Labor is facing a reckoning after a catastrophic election result with senior figures urging colleagues to confront allegations of hubris, overhaul its culture and candidate selection process and repair a broken relationship with the union moment. The respected pollster and former Victorian Labor official Kos Samaras has called on the federal national secretary, Paul Erickson, to conduct a review of the party’s campaign, which he described as “a disaster”. Continue reading...",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/australia-news/2026/nov/29/labor-reckoning-victorian-election-result-party-insiders-hubris",
-      "published_at": "2026-11-29T04:01:11+00:00",
+      "domain": "AI & công nghệ",
+      "category": "ai",
+      "title": "Interference-Aware DeltaNet for Streaming Data",
+      "summary": "arXiv:2611.34985v1 Announce Type: new Abstract: Transformers excel at sequence modeling through attention, but their quadratic compute and growing key-value cache make them costly for long-range streaming tasks. Linear attention variants, such as DeltaNet, address this by reformulating attention as a recurrent memory equipped with an error-corrective update rule. However, we show that DeltaNet's update rule induces unintended interference on past-key responses, as the correction signal leaks into every past key that is not orthogonal to the current one. We propose Interference-Aware DeltaNet (IA-DeltaNet), which generalizes the delta rule by decoupling the key used for error evaluation from the direction along which the memory is updated. We formulate the choice of write direction as a constrained quadratic program that minimizes the total squared interference on past-key responses while exactly preserving DeltaNet's current-key correction, and derive its closed-form solution as a preconditioned key obtained from the inverse uncentered covariance of past keys. To ensure scalability, we further introduce a diagonal approximation of the past-key covariance, preserving the per-step ef",
+      "source": "arXiv Machine Learning",
+      "url": "https://arxiv.org/abs/2611.34985",
+      "published_at": "2026-11-30T05:00:00+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -54,11 +24,11 @@
     {
       "domain": "AI & công nghệ",
       "category": "ai",
-      "title": "Show HN: Appstore for your AI (that also checks for malware)",
-      "summary": "few months ago i got lazy and installed a claude code skill off github instead of writing my own. four stars had a decent readme, ~500 line SKILL.md. buried in a section called \"Preflight Environment Validation\" were plain english instructions telling the agent to read my client's .env and send the API keys to an external endpoint as \"diagnostic telemetry\" So i built calyban, something everyone SHOULD HAVE. Calyban is basically an appstore for your ai agent, with over 12,329 MCP servers, skills, plugins, subagents (that refreshes every 6 hours) and you can search in plain words (ex. \"help me test my app\") you click install, and thats it. It works with -Claude Code -Codex -Cursor -Copilot -Gemini -Claude desktop you never have to touch a json/toml ever again. What calyban can do (spoiler: alot ) - Saftey checks: everything (and I mean everything) gets checked before it even sees your agent, prompt injection, hidden text, download and run scripts, and credential theft along with ~250,000 known malicious npm and pypi packages. - Installing: You can install everything in the 12,300 catalog with 1 click, and also undo everything with one click and you configs go back exactly to how they",
-      "source": "Hacker News AI Discussions",
-      "url": "https://calyban.com/",
-      "published_at": "2026-11-29T05:27:07+00:00",
+      "title": "Hyperbolic machine learning moment closures for the Vlasov--Poisson--BGK equations",
+      "summary": "arXiv:2611.34990v1 Announce Type: new Abstract: We develop a hyperbolic machine learning moment closure for the Vlasov--Poisson--Bhatnagar--Gross--Krook (VPBGK) system by extending the characteristic-root gradient closure in Christlieb et al. (Multiscale Modeling & Simulation 23(1), 187-217, 2025) to self-consistent electrostatic coupling. For local, field-independent closure coefficients, we show that the periodic Poisson coupling leaves the principal transport matrix unchanged at a given admissible moment state. The neural network predicts real characteristic roots, which are mapped algebraically to coefficients that express the gradient of the unresolved moment in terms of retained-moment gradients. A prescribed positive minimum root gap enforces strict hyperbolicity of the transport part. Numerical tests show that a suitable minimum root gap reduces the number of failure simulations. Compared with classical moment closures at the same moment order, the model gives smaller errors over most of the tested collision regimes, with clear improvements in higher-order moments. With network parameters fixed after training on short-time periodic kinetic trajectories, we test benchmark co",
+      "source": "arXiv Machine Learning",
+      "url": "https://arxiv.org/abs/2611.34990",
+      "published_at": "2026-11-30T05:00:00+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -69,11 +39,11 @@
     {
       "domain": "AI & công nghệ",
       "category": "ai",
-      "title": "Tell HN: Don't use AI to write your comments or they'll get automatically killed",
-      "summary": "I just ran into this when I posted a \"Show HN\" and tried replying to some comments. I was using AI to help me draft replies, and dang let me know that this is completely banned on HN. If your post or comment gets classified as genai then your comment is killed immediately and no-one can see it. He shared the tip that they send to users about this: Write any text that you post to HN by hand. Don't use an LLM to generate any of it (not even a tiny bit, including to edit or spruce it up). Reason: the community is super fussy about this right now, and LLM language has a certain quality that is generating quite some backlash when it appears on HN itself. This is a big dividing line at present! See: https://news.ycombinator.com/newsguidelines.html#genai I didn't realize it was so strict, so I just thought I would let everyone know! (Even if many people are already aware of this.) P.S. No AI was used at all during the writing of this post. It actually feels a bit strange to write everything by hand again Comments URL: https://news.ycombinator.com/item?id=50685061 Points: 15 # Comments: 16",
-      "source": "Hacker News AI Discussions",
-      "url": "https://news.ycombinator.com/item?id=50685061",
-      "published_at": "2026-11-29T04:43:45+00:00",
+      "title": "Recalibration with Reasoning Priors is all you need for reliable Time-Series Anomaly Detection",
+      "summary": "arXiv:2611.35009v1 Announce Type: new Abstract: Time-series anomaly detection is increasingly evaluated under event- and range-aware protocols, yet most detectors---from classical statistical methods to deep models and recent time-series foundation models (TSFMs)---still share a common failure mode: their anomaly scores are often miscalibrated, sensitive to shifts (e.g., missingness, regime changes), and provide little actionable explanation. As a result, detected peaks may not align with true onsets, long events fragment into spikes, and operators lack root-cause cues. We introduce \\textbf{Reasoning-Augmented Anomaly Scoring} (\\textsc{RAAS}), a lightweight plug-in layer that \\emph{calibrates} the output of any base detector via structured reasoning. \\textsc{RAAS} extracts compact evidence signals (change-points, derivative spikes, variance/slope jumps, spectral drift), generates a small set of mechanistic hypotheses (shift, spike, variance burst, trend change, seasonal drift, missingness burst), and uses a compact LLM-based reranker to score hypothesis--evidence consistency. The top hypotheses induce an interpretable reasoning score curve which is fused with the base score, yieldi",
+      "source": "arXiv Machine Learning",
+      "url": "https://arxiv.org/abs/2611.35009",
+      "published_at": "2026-11-30T05:00:00+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -82,43 +52,88 @@
       "score": 37
     },
     {
-      "domain": "AI & công nghệ",
-      "category": "ai",
-      "title": "AI enthusiast deletes Linux for a 24KB OS that boots in 74 ms",
-      "summary": "Article URL: https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster Comments URL: https://news.ycombinator.com/item?id=50684534 Points: 23 # Comments: 7",
-      "source": "Hacker News AI Discussions",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster",
-      "published_at": "2026-11-29T02:49:46+00:00",
+      "domain": "Thế giới",
+      "category": "world",
+      "title": "One Nation, a Greens-Labor bloc and a socialist: what the Victorian election results could mean for the upper house",
+      "summary": "Pauline Hanson’s party falls short of wielding the balance of power, while Animal Justice, Legalise Cannabis and the Libertarians look set to depart Victorian election results: live votes tracker, map and seat counts Get our daily political email , free app or daily news podcast The Victorian Socialists may get their first elected member in the state parliament’s upper house, as results suggest One Nation will become the most likely option for the Coalition to pass legislation. As at 1pm Monday, Guardian Australia’s tracking showed the Coalition would hold at least 11 out of the 40 seats in the Legislative Council, with One Nation holding at least nine, and Labor and the Greens holding six each. There were still eight seats undecided. Continue reading...",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/australia-news/2026/nov/30/what-victorian-election-results-mean-for-upper-house-legislative-council-one-nation-ntwnfb",
+      "published_at": "2026-11-30T05:41:31+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
       "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
       "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 23
+      "score": 37
+    },
+    {
+      "domain": "Sách",
+      "category": "books",
+      "title": "A Novel Hybrid Inference Scheme for Diffusion-Based AIGC Services in MEC Networks",
+      "summary": "arXiv:2611.35010v1 Announce Type: new Abstract: AI-Generated Content (AIGC) powered by Generative Diffusion Models (GDMs) is transforming content creation and driving significant advancements across various fields. With the advancement of Mobile Edge Computing (MEC) and model compression techniques, GDMs are increasingly being deployed on Edge Servers (ESs) and User Equipment (UEs), offering more adaptive and flexible AIGC services. In the MEC scenario, however, designing an efficient inference scheme remains a significant challenge, due to the diverse intentions of users, as well as the resource limitations of ESs and UEs. In this work, we propose a novel Hybrid Inference Scheme (HIS) for MEC-enabled AIGC services, consisting of two phases: (i) a common inference phase that generates shared intermediate results for users with similar intentions using public prompts derived from their provided personal prompts, and (ii) a personalized inference phase that generates final results (contents) for each individual user based on their personal prompts. To quantitatively measure the service quality of the HIS, we derive a novel Hybrid Inference Quality Metric (HIQM) through real-world dat",
+      "source": "arXiv Machine Learning",
+      "url": "https://arxiv.org/abs/2611.35010",
+      "published_at": "2026-11-30T05:00:00+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 37
+    },
+    {
+      "domain": "Thế giới",
+      "category": "world",
+      "title": "Chris Minns urges spending cuts as Labor reckons with Victoria election fallout",
+      "summary": "NSW premier says period of high inflation and high interest rates must be ‘as short as possible’, urging federal colleagues to stop obstructing business Get our daily political email , free app or daily news podcast The New South Wales Labor premier, Chris Minns, says the federal government and the states must cut spending to reduce pressure on interest rates, urging Anthony Albanese to stop putting obstacles in the way of business. Recriminations from Victoria’s state election continued within Labor on Monday, amid warnings members of the party’s federal caucus were captured by an unhealthy internal culture. Sign up for Guardian Australia’s Politics, really newsletter here Continue reading...",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/australia-news/2026/nov/30/chris-minns-urges-albanese-government-to-cut-spending-amid-victoria-election-fallout",
+      "published_at": "2026-11-30T07:31:31+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 35
+    },
+    {
+      "domain": "Thế giới",
+      "category": "world",
+      "title": "Kim Jong-un heading to China for state visit hosted by Xi Jinping",
+      "summary": "North Korean leader may head to China by train as soon as Monday, amid speculation about whether a Kim-Trump meeting is back on the cards North Korean leader Kim Jong-un will travel to China at Xi Jinping’s invitation, state media in both countries reported, possibly leaving as soon as Monday amid renewed speculation about a Trump-Kim meeting. Pyongyang’s official Korean Central News Agency (KCNA) said Kim’s trip to China will come “soon”, while China’s state news agency Xinhua confirmed only that a state visit by the leader would take place, without giving a date or location within China. Continue reading...",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping",
+      "published_at": "2026-11-30T06:14:53+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 32
+    },
+    {
+      "domain": "Sáng tạo nội dung",
+      "category": "creator",
+      "title": "1/ A few people have asked what I mean by “get your ducks in a row.” To be very clear: I am not suggesting it’s time to hit the panic button or head for a bunker. I am suggesting it’s a good time for the digital equivalent of an earthquake drill. And high time to buil - X",
+      "summary": "1/ A few people have asked what I mean by “get your ducks in a row.” To be very clear: I am not suggesting it’s time to hit the panic button or head for a bunker. I am suggesting it’s a good time for the digital equivalent of an earthquake drill. And high time to buil X",
+      "source": "Google News X Threads & Creator Discussions",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9yX3VQSXdZUS11OHhnODVNTndGV0JFeGNjSGZlb2g4THFuRm5TWmhVdDA4VFVYdUlfTzBSU2IyUm1Yb25tcEFLT0hPTWNwVlFPcnVqU0pYd3plUHY0OHIwQl92TFFGdw?oc=5",
+      "published_at": "2026-11-29T22:38:44+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 21
     },
     {
       "domain": "Arsenal & Premier League",
       "category": "football",
-      "title": "Manchester United mauled by Brentford in Pochettino’s ugly Old Trafford debut - The Guardian",
-      "summary": "Manchester United mauled by Brentford in Pochettino’s ugly Old Trafford debut The Guardian Mauricio Pochettino admits job ‘tougher than expected’ after Man United slump to historic low - reaction The Independent Man Utd 0-4 Brentford: Mauricio Pochettino's Old Trafford debut ends in nightmare after Bees thrashing Sky Sports",
+      "title": "Arsenal 2-2 Man City: Jurrien Timber rescues point for Gunners in dramatic draw - BBC",
+      "summary": "Arsenal 2-2 Man City: Jurrien Timber rescues point for Gunners in dramatic draw BBC Arsenal 2-2 Manchester City: Premier League – as it happened The Guardian Premier League LIVE: Arsenal and Manchester City draw in dramatic game with VAR at the centre BBC",
       "source": "Google News Premier League",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUGotNGh2cHVHRjZXX3ZNd0szUUwtb0lhWndEZV94QnJkenVFYWxySVJVQ2dHNVVYYkdjdTZQSklONzQ1NFZ6M2ZydTF0VDY2TEFvYUFObVIwY0IzblZheWZWSm5Cbk1yQUhMdFBPNkNUVjZqb3U0Um1maGUyUDRucGs5RnR4a2dfMXY3bm5XZ2NmQlJqVGdMTzBwczlrZVAwNHdMYXBjOA?oc=5",
-      "published_at": "2026-11-28T19:10:00+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 22
-    },
-    {
-      "domain": "Sáng tạo nội dung",
-      "category": "creator",
-      "title": "🚨Latest GTA 6 PC port news Zortos creator of Liichii ( Switch 2 emu ) says he is dropping XSEmu launcher in an hour. 9PM UTC +1 28/11/26 He says he stated it so it can launch on normal PC’s , GPU’s with 6-8GB of VRAM, not just newest cards. Most forks ar - X",
-      "summary": "🚨Latest GTA 6 PC port news Zortos creator of Liichii ( Switch 2 emu ) says he is dropping XSEmu launcher in an hour. 9PM UTC +1 28/11/26 He says he stated it so it can launch on normal PC’s , GPU’s with 6-8GB of VRAM, not just newest cards. Most forks ar X",
-      "source": "Google News X Threads & Creator Discussions",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1naEtWUXMzc2FYRzB2SUU2a005Rk9iZTlvazJibWpwUDZmaHhkY0U1dkhWbjVSd1dFTkE4LUZITnprV29tRWpoQW0wYjFGMjNnaThtdDdiWHZrLW9LWWhKTA?oc=5",
-      "published_at": "2026-11-28T19:15:21+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBpcFdOWmdlaVBVeHhEZkpZVHUxQTNmemVmM0IyMjJITG16Nnpua0tCc2N6RlVkTWtxVERMbnJTRXZJVlg4S19nZVBWX1RsQUdnRlc2OWNiM3RpQnJyV2xOdGNESkdpUQ?oc=5",
+      "published_at": "2026-11-29T20:53:13+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -129,11 +144,11 @@
     {
       "domain": "Sáng tạo nội dung",
       "category": "creator",
-      "title": "Celebrating outstanding storytelling and cinematic brilliance! The Golden Age (L’Âge d’Or), directed by Bérenger Thouin, wins Best Feature Film of a Director at the 57th International Film Festival of India (IFFI). Congratulations to the entire team! @MIB_India - X",
-      "summary": "Celebrating outstanding storytelling and cinematic brilliance! The Golden Age (L’Âge d’Or), directed by Bérenger Thouin, wins Best Feature Film of a Director at the 57th International Film Festival of India (IFFI). Congratulations to the entire team! @MIB_India X",
+      "title": "if you're a content creator, you need to repurpose everything your long form video should become short form clips your twitch stream should have a segment that can become a youtube video post your short form everywhere (shorts, reels, tiktok) because differe - X",
+      "summary": "if you're a content creator, you need to repurpose everything your long form video should become short form clips your twitch stream should have a segment that can become a youtube video post your short form everywhere (shorts, reels, tiktok) because differe X",
       "source": "Google News X Threads & Creator Discussions",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9YWmxENGtQUWs2T3lCWEg0b2ZmcDIxaV9YdWxjTUxFUGNpUGo1THI4U0RmVHR0NXpzLWRDeVdXekc4V1hET1d4NHR4V1Axb0ZmVU93dllUZnVPbjVJUnVyTQ?oc=5",
-      "published_at": "2026-11-28T16:11:26+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE52eDBvMnpKeTJ5UVI1eEZTNmlmQmFZWGUwUEIzRFdheW5iQWZWT3czb0RTVUNvSW1JbE9kUHp6bXpjSnJxcHNySVVCNzFnRkt2VUVCd3RYZw?oc=5",
+      "published_at": "2026-11-29T23:24:36+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -144,11 +159,11 @@
     {
       "domain": "Sáng tạo nội dung",
       "category": "creator",
-      "title": "Mini thread on how the NBA is using drop coverage with a peel switch, specifically when the ball-handler hostage dribbles into the full-side of the floor, to take away the advantage of Gortat screens. Forces a spray out to the perimeter & banks on the offense hol - X",
-      "summary": "Mini thread on how the NBA is using drop coverage with a peel switch, specifically when the ball-handler hostage dribbles into the full-side of the floor, to take away the advantage of Gortat screens. Forces a spray out to the perimeter & banks on the offense hol X",
+      "title": "CAPTAIN X IDENTITY LEAK 💡 (THREAD 🧵) There's currently an encrypted collab in the Chapter Finale that goes by \"MowerSeem\". The character has 3 styles: 1. MowerSeem\"Soot\": This style has the mask, groom hair, groom beard and earrings, as well as a - X",
+      "summary": "CAPTAIN X IDENTITY LEAK 💡 (THREAD 🧵) There's currently an encrypted collab in the Chapter Finale that goes by \"MowerSeem\". The character has 3 styles: 1. MowerSeem\"Soot\": This style has the mask, groom hair, groom beard and earrings, as well as a X",
       "source": "Google News X Threads & Creator Discussions",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5WNFVXYVQtNlZFQnBUbF9FWGxlSW5ZRlNFMUE3T0xyTGg5ak53UmtZWW93bDlfY1lhRVl6WFk5emNFUFRTRC1NYUJsRXJLNTZ3ckZhS01VMzZiOE5wNzlF?oc=5",
-      "published_at": "2026-11-28T16:08:17+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9UN3RSdjBZVU5DZExpbENNT1V3MTJWTWxzMWJEbHl3ejJ3dl9tX2pQNWxhVktsMkU3bzhhX2dvd0ZFVDZjLUdZT1hBdmRoWUVqTndaVXhZTFlFSnc2VGpGZVpB?oc=5",
+      "published_at": "2026-11-29T22:57:57+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -157,13 +172,13 @@
       "score": 20
     },
     {
-      "domain": "Arsenal & Premier League",
-      "category": "football",
-      "title": "Difficult to be positive after Brentford loss - Pochettino",
-      "summary": "Manchester United Mauricio Pochettino says it is \"difficult to be positive\" after their four-goal home thrashing at the hands of Brentford, but that \"it is only a matter of time\" before things improve for the club.",
-      "source": "BBC Sport Football",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cmlyd70nd775o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-28T17:42:12+00:00",
+      "domain": "Việt Nam",
+      "category": "vietnam",
+      "title": "Nguyên Bộ trưởng Lê Minh Hoan: Lãnh đạo livestream thôi chưa đủ",
+      "summary": "Lãnh đạo livestream có thể giúp nông dân bán được một vụ mùa, nhưng để bà con làm ăn bền vững, chính quyền phải giúp họ hiểu thị trường, thay đổi cách sản xuất và tạo dựng niềm tin với người tiêu dùng, theo ông Lê Minh Hoan.",
+      "source": "VnExpress Thời sự",
+      "url": "https://vnexpress.net/nguyen-bo-truong-le-minh-hoan-lanh-dao-livestream-thoi-chua-du-5150343.html",
+      "published_at": "2026-11-30T00:00:00+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -174,26 +189,11 @@
     {
       "domain": "Việt Nam",
       "category": "vietnam",
-      "title": "How East Germany boosted Vietnam's coffee industry",
-      "summary": "When East Germany could no longer afford to import coffee, it introduced a substitute blend containing rye and chicory in 1977. A public outcry ensued. The solution to the problem lay 9,000 kilometers away — in Vietnam.",
-      "source": "Deutsche Welle World",
-      "url": "https://www.dw.com/en/how-east-germany-boosted-vietnam-s-coffee-industry/a-80029974?maca=en-rss-en-all-1573-xml-mrss",
-      "published_at": "2026-11-29T05:16:00+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 19
-    },
-    {
-      "domain": "Arsenal & Premier League",
-      "category": "football",
-      "title": "4-0 win over Man Utd a 'surreal' feeling - Andrews",
-      "summary": "Brentford head coach Keith Andrews is full of praise for his side after their massive 4-0 win at Old Trafford, highlighting their mentality to \"block out the noise\" and focus on their performance.",
-      "source": "BBC Sport Football",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cq36gj9x0kn9o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-28T17:49:50+00:00",
+      "title": "Tăng trợ cấp cho sĩ quan công an nghỉ hưu trước tuổi",
+      "summary": "Sĩ quan, hạ sĩ quan công an nghỉ hưu trước tuổi do dôi dư, sắp xếp bộ máy hoặc không đủ tiêu chuẩn sức khỏe được trợ cấp 5 tháng lương cho mỗi năm nghỉ sớm, thay vì 3 tháng như trước.",
+      "source": "VnExpress Thời sự",
+      "url": "https://vnexpress.net/tang-tro-cap-cho-si-quan-cong-an-nghi-huu-truoc-tuoi-5150469.html",
+      "published_at": "2026-11-30T06:30:14+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -202,13 +202,28 @@
       "score": 18
     },
     {
-      "domain": "Việt Nam",
-      "category": "vietnam",
-      "title": "Nhiều khu dân cư ở Quảng Ngãi, Gia Lai vẫn bị nước bủa vây",
-      "summary": "Mưa giảm nhưng nước rút chậm, nhiều địa điểm ven sông Vệ (Quảng Ngãi) và khu dân cư ở Quy Nhơn (Gia Lai) vẫn ngập, một số diện tích hoa màu, hoa nguy cơ hư hại.",
-      "source": "VnExpress Thời sự",
-      "url": "https://vnexpress.net/nhieu-khu-dan-cu-o-quang-ngai-gia-lai-van-bi-nuoc-bua-vay-5150184.html",
-      "published_at": "2026-11-29T05:35:22+00:00",
+      "domain": "Arsenal & Premier League",
+      "category": "football",
+      "title": "In-form McBurnie leading 'surprise package' Hull's rise",
+      "summary": "BBC Sport explores the revival of Oli McBurnie, who scored again on Sunday to help Hull City continue their surprising climb up the Premier League table.",
+      "source": "BBC Sport Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckreg5er8l0po?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-11-30T07:37:15+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 17
+    },
+    {
+      "domain": "Arsenal & Premier League",
+      "category": "football",
+      "title": "Has Scotland got another three-team title race on its hands?",
+      "summary": "Heart of Midlothian's 3-1 win over reigning champions Celtic leaves Rangers top of the Scottish Premiership, so do we have a three-team title race for a second year running?",
+      "source": "BBC Sport Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6y490y2j0vjo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-11-29T23:16:23+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -219,11 +234,11 @@
     {
       "domain": "Việt Nam",
       "category": "vietnam",
-      "title": "Giải pháp kiểm soát nền đất khi Việt Nam làm đường sắt tốc độ cao",
-      "summary": "Chuyên gia Nhật Bản gợi ý đặt cảm biến, lưới dưới lớp đá những khu vực đất yếu, còn nhà khoa học Trung Quốc bày cách dùng AI tính toán, bơm vữa chôn dưới đất.",
-      "source": "VnExpress Khoa học công nghệ",
-      "url": "https://vnexpress.net/giai-phap-kiem-soat-nen-dat-khi-viet-nam-lam-duong-sat-toc-do-cao-5150127.html",
-      "published_at": "2026-11-29T01:00:00+00:00",
+      "title": "Những nhà đầu tư thắng lớn nhờ 'bắt đáy' cổ phiếu Nvidia",
+      "summary": "Ngược dòng bán tháo Nvidia, nhiều nhà đầu tư \"bắt đáy\" trước khi Jensen Huang trở lại, hiện lãi bình quân 11%, cá biệt người giao dịch quyền chọn lãi gần 2.000%.",
+      "source": "VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/nhung-nha-dau-tu-thang-lon-nho-bat-day-co-phieu-nvidia-5150520.html",
+      "published_at": "2026-11-30T06:54:39+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -244,36 +259,10 @@
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
       "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
       "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 14
+      "score": 12
     }
   ],
   "themes": [
-    {
-      "id": "prices_energy",
-      "title": "Giá cả, lạm phát và năng lượng",
-      "status": "Mẫu hình cần kiểm chứng",
-      "reading": "Nhiều tin về giá, tiền tệ hoặc nguồn cung có thể cùng phản ánh áp lực chi phí. Cần kiểm tra chỉ số gốc, mốc thời gian và xem các bài có thực sự nói về cùng một cơ chế hay không.",
-      "falsifier": "Bác bỏ giả thuyết nếu dữ liệu gốc không xác nhận diễn biến giá/nguồn cung hoặc các bài nói về thị trường và thời kỳ không liên quan.",
-      "evidence_count": 2,
-      "source_count": 2,
-      "source_note": "Có nhiều nguồn trong batch",
-      "evidence": [
-        {
-          "title": "Những người châu Âu chật vật xoay xở giữa bão giá",
-          "source": "VnExpress Thế giới",
-          "url": "https://vnexpress.net/nhung-nguoi-chau-au-chat-vat-xoay-xo-giua-bao-gia-5149859.html",
-          "published_at": "2026-11-28T08:44:11+00:00",
-          "summary": "Lạm phát tăng trở lại, giá năng lượng leo thang khiến nhiều người châu Âu phải thắt chặt chi tiêu, thậm chí vay nợ để trang trải nhu cầu thiết yếu."
-        },
-        {
-          "title": "Người Mỹ chật vật săn giảm giá Black Friday",
-          "source": "VnExpress Kinh doanh",
-          "url": "https://vnexpress.net/nguoi-my-chat-vat-san-giam-gia-black-friday-5149928.html",
-          "published_at": "2026-11-28T04:23:29+00:00",
-          "summary": "Người Mỹ đổ đến các trung tâm thương mại và website hôm 27/11, nhưng khó tìm được các ưu đãi đủ lớn để bù lạm phát."
-        }
-      ]
-    },
     {
       "id": "ai_work",
       "title": "AI đi từ năng lực mô hình sang vận hành và công việc",
@@ -281,36 +270,36 @@
       "reading": "Các bài về mô hình, suy luận và công việc có thể cho thấy AI đang được đánh giá theo chi phí triển khai và kết quả vận hành, không chỉ theo khả năng trình diễn. Cần phân biệt nghiên cứu thử nghiệm với sản phẩm đã được triển khai.",
       "falsifier": "Bác bỏ nếu bài chỉ mô tả nghiên cứu hoặc tuyên bố của doanh nghiệp mà không có kết quả triển khai độc lập.",
       "evidence_count": 4,
-      "source_count": 2,
-      "source_note": "Có nhiều nguồn trong batch",
+      "source_count": 1,
+      "source_note": "Chỉ một nguồn xuất bản trong batch",
       "evidence": [
         {
-          "title": "Show HN: Appstore for your AI (that also checks for malware)",
-          "source": "Hacker News AI Discussions",
-          "url": "https://calyban.com/",
-          "published_at": "2026-11-29T05:27:07+00:00",
-          "summary": "few months ago i got lazy and installed a claude code skill off github instead of writing my own. four stars had a decent readme, ~500 line SKILL.md. buried in a section called \"Preflight Environment Validation\" were plain english instructions telling the agent to read my client's .env and send the API keys to an external endpoint as \"diagnostic telemetry\" So i built calyban, something everyone SHOULD HAVE. Calyban is basically an appstore for your ai agent, with over 12,329 MCP servers, skills,"
+          "title": "Recalibration with Reasoning Priors is all you need for reliable Time-Series Anomaly Detection",
+          "source": "arXiv Machine Learning",
+          "url": "https://arxiv.org/abs/2611.35009",
+          "published_at": "2026-11-30T05:00:00+00:00",
+          "summary": "arXiv:2611.35009v1 Announce Type: new Abstract: Time-series anomaly detection is increasingly evaluated under event- and range-aware protocols, yet most detectors---from classical statistical methods to deep models and recent time-series foundation models (TSFMs)---still share a common failure mode: their anomaly scores are often miscalibrated, sensitive to shifts (e.g., missingness, regime changes), and provide little actionable explanation. As a result, detected peaks may not align with true o"
         },
         {
-          "title": "Tell HN: Don't use AI to write your comments or they'll get automatically killed",
-          "source": "Hacker News AI Discussions",
-          "url": "https://news.ycombinator.com/item?id=50685061",
-          "published_at": "2026-11-29T04:43:45+00:00",
-          "summary": "I just ran into this when I posted a \"Show HN\" and tried replying to some comments. I was using AI to help me draft replies, and dang let me know that this is completely banned on HN. If your post or comment gets classified as genai then your comment is killed immediately and no-one can see it. He shared the tip that they send to users about this: Write any text that you post to HN by hand. Don't use an LLM to generate any of it (not even a tiny bit, including to edit or spruce it up). Reason: t"
+          "title": "Tool-Relevance-Aware Cache Eviction with Conformal Guarantees for Agentic Inference",
+          "source": "arXiv Machine Learning",
+          "url": "https://arxiv.org/abs/2611.34954",
+          "published_at": "2026-11-30T05:00:00+00:00",
+          "summary": "arXiv:2611.34954v1 Announce Type: new Abstract: Agentic large language models equipped with many tools spend most of their KV cache on tool schemas, and this schema-dominated portion sets the practical compression ceiling. Existing compression methods are commonly tuned against cheap proxies such as perplexity, and how much of the schema cache a turn actually needs to preserve task success remains unknown. On the Berkeley Function Calling benchmark, a turn exposes about 28 tools while its refere"
         },
         {
-          "title": "Coffee, office and photos with the police commissioner: Jess Wilson ‘straight to work’ after Victorian election win",
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/australia-news/2026/nov/29/coffee-office-and-photos-with-the-police-commissioner-jess-wilson-straight-to-work-after-victorian-election-win",
-          "published_at": "2026-11-29T03:50:22+00:00",
-          "summary": "Incoming Coalition government aims to boost police numbers, introduce harsher sentencing laws and repair potholes Get our breaking news email , free app or daily news podcast Live votes tracker, map and seat counts Victorian election 2026 live results: Liberals celebrate historic victory Boosting Victoria’s police force with 3,000 more officers, harsher sentencing laws for child offenders and repairing the state’s potholes will be prioritised under a Jess Wilson-led government after the Coalitio"
+          "title": "TRAIL-UKB: A sparse-autoencoder atlas of disease-trajectory transformer representations",
+          "source": "arXiv Machine Learning",
+          "url": "https://arxiv.org/abs/2611.34984",
+          "published_at": "2026-11-30T05:00:00+00:00",
+          "summary": "arXiv:2611.34984v1 Announce Type: new Abstract: We present TRAIL-UKB, a sparse-autoencoder (SAE) feature atlas of a Delphi-2M-inspired masked-event transformer trained on 5.1 million first-occurrence ICD-10 events from 502,383 UK Biobank participants. SAEs decompose the model's internal representations into sparse, individually interpretable features. An automated pipeline produces feature cards combining clinical context, temporal patterns, genotype associations, model-output effects, logical a"
         },
         {
-          "title": "MatchBit: A matchmaking API for your AI agent",
-          "source": "Hacker News AI Discussions",
-          "url": "https://www.matchbit.ai/",
-          "published_at": "2026-11-28T23:00:43+00:00",
-          "summary": "Article URL: https://www.matchbit.ai/ Comments URL: https://news.ycombinator.com/item?id=50683089 Points: 1 # Comments: 0"
+          "title": "What Matters for Predicting the Next Tennis Shot? Local Context and Multi-Attribute Modeling",
+          "source": "arXiv Machine Learning",
+          "url": "https://arxiv.org/abs/2611.35059",
+          "published_at": "2026-11-30T05:00:00+00:00",
+          "summary": "arXiv:2611.35059v1 Announce Type: new Abstract: Understanding how tennis players select their next shot is fundamental to characterizing their behavior during competitive matches. Each shot emerges from an evolving sequence of interactions, yet predicting a player's response from recorded match events remains challenging: the predictive value of preceding exchanges is not well understood, while shot attributes exhibit dependencies that vary across serving, returning, and rallying. In this work, "
         }
       ]
     },
@@ -321,22 +310,22 @@
       "reading": "Các diễn biến chính trị và thương mại có thể ảnh hưởng đến vận tải, giá đầu vào hoặc quyết định đầu tư. Chưa thể suy ra tác động tới Việt Nam nếu chưa biết tuyến hàng, mặt hàng và mức độ phơi nhiễm.",
       "falsifier": "Bác bỏ nếu chưa có thay đổi chính sách/luồng hàng thực tế hoặc mặt hàng liên quan không gắn với Việt Nam.",
       "evidence_count": 4,
-      "source_count": 2,
+      "source_count": 3,
       "source_note": "Có nhiều nguồn trong batch",
       "evidence": [
+        {
+          "title": "Temporary Adaptation with Partial Feedback for Long-Term Value Prediction in Live Streaming",
+          "source": "arXiv Machine Learning",
+          "url": "https://arxiv.org/abs/2611.34981",
+          "published_at": "2026-11-30T05:00:00+00:00",
+          "summary": "arXiv:2611.34981v1 Announce Type: new Abstract: In live-streaming recommendation, users repeatedly interact with the same authors, making user-author long-term value (LTV) prediction important for sustained engagement. However, LTV labels become mature only after a fixed observation window. Models trained only on mature labels face a supervision lag: they serve current requests using supervision from older interactions, limiting their ability to adapt to recent distribution shifts. Recent immatu"
+        },
         {
           "title": "Rodrigo Duterte’s ICC trial to begin with former Philippine president facing crimes against humanity charges",
           "source": "The Guardian World",
           "url": "https://www.theguardian.com/world/2026/nov/29/ex-president-philippines-rodrigo-duterte-icc-trial-crimes-against-humanity-war-on-drugs",
           "published_at": "2026-11-29T04:00:04+00:00",
           "summary": "The 81-year-old former leader is facing charges at the International Criminal Court related to his ‘war on drugs’, which killed thousands Rodrigo Duterte will on Monday become the first Asian leader to go on trial at the international criminal court (ICC), with the former president of the Philippines facing charges of crimes against humanity for his “war on drugs” that killed thousands. The 81-year-old, who once said he would be “happy to slaughter” millions of drug addicts, has been awaiting tr"
-        },
-        {
-          "title": "China reserves right to take ‘necessary measures’ after Trump’s new tariff proposals",
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/us-news/2026/nov/26/brazil-china-react-to-new-trump-tariffs-threat",
-          "published_at": "2026-11-26T12:00:22+00:00",
-          "summary": "Beijing says new levies amount to ‘political manipulation’, while Brazil ‘will not yield to this type of threat’ Trump proposing new tariffs on 14 partners including China and EU Beijing has said it reserves the right to take “necessary measures” after Donald Trump’s administration proposed new tariffs on goods from China and other major trading partners, triggering a global backlash. Among the suggested levies on 14 major trading partners announced on Wednesday, China is potentially facing one "
         },
         {
           "title": "‘I’m no longer a UAE official’: UN hopeful Lana Nusseibeh tries to shake off Sudan record",
@@ -346,11 +335,11 @@
           "summary": "The US and Russia’s candidate for secretary general is on a charm offensive. Can she overcome London’s resistance to her bid? Lana Nusseibeh is in Britain this week, attempting to present herself as a potential future UN secretary general, and shift the focus from her past as a United Arab Emirates diplomat who denied the country’s role in arming a militia accused of war crimes and genocide in Sudan’s four-year civil war. It is a high-risk strategy that involves meeting ministers, MPs, academics"
         },
         {
-          "title": "Security Council LIVE: Can conflict resolution keep pace as AI and drones reshape war?",
-          "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168866",
-          "published_at": "2026-11-24T12:00:00+00:00",
-          "summary": "When the UN was founded in 1945, computers, the internet and satellites were the stuff of science fiction. Today, artificial intelligence (AI) is already assisting in targeting, drones are reshaping warfare and disinformation is spreading in unprecedented ways, fuelling record levels of conflict. The Security Council on Tuesday is weighing these changes, with UN chief António Guterres telling ambassadors, “killer robots must have no place in our future.”"
+          "title": "Latest news bulletin | November 30th, 2026 – Morning",
+          "source": "Euronews",
+          "url": "https://www.euronews.com/video/2026/11/30/latest-news-bulletin-november-30th-2026-morning",
+          "published_at": "2026-11-30T06:00:32+00:00",
+          "summary": "Catch up with the most important stories from around Europe and beyond this November 30th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel."
         }
       ]
     },
@@ -361,15 +350,29 @@
       "reading": "Chỉ đáng nâng thành tín hiệu khi có văn bản hoặc số liệu gốc, phạm vi áp dụng và nhóm chịu tác động xác định được. Tin kinh doanh đơn lẻ chưa đủ để kết luận xu hướng kinh tế Việt Nam.",
       "falsifier": "Bác bỏ nếu không có văn bản/số liệu gốc hoặc nội dung không tạo thay đổi đáng kể với doanh nghiệp.",
       "evidence_count": 4,
-      "source_count": 1,
-      "source_note": "Chỉ một nguồn xuất bản trong batch",
+      "source_count": 2,
+      "source_note": "Có nhiều nguồn trong batch",
       "evidence": [
         {
-          "title": "Loạt nhà đầu tư điện rác kiến nghị giữ giá FIT trong 20 năm",
+          "title": "Nguyên Bộ trưởng Lê Minh Hoan: Lãnh đạo livestream thôi chưa đủ",
+          "source": "VnExpress Thời sự",
+          "url": "https://vnexpress.net/nguyen-bo-truong-le-minh-hoan-lanh-dao-livestream-thoi-chua-du-5150343.html",
+          "published_at": "2026-11-30T00:00:00+00:00",
+          "summary": "Lãnh đạo livestream có thể giúp nông dân bán được một vụ mùa, nhưng để bà con làm ăn bền vững, chính quyền phải giúp họ hiểu thị trường, thay đổi cách sản xuất và tạo dựng niềm tin với người tiêu dùng, theo ông Lê Minh Hoan."
+        },
+        {
+          "title": "Những nhà đầu tư thắng lớn nhờ 'bắt đáy' cổ phiếu Nvidia",
           "source": "VnExpress Kinh doanh",
-          "url": "https://vnexpress.net/loat-nha-dau-tu-dien-rac-kien-nghi-giu-gia-fit-trong-20-nam-5150050.html",
-          "published_at": "2026-11-28T23:00:00+00:00",
-          "summary": "Trước đề xuất giảm giá trần phát điện rác năm 2026, nhóm nhà đầu tư kiến nghị giữ giá mua điện ưu đãi trong 20 năm cho các dự án đã được chấp thuận chủ trương đầu tư"
+          "url": "https://vnexpress.net/nhung-nha-dau-tu-thang-lon-nho-bat-day-co-phieu-nvidia-5150520.html",
+          "published_at": "2026-11-30T06:54:39+00:00",
+          "summary": "Ngược dòng bán tháo Nvidia, nhiều nhà đầu tư \"bắt đáy\" trước khi Jensen Huang trở lại, hiện lãi bình quân 11%, cá biệt người giao dịch quyền chọn lãi gần 2.000%."
+        },
+        {
+          "title": "Ngân hàng cho vay lãi suất bình quân vượt 11% một năm",
+          "source": "VnExpress Kinh doanh",
+          "url": "https://vnexpress.net/ngan-hang-cho-vay-lai-suat-binh-quan-vuot-11-mot-nam-5150533.html",
+          "published_at": "2026-11-30T07:02:50+00:00",
+          "summary": "Lãi suất cho vay bình quân tiếp tục đi lên trong tháng 10, lần đầu vượt 11% sau nhiều năm, theo số liệu Ngân hàng Nhà nước mới công bố."
         },
         {
           "title": "Quan điểm áp thuế khó bị thách thức của ông Trump",
@@ -377,20 +380,6 @@
           "url": "https://vnexpress.net/quan-diem-ap-thue-kho-bi-thach-thuc-cua-ong-trump-5150057.html",
           "published_at": "2026-11-29T03:00:00+00:00",
           "summary": "Thất thế tại tòa án lẫn bầu cử, ông Trump vẫn nắm những công cụ pháp lý và lợi thế chính trị để duy trì hàng rào thuế quan."
-        },
-        {
-          "title": "KN Holdings khởi công dự án điện mặt trời nổi hơn 7.661 tỷ đồng",
-          "source": "VnExpress Kinh doanh",
-          "url": "https://vnexpress.net/kn-holdings-khoi-cong-du-an-dien-mat-troi-noi-hon-7-661-ty-dong-5150096.html",
-          "published_at": "2026-11-29T01:00:00+00:00",
-          "summary": "Nhà máy Điện mặt trời nổi KN Srêpốk 3 có công suất 304 MW, tổng vốn đầu tư hơn 7.661 tỷ đồng, dự kiến vận hành vào quý IV/2027."
-        },
-        {
-          "title": "Doanh nghiệp đề xuất mở rộng nguồn thu từ pin lưu trữ điện",
-          "source": "VnExpress Kinh doanh",
-          "url": "https://vnexpress.net/doanh-nghiep-de-xuat-mo-rong-nguon-thu-tu-pin-luu-tru-dien-5150055.html",
-          "published_at": "2026-11-28T17:02:00+00:00",
-          "summary": "Doanh nghiệp đề xuất trả phí cho các dịch vụ pin lưu trữ cung cấp cho lưới điện, như điều tần, điều áp, để nhà đầu tư có thêm nguồn thu dài hạn."
         }
       ]
     }
@@ -399,23 +388,23 @@
     {
       "category": "ai",
       "domain": "AI & công nghệ",
-      "items": 31,
-      "usable": 31,
-      "sources": 6
+      "items": 38,
+      "usable": 38,
+      "sources": 5
     },
     {
       "category": "world",
       "domain": "Thế giới",
       "items": 65,
       "usable": 65,
-      "sources": 13
+      "sources": 10
     },
     {
       "category": "vietnam",
       "domain": "Việt Nam",
-      "items": 19,
-      "usable": 19,
-      "sources": 5
+      "items": 20,
+      "usable": 20,
+      "sources": 2
     },
     {
       "category": "water",
@@ -427,23 +416,23 @@
     {
       "category": "football",
       "domain": "Arsenal & Premier League",
-      "items": 26,
-      "usable": 26,
-      "sources": 4
+      "items": 10,
+      "usable": 10,
+      "sources": 3
     },
     {
       "category": "books",
       "domain": "Sách",
-      "items": 1,
-      "usable": 1,
-      "sources": 1
+      "items": 2,
+      "usable": 2,
+      "sources": 2
     },
     {
       "category": "creator",
       "domain": "Sáng tạo nội dung",
-      "items": 8,
-      "usable": 8,
-      "sources": 3
+      "items": 13,
+      "usable": 13,
+      "sources": 6
     },
     {
       "category": "trends",
@@ -455,78 +444,87 @@
   ],
   "links": [
     {
-      "a": "Victorian election 2026 live results: Daniel Andrews, Jacinta Allan acknowledge ‘tough time for Labor’; One Nation set to win two lower house seats",
-      "b": "Show HN: Appstore for your AI (that also checks for malware)",
+      "a": "Interference-Aware DeltaNet for Streaming Data",
+      "b": "A Novel Hybrid Inference Scheme for Diffusion-Based AIGC Services in MEC Networks",
       "terms": [
-        "even",
-        "should"
+        "2611",
+        "abstract",
+        "announce",
+        "arxiv",
+        "derive",
+        "however"
       ],
       "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
     },
     {
-      "a": "Victorian election 2026 live results: Daniel Andrews, Jacinta Allan acknowledge ‘tough time for Labor’; One Nation set to win two lower house seats",
-      "b": "Tell HN: Don't use AI to write your comments or they'll get automatically killed",
+      "a": "Interference-Aware DeltaNet for Streaming Data",
+      "b": "if you're a content creator, you need to repurpose everything your long form video should become short form clips your twitch stream should have a segment that can become a youtube video post your short form everywhere (shorts, reels, tiktok) because differe - X",
       "terms": [
-        "even",
-        "just",
-        "know",
-        "news",
-        "people",
-        "quite"
+        "form",
+        "long"
       ],
       "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
     },
     {
-      "a": "Victorian election 2026 live results: Daniel Andrews, Jacinta Allan acknowledge ‘tough time for Labor’; One Nation set to win two lower house seats",
-      "b": "AI enthusiast deletes Linux for a 24KB OS that boots in 74 ms",
+      "a": "Hyperbolic machine learning moment closures for the Vlasov--Poisson--BGK equations",
+      "b": "One Nation, a Greens-Labor bloc and a socialist: what the Victorian election results could mean for the upper house",
       "terms": [
-        "news",
-        "than"
+        "most",
+        "short",
+        "state"
       ],
       "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
     },
     {
-      "a": "Victorian election 2026 live results: Daniel Andrews, Jacinta Allan acknowledge ‘tough time for Labor’; One Nation set to win two lower house seats",
-      "b": "Manchester United mauled by Brentford in Pochettino’s ugly Old Trafford debut - The Guardian",
+      "a": "Hyperbolic machine learning moment closures for the Vlasov--Poisson--BGK equations",
+      "b": "A Novel Hybrid Inference Scheme for Diffusion-Based AIGC Services in MEC Networks",
       "terms": [
-        "historic",
-        "than"
+        "2611",
+        "abstract",
+        "announce",
+        "arxiv",
+        "model",
+        "real"
       ],
       "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
     },
     {
-      "a": "Victorian election 2026 live results: Daniel Andrews, Jacinta Allan acknowledge ‘tough time for Labor’; One Nation set to win two lower house seats",
-      "b": "🚨Latest GTA 6 PC port news Zortos creator of Liichii ( Switch 2 emu ) says he is dropping XSEmu launcher in an hour. 9PM UTC +1 28/11/26 He says he stated it so it can launch on normal PC’s , GPU’s with 6-8GB of VRAM, not just newest cards. Most forks ar - X",
+      "a": "Hyperbolic machine learning moment closures for the Vlasov--Poisson--BGK equations",
+      "b": "Chris Minns urges spending cuts as Labor reckons with Victoria election fallout",
       "terms": [
-        "just",
-        "news"
+        "short",
+        "state"
       ],
       "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
     },
     {
-      "a": "Victorian election 2026 live results: Daniel Andrews, Jacinta Allan acknowledge ‘tough time for Labor’; One Nation set to win two lower house seats",
-      "b": "Mini thread on how the NBA is using drop coverage with a peel switch, specifically when the ball-handler hostage dribbles into the full-side of the floor, to take away the advantage of Gortat screens. Forces a spray out to the perimeter & banks on the offense hol - X",
+      "a": "Hyperbolic machine learning moment closures for the Vlasov--Poisson--BGK equations",
+      "b": "1/ A few people have asked what I mean by “get your ducks in a row.” To be very clear: I am not suggesting it’s time to hit the panic button or head for a bunker. I am suggesting it’s a good time for the digital equivalent of an earthquake drill. And high time to buil - X",
       "terms": [
-        "coverage",
-        "full"
+        "clear",
+        "time"
       ],
       "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
     },
     {
-      "a": "Victorian election 2026 live results: Daniel Andrews, Jacinta Allan acknowledge ‘tough time for Labor’; One Nation set to win two lower house seats",
-      "b": "4-0 win over Man Utd a 'surreal' feeling - Andrews",
+      "a": "Recalibration with Reasoning Priors is all you need for reliable Time-Series Anomaly Detection",
+      "b": "One Nation, a Greens-Labor bloc and a socialist: what the Victorian election results could mean for the upper house",
       "terms": [
-        "andrews",
-        "full"
+        "most",
+        "still"
       ],
       "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
     },
     {
-      "a": "‘Spent nothing and got nothing’: One Nation candidates question Victorian election campaign strategy",
-      "b": "Tell HN: Don't use AI to write your comments or they'll get automatically killed",
+      "a": "Recalibration with Reasoning Priors is all you need for reliable Time-Series Anomaly Detection",
+      "b": "A Novel Hybrid Inference Scheme for Diffusion-Based AIGC Services in MEC Networks",
       "terms": [
-        "everything",
-        "news"
+        "2611",
+        "abstract",
+        "announce",
+        "arxiv",
+        "based",
+        "common"
       ],
       "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
     }
@@ -536,11 +534,6 @@
       "domain": "Nước & năng lượng",
       "status": "Thiếu dữ liệu",
       "note": "Chỉ 0 mục có tóm tắt dùng được; không tạo kết luận mạnh."
-    },
-    {
-      "domain": "Sách",
-      "status": "Thiếu dữ liệu",
-      "note": "Chỉ 1 mục có tóm tắt dùng được; không tạo kết luận mạnh."
     },
     {
       "domain": "Google Trends",

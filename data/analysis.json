@@ -1,11 +1,86 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T16:05:47.067873+00:00",
-  "input_generated_at": "2026-12-01T16:05:47.008089+00:00",
+  "generated_at": "2026-12-02T21:38:38.184830+00:00",
+  "input_generated_at": "2026-12-02T21:38:38.132637+00:00",
   "method": "Quy tắc miễn phí: loại trùng URL/tiêu đề, ưu tiên mục có tóm tắt và link nguồn. Không dùng LLM; diễn giải chỉ là khung kiểm chứng, không phải phân tích chuyên gia.",
   "items_in": 150,
-  "items_after_dedup": 149,
+  "items_after_dedup": 150,
   "signals": [
+    {
+      "domain": "AI & công nghệ",
+      "category": "ai",
+      "title": "Slate-ANN: A Scalable Locality-Aware Traversal Engine for Disk-Backed Approximate Nearest Neighbor Search",
+      "summary": "arXiv:2612.00002v1 Announce Type: new Abstract: Approximate nearest-neighbor (ANN) search is a core component of retrieval-augmented generation, recommendation, and semantic search. Widely used graph-based methods such as HNSW achieve high recall and low latency when indexes and vectors reside in memory, but their memory requirements can limit deployment at large scale and on resource-constrained devices. Moreover, conventional graph search optimizes traversal efficiency without explicitly accounting for heterogeneous storage-access costs, which can dominate latency when vectors are stored on secondary storage. We present Slate-ANN, a disk-backed ANN engine implemented from scratch in Rust and designed around storage-aware query execution. Slate-ANN combines a sequential block layout, an elevator-style I/O scheduler, graph-aware relabeling, narrow on-disk vector representations (float16 and int8), and a product-quantization fetch gate to reduce expensive storage accesses while preserving retrieval quality. On SIFT1M, containing one million 128-dimensional vectors, Slate-ANN keeps an approximately 247 MB graph resident in memory and streams approximately 132 MB of int8-quantized vec",
+      "source": "arXiv Machine Learning",
+      "url": "https://arxiv.org/abs/2612.00002",
+      "published_at": "2026-12-02T05:00:00+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 37
+    },
+    {
+      "domain": "AI & công nghệ",
+      "category": "ai",
+      "title": "Gradient-Aware Scheduling: Coupling Curriculum and Staleness for Async Reinforcement Learning",
+      "summary": "arXiv:2612.00091v1 Announce Type: new Abstract: Asynchronous reinforcement learning trains a language-model policy on rollouts produced by older weights. Gradient-Aware Scheduling (GAS) proposed tightening allowed staleness exponentially with task difficulty, arguing that loss curvature grows exponentially. We test this proposal with exact per-sample lag control, held-out evaluation, at least four seeds per main comparison, direct measurements of divergence, gradient alignment and Fisher curvature, and 348 runs on eight H200 GPUs. Three results emerge. (1) Correction matters most: without the behaviour-policy ratio, training collapses to zero pass rate in 7 of 26 runs at lags of 2 to 16 updates; with the clipped ratio, lags up to 8 cost nothing, while lags of 16 to 32 cost 2.5 to 7.7 points of on-policy pass rate and nothing measurable on held-out problems. (2) The allocation intuition survives: at lag 32, making only hard curriculum levels stale costs 5.8 points on those levels, versus 0.6 for easy levels. The mechanism is not curvature: sequence-level divergence grows as $L^{0.98}\\tau^{1.30}$ with generated tokens $L$ and lag $\\tau$, while the Fisher spectrum is flat within a sma",
+      "source": "arXiv Machine Learning",
+      "url": "https://arxiv.org/abs/2612.00091",
+      "published_at": "2026-12-02T05:00:00+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 37
+    },
+    {
+      "domain": "AI & công nghệ",
+      "category": "ai",
+      "title": "Fine-Grained Analysis of Adam's Implicit Bias Near the Minimizer Manifold",
+      "summary": "arXiv:2612.00236v1 Announce Type: new Abstract: The implicit bias of stochastic gradient descent (SGD) has been widely studied. But the implicit bias of Adam, one of the most widely used adaptive gradient methods (AGMs), remains less well understood. A key difficulty is that the model parameters and the adaptive preconditioner evolve on different timescales, depending on how $1-\\beta_2$ scales with the learning rate $\\eta$, where $\\beta_2$ is the second-moment decay coefficient. Under the scaling $1-\\beta_2=\\Theta(\\eta^2)$, termed the \"2-scheme\", Li et al. (2025) characterized Adam's dynamics near a manifold of loss minimizers and showed that Adam implicitly reduces a form of sharpness different from that associated with SGD. In practice, however, $1-\\beta_2$ can be much larger than $\\eta^2$, motivating the study of the scaling $1-\\beta_2=\\Theta(\\eta^\\alpha)$ with $\\alpha < 2$. In this work, we resolve the case where $1 \\leq \\alpha < 2$. We derive the limiting dynamics of AGMs, including Adam, over $O(\\eta^{-2})$ iterations and characterize the resulting implicit bias with $1 \\leq \\alpha < 2$, along with the convergence guarantees for approaching and remaining near the minimizer ma",
+      "source": "arXiv Machine Learning",
+      "url": "https://arxiv.org/abs/2612.00236",
+      "published_at": "2026-12-02T05:00:00+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 37
+    },
+    {
+      "domain": "Thế giới",
+      "category": "world",
+      "title": "UAE exits Sudan alliance as it hopes UK will lift veto on UN secretary general candidate",
+      "summary": "Abu Dhabi’s withdrawal from Quad is apparent attempt to prove its commitment to a ceasefire and civilian rule in Sudan The United Arab Emirates has withdrawn from a diplomatic alliance in an apparent attempt to prove it is committed to a ceasefire and civilian rule in Sudan. The surprise initiative also appears to be linked to an effort to lift the British veto on a former UAE diplomat’s campaign to become the next UN secretary general. Abu Dhabi’s withdrawal from the Quad, a Sudan diplomatic grouping, is designed to show the UAE wants a ceasefire and a rapid transfer to civilian rule. The UAE has been accused of prolonging the Sudan civil war by arming the Rapid Support Forces, a faction accused of numerous war crimes. Continue reading...",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/world/2026/dec/02/uae-exits-sudan-quad-alliance-uk-veto-lana-nusseibeh-un-secretary-general",
+      "published_at": "2026-12-02T16:56:00+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 36
+    },
+    {
+      "domain": "Thế giới",
+      "category": "world",
+      "title": "Victoria’s election broke the two-party system – and it’s making the count more complex than ever",
+      "summary": "Voters’ shift away from major parties leads to fewer seats where Labor and the Coalition are the final two candidates Victorian election results: live votes tracker, map and seat counts Booth-by-booth: see how the Victorian election was won and lost with this detailed map Full Story podcast: Victorian Greens leader Ellen Sandell on the ‘very big fight’ to come The Coalition may have triumphed in Victoria’s 2026 state election but minor-party and independent candidates reached the final two in almost half of the electorates. The decline of the vote for the two major parties has made counting the vote “more complex than ever before”, the Victorian electoral commissioner said on Wednesday. Continue reading...",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/news/2026/dec/03/vic-election-two-party-system-complex-vote-count-results",
+      "published_at": "2026-12-02T14:00:33+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 35
+    },
     {
       "domain": "Thế giới",
       "category": "world",
@@ -19,106 +94,76 @@
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
       "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
       "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 37
-    },
-    {
-      "domain": "AI & công nghệ",
-      "category": "ai",
-      "title": "After 15 Years of a Sleeping Beauty: Revitalizing and Extending the GPU Planner",
-      "summary": "arXiv:2611.35069v1 Announce Type: new Abstract: CuDPlan was an early GPU planner for cost-optimal classical planning. It combined a compact postfix representation of grounded actions with batched state expansion on the graphics card and hash-based duplicate detection on the CPU. After a long period in which the code no longer compiled on current hardware, we revived it and extended it with a new family of finite-domain potential heuristics. The extension is deliberately non-invasive: the original atomic sidecar format and its default behavior are preserved, while a versioned sidecar carries conjunctions of state-bit literals and two integer weights per feature. Offline, a mixed-integer linear program selects unary and pairwise features and their weights; online, the GPU evaluates the resulting potential in the existing A* loop. On the 1,827 tasks of a recent GPU-planning benchmark suite, the revived planner with unary potentials solves 668 tasks in five minutes, more than the published results of a GPU-accelerated h2 planner in thirty (obtained on different hardware); a portfolio that runs it for five minutes and then hands over to Fast Downward with LM-cut solves 1,003 tasks withi",
-      "source": "arXiv AI",
-      "url": "https://arxiv.org/abs/2611.35069",
-      "published_at": "2026-12-01T05:00:00+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 37
-    },
-    {
-      "domain": "AI & công nghệ",
-      "category": "ai",
-      "title": "A Preregistered Replication of TreeOPSD on Qwen3-4B",
-      "summary": "arXiv:2611.35156v1 Announce Type: new Abstract: We preregister and run a replication of TreeOPSD (arXiv:2610.23181) on Qwen3-4B-Thinking-2507, training a search agent on HotpotQA and measuring transfer to BrowseComp-Plus (BC+, 830 questions). Against the paper's own control, unclipped TreePO, the pooled question-bootstrap exact-match gaps are +3.76 [+2.81, +4.76] on the four-set multi-hop QA average and +3.45 [+2.17, +4.78] on BC+, which passes our preregistered EM bars. It is not a mechanism pass. The posterior term changes the per-update target by a median 1.05% at the paper's dose, below our preregistered 2% inactivity line. Seed-level intervals at n=3 include zero, and the largest contributor is one control seed that began to destabilise. Against an added control, TreePO with ordinary ratio clipping, the BC+ gap is +0.08 [-1.24, +1.41] and the QA gap is +1.98 [+1.03, +2.94], declining across seeds (3.78, 2.10, 0.05). At 4x dose the unclipped control failed in training on both seeds, while the clipped TreePO and TreeOPSD runs completed. Tree sampling matches GRPO in generated tokens (1.03x) but not in trained tokens (1.48x), in an implementation without Zou et al.'s unique-turn ",
-      "source": "arXiv AI",
-      "url": "https://arxiv.org/abs/2611.35156",
-      "published_at": "2026-12-01T05:00:00+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 37
-    },
-    {
-      "domain": "AI & công nghệ",
-      "category": "ai",
-      "title": "Noise-Enabled Event-Domain Computing for Memristive Neural Hardware",
-      "summary": "arXiv:2611.35442v1 Announce Type: new Abstract: Memristive crossbars perform vector-matrix multiplication efficiently in analog form, but the circuits surrounding the array offset much of this advantage. Here we use device noise to generate neuronal responses directly as stochastic binary events. Noisy comparison of array readout branches produces probabilistic firing events whose firing probability defines a smooth nonlinear response, and noisy competition among channels produces mutually exclusive selection events whose frequencies follow a Softmax-like distribution. Because the response curves are set by noise statistics and thresholds, no explicit activation-function evaluation is required. Finite-observation gradient gates and two-sample selection estimators connect both event types to backpropagation. On CIFAR-10 with PreActResNet-18, a network trained and inferred entirely with these events reaches 92.67% accuracy under 50-vote inference, within 0.20 percentage points of the 92.87% high-precision reference. With a numerical memristor model, device-aware training remains effective under bounded, discrete, nonlinear conductance updates, and limited endurances. Competitive sele",
-      "source": "arXiv AI",
-      "url": "https://arxiv.org/abs/2611.35442",
-      "published_at": "2026-12-01T05:00:00+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 37
-    },
-    {
-      "domain": "Thế giới",
-      "category": "world",
-      "title": "‘A gas tax is something I really support’: cracks appear in federal Labor as MPs call for ‘bold’ action from Albanese",
-      "summary": "Exclusive: In wake of Victoria election disaster, prime minister faces calls from parliamentary colleagues to revisit taxes on big business Get our daily political email , free app or daily news podcast Numerous federal Labor MPs say a gas or resources export tax should be high on the Albanese government’s agenda for 2027 amid calls for an ambitious policy agenda or even a “reset” to address public anger and the cost-of-living crisis. Other Labor politicians argue the government has already undertaken many bold reforms – from negative gearing to tax cuts – but needs to communicate and explain its changes better. Continue reading...",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/02/a-gas-tax-is-something-i-really-support-cracks-appear-in-federal-labor-as-mps-call-for-bold-action-from-albanese",
-      "published_at": "2026-12-01T14:00:04+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 33
-    },
-    {
-      "domain": "Thế giới",
-      "category": "world",
-      "title": "Greens set to be Victorian opposition after securing more seats than Labor in 2026 state election",
-      "summary": "Multiple Labor sources concede they will not win more seats than the minor party after losing government in Victoria state election Victorian election results: live votes tracker, map and seat counts Get our daily political email , free app or daily news podcast The Victorian Greens are set to become the state’s new opposition after securing the historically Labor-held seat of Williamstown on Tuesday. The Greens are projected to have won nine seats in Victoria’s lower house after the Coalition’s thumping victory on Saturday. On Tuesday afternoon, Labor had secured just four seats. Continue reading...",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/01/greens-set-to-be-victorian-opposition-after-securing-more-seats-than-labor",
-      "published_at": "2026-12-01T09:07:02+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 32
-    },
-    {
-      "domain": "Sách",
-      "category": "books",
-      "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
-      "summary": "Following companies like Meta, Anthropic, and OpenAI, today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability to respond with \"accurate, up-to-date information from the web.\" Through these new agreements, Siri AI responses can include \"past and real-time reporting\" licensed from news publications around the world that […]",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
-      "published_at": "2026-11-30T15:15:41+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 22
+      "score": 34
     },
     {
       "domain": "Arsenal & Premier League",
       "category": "football",
-      "title": "'Entire world' needs to see answers from VAR - Maresca",
-      "summary": "Manchester City manager Enzo Maresca says the \"entire world\" needs to see an explanation following his side's controversial draw at Arsenal on Sunday but the Italian says the club still \"trust\" the video assistant referee (VAR).",
-      "source": "BBC Sport Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwr5gzn49pjzo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-01T10:48:48+00:00",
+      "title": "Brentford vs Arsenal LIVE! Premier League score updates, news, prediction, lineups and how to watch or stream - Sky Sports",
+      "summary": "Brentford vs Arsenal LIVE! Premier League score updates, news, prediction, lineups and how to watch or stream Sky Sports Brentford vs Arsenal LIVE: Latest score and updates from Premier League London Evening Standard Brentford vs Arsenal: Premier League preview, team news, stats & head-to-head BBC",
+      "source": "Google News Arsenal",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPeThZOWhsMDFWZHJOLTBuX0RXaTByUlZueWxqSXVHb2JFb3BjMjdlZDV5X2hUX1owZjQtV2F6NE1YRzlPeVd5T1c0ajFhN3g0OFkwV2hnaE4yT1ZQT2s1S1IzaTdtM2hwTjk3ZlJkNDhrbFlfMDRPUXlST2JjV3ZxOUgxd2s5RnUzZkZ6Q1VveGJ4SlNCbTFwME93N0NTdUZrYVFJUlRyS3BuNVBJSUdSS1Z0SHJMdFRHdDMzX1VldkxFaWQyR0F5MjhmeGpBS3VSOUpDYmJHTDJOZ3RGbmtfVDZQRGhLcW5WbHBNakkweE8?oc=5",
+      "published_at": "2026-12-02T18:30:12+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 21
+    },
+    {
+      "domain": "Sáng tạo nội dung",
+      "category": "creator",
+      "title": "The golden thread of the Western tradition, uniting the very best of the past and present, is woven into every fiber of our university. Generous donors gave UATX students and faculty Allen C. Guelzo and James Hankins's \"The Golden Thread,\" a two-volume hist - X",
+      "summary": "The golden thread of the Western tradition, uniting the very best of the past and present, is woven into every fiber of our university. Generous donors gave UATX students and faculty Allen C. Guelzo and James Hankins's \"The Golden Thread,\" a two-volume hist X",
+      "source": "Google News X Threads & Creator Discussions",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9QeUhWeDFaS0JGM2VRbFQtZzVpWGJUckZkMDRYOUFTaGpGU1ZYWkFNczBRd25VVDI5OExhTVVvYWRNNF9SYkt1bHl4TTktWkxhNDQ2SS1ySWp4WGlQRDdQSg?oc=5",
+      "published_at": "2026-12-02T21:07:14+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 20
+    },
+    {
+      "domain": "Sáng tạo nội dung",
+      "category": "creator",
+      "title": "Our untitled open-world satirical action-adventure game set within the Absurdaverse will be published in partnership with Smilegate. “We’ve always enjoyed stories about misfits, and in this one, you will meet plenty of unusual and unhinged weirdos – and som - X",
+      "summary": "Our untitled open-world satirical action-adventure game set within the Absurdaverse will be published in partnership with Smilegate. “We’ve always enjoyed stories about misfits, and in this one, you will meet plenty of unusual and unhinged weirdos – and som X",
+      "source": "Google News X Threads & Creator Discussions",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4xSkFQeVNJQTRzZGxscldJOXRCMnEtdjVOTFRVX0NISUc3SzZ1VGVKTmxaWjhBSjJxQ3RDMmRWR3Z6YVFwamg4T292UGVvS1YyMjNLZ3dHZXJvNENyeEo3M282aWFMUQ?oc=5",
+      "published_at": "2026-12-02T14:26:39+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 20
+    },
+    {
+      "domain": "Sáng tạo nội dung",
+      "category": "creator",
+      "title": "2026’s BEST HOCKEY CONTENT CREATOR IS @sweetannieod 🎉 @MikeBartner & @JLazzy23 round out the podium, with over 2,000 total submissions and some tight races til the very end! Swipe to see each of the winners reactions 🤣 - X",
+      "summary": "2026’s BEST HOCKEY CONTENT CREATOR IS @sweetannieod 🎉 @MikeBartner & @JLazzy23 round out the podium, with over 2,000 total submissions and some tight races til the very end! Swipe to see each of the winners reactions 🤣 X",
+      "source": "Google News X Threads & Creator Discussions",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9teklZNl9jbFNMNWRZdTBwbUZwekhKelBRcWNjM2hiN1VIN1c0MTdlYno5S2NKZ2tvVFo3b3c5ZjFsSnA3LTNZbDIzS2JqcUFsa3NBbkFHazB6T2RlSVREdmRTX0d0SUNzZmRjRVNB?oc=5",
+      "published_at": "2026-12-02T20:52:18+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 19
+    },
+    {
+      "domain": "Sách",
+      "category": "books",
+      "title": "With a Counterexample, Mathematicians Show That It’s an Unfair World",
+      "summary": "A widely studied benchmark of fairness and envy cannot always be achieved, mathematicians now know. The post With a Counterexample, Mathematicians Show That It’s an Unfair World first appeared on Quanta Magazine",
+      "source": "Quanta Magazine",
+      "url": "https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/",
+      "published_at": "2026-12-02T14:55:39+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -129,47 +174,107 @@
     {
       "domain": "Arsenal & Premier League",
       "category": "football",
-      "title": "Play or play-off? Conflicting priorities in Ward household",
-      "summary": "Republic of Ireland manager Carla Ward speaks of her daughter's dilemma and her hopes that her side can focus on themselves in the two legs of their World Cup play-off against Poland.",
-      "source": "BBC Sport Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqwy01wg5gkjo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-01T08:59:01+00:00",
+      "title": "Leny Yoro red card: Key Match Incidents Panel supports referee Sam Barrott's decision to send Yoro off at Liverpool despite FA overturning red card - Sky Sports",
+      "summary": "Leny Yoro red card: Key Match Incidents Panel supports referee Sam Barrott's decision to send Yoro off at Liverpool despite FA overturning red card Sky Sports",
+      "source": "Google News Premier League",
+      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPSmxoSmIwYVJkNzBfSEs1TUlESEJNUVpKRENNcW9iYjNoakdkZXpYVHR6dGllelotclhXdmNYWGw3NHN1UU1tclRvVkU1WGk5T1h3LXRNVnBZUWhnY0gxa19VeXdtOFNxcGhEeExXZEtxSVRVRFBNOGp6V0VTaXktcUpJVjlUNkx4eXVNWmFMWnNhNWRJeE5Lbm9taEE3RXIyNlpLNGJPRENGME0xNzFRUzdfcFk5U1RpY1RfdjFQZXZOa3lKajhqQXhIdVpGNlVfLUZMOFdfM2FpV0h4VEEwa2pCWVZkU18tNlpyaHVXc3l5bk5NUTZWck5fVXQ1RXRRUlU5OVZfRjZPMk8wRk5TNXZfUm5fT3Z2ekl0M0pxcw?oc=5",
+      "published_at": "2026-12-02T18:41:35+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
       "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
       "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 18
+      "score": 17
     },
     {
       "domain": "Arsenal & Premier League",
       "category": "football",
-      "title": "Palace & Sunderland eye Richarlison - Tuesday's gossip",
-      "summary": "Tottenham forward Richarlison is the subject of more interest from Premier League clubs, Brighton eye two rising stars from Barcelona, Brentford are keen on Polish striker Wiktor Nowak, plus more.",
+      "title": "Caf shifting focus from 'extraordinary situation' in Afcon final",
+      "summary": "After months of controversy following the 2025 Afcon final, one of the continent's top football officials says it is time to move on from an \"extraordinary situation\".",
       "source": "BBC Sport Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/crwy45v0x139o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-30T22:31:20+00:00",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cxj051nm788qo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-02T15:54:46+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
       "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
       "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 18
+      "score": 17
     },
     {
       "domain": "Việt Nam",
       "category": "vietnam",
-      "title": "Đặc công vận khí uốn cong sắt",
-      "summary": "Sĩ quan Đặc công vận khí công uốn cong cùng lúc hai thanh sắt thành ba vòng quấn quanh cổ, chịu lực đập của sáu cây gậy gỗ trong lễ sơ duyệt Triển lãm Quốc phòng quốc tế, sáng 1/12.",
+      "title": "TP HCM thông xe đường trong Thủ Thiêm, giảm ùn tắc đại lộ Mai Chí Thọ",
+      "summary": "Đường Trần Bạch Đằng đoạn dài một km thông xe ngày 3/12, mở hướng đi từ nút giao Lương Định Của - Trần Não tới cầu Thủ Thiêm, giảm áp lực cho đại lộ Mai Chí Thọ.",
       "source": "VnExpress Thời sự",
-      "url": "https://vnexpress.net/dac-cong-van-khi-uon-cong-sat-5150982.html",
-      "published_at": "2026-12-01T07:28:31+00:00",
+      "url": "https://vnexpress.net/tp-hcm-thong-xe-duong-trong-thu-thiem-giam-un-tac-dai-lo-mai-chi-tho-5151642.html",
+      "published_at": "2026-12-02T17:00:00+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
       "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
       "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 18
+      "score": 17
+    },
+    {
+      "domain": "Việt Nam",
+      "category": "vietnam",
+      "title": "Vì sao cần xây dựng khu chứng tích thiên tai Mường Than?",
+      "summary": "Những ngôi nhà kiên cố bị đập vỡ, dấu sạt trượt từ rừng đầu nguồn đến khu dân cư ở Mường Than có giá trị nghiên cứu, cảnh báo và giáo dục về thiên tai.",
+      "source": "VnExpress Thời sự",
+      "url": "https://vnexpress.net/vi-sao-can-xay-dung-khu-chung-tich-thien-tai-muong-than-5150611.html",
+      "published_at": "2026-12-02T17:00:00+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 17
+    },
+    {
+      "domain": "Sách",
+      "category": "books",
+      "title": "Australian author makes shortlist for first-ever Children's Booker Prize - ABC News & Headlines – Australian Broadcasting Corporation",
+      "summary": "Australian author makes shortlist for first-ever Children's Booker Prize ABC News & Headlines – Australian Broadcasting Corporation",
+      "source": "Google News International Book Awards",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOY0VBdi15aW5QdlZQNHNmSmlUakZvck5VU2pWVzNNNUo5d3BoNHNMSTdNNEVzVl82LU40NDlMcDFqTnBwUzZXd1BsYWJpWmRzLVV6bE1Ub19RRHFLVGpGbnB3VU9xLUVKb25GeEZMWWNvbUd4OGdUb0NPLS1zejdRQ0FuRnhpLVZCdlhhbDY3U2ZWZkxiZUFPdjRlekttQ0Q5ZlE?oc=5",
+      "published_at": "2026-12-02T18:30:00+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 16
+    },
+    {
+      "domain": "Việt Nam",
+      "category": "vietnam",
+      "title": "Nhiều sai phạm trong dự án khiến nhà dân cheo leo bên đường",
+      "summary": "Thanh tra thành phố Đồng Nai phát hiện hàng loạt sai phạm tại dự án nâng cấp đường ĐT 753, yêu cầu thu hồi 4,4 tỷ đồng từ các nhà thầu.",
+      "source": "VnExpress Thời sự",
+      "url": "https://vnexpress.net/nhieu-sai-pham-trong-du-an-khien-nha-dan-cheo-leo-ben-duong-5151651.html",
+      "published_at": "2026-12-02T17:00:00+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 16
+    },
+    {
+      "domain": "Nước & năng lượng",
+      "category": "water",
+      "title": "Wastewater recycling and digital monitoring: Can Finland help Uzbekistan save water?",
+      "summary": "Uzbekistan has less than half as much water available per person as it did in 1960, according to the OECD.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/02/wastewater-recycling-and-digital-monitoring-can-finland-help-uzbekistan-save-water",
+      "published_at": "2026-12-02T16:05:31+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 15
     },
     {
       "domain": "Sách",
@@ -184,140 +289,10 @@
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
       "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
       "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 17
-    },
-    {
-      "domain": "Việt Nam",
-      "category": "vietnam",
-      "title": "Vật thể giống thủy lôi dạt vào bờ biển Huế",
-      "summary": "Chính quyền xã Phú Lộc cho khoanh vùng, căng dây cảnh báo sau khi phát hiện vật thể giống quả thủy lôi hình cầu trôi dạt vào bờ biển thôn Lộc Bình, ngày 1/12.",
-      "source": "VnExpress Thời sự",
-      "url": "https://vnexpress.net/vat-the-giong-thuy-loi-dat-vao-bo-bien-hue-5151138.html",
-      "published_at": "2026-12-01T10:23:52+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 17
-    },
-    {
-      "domain": "Việt Nam",
-      "category": "vietnam",
-      "title": "Bổ nhiệm Tổng biên tập Tạp chí Khoa học và Công nghệ Việt Nam",
-      "summary": "Bà Nguyễn Thị Hương Giang được bổ nhiệm làm Tổng biên tập Tạp chí Khoa học và Công nghệ Việt Nam, sau khi đơn vị chuyển về trực thuộc Bộ Khoa học và Công nghệ.",
-      "source": "VnExpress Khoa học công nghệ",
-      "url": "https://vnexpress.net/bo-nhiem-tong-bien-tap-tap-chi-khoa-hoc-va-cong-nghe-viet-nam-5151048.html",
-      "published_at": "2026-12-01T09:35:48+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 17
-    },
-    {
-      "domain": "Sáng tạo nội dung",
-      "category": "creator",
-      "title": "If I win the Rivals Creator awards Streamer of the year award, I’ll posting the UNCENSORED KIRBY COSPLAY!!! I’ve been looking forward to this moment, and I think it would be the perfect way to take the next step in my streaming journey. I have a very cool pl - X",
-      "summary": "If I win the Rivals Creator awards Streamer of the year award, I’ll posting the UNCENSORED KIRBY COSPLAY!!! I’ve been looking forward to this moment, and I think it would be the perfect way to take the next step in my streaming journey. I have a very cool pl X",
-      "source": "Google News X Threads & Creator Discussions",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9vR3QzQ1E2QlQxSFM5dHNtZW01UWVmRlpScVlxdU5qdGNFNk1DOWZMQU5LbEJ2MW01dEZmMkc3eUwzdW5TdVkyMFhfbXZqQXVpVmE0cHR3dndkTmZRQUE?oc=5",
-      "published_at": "2026-11-29T23:40:07+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 17
-    },
-    {
-      "domain": "Sách",
-      "category": "books",
-      "title": "Google expands its tools for publishers as search traffic dries up",
-      "summary": "Google is expanding its ‘Favorites’ feature and publisher profiles, while introducing more detailed analytics for AI Search traffic.",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
-      "published_at": "2026-12-01T16:01:24+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 16
-    },
-    {
-      "domain": "Sáng tạo nội dung",
-      "category": "creator",
-      "title": "myITforum thread: How do you stage Patch Tuesday so it does not hit everyone at once? https://t.co/4Ig1lLruH7 - X",
-      "summary": "myITforum thread: How do you stage Patch Tuesday so it does not hit everyone at once? https://t.co/4Ig1lLruH7 X",
-      "source": "Google News X Threads & Creator Discussions",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQdG5kVWJXTXNNdmcwRXN1TzZ3bm1fNE5kelRScDEzdk5yZUtVTW1RdnIzVE5LX1UtcGZHbjNzMXl1TEgzYndtcEhDNE80MVJzT2dudm1zZTFpYUVZZmc?oc=5",
-      "published_at": "2026-12-01T11:00:37+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 15
-    },
-    {
-      "domain": "Sáng tạo nội dung",
-      "category": "creator",
-      "title": "Eero Enterprise, The AI Software Paradigm, The Middle Way of AI Software Disruption - Stratechery by Ben Thompson",
-      "summary": "Eero Enterprise, The AI Software Paradigm, The Middle Way of AI Software Disruption Stratechery by Ben Thompson",
-      "source": "Stratechery via Google News",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNM3hMX29RZUlKdHJ1aFVRbzRiQ09BRTF1bnE5dGpGWkxsbVJoM0UxVjdVeThiYjFndjM3UFp0WkdUWGEzQmlnZlIyT3RLUUVYMlBDZHpvRWloVTRIRm00N1FLbWlySmNPdE1sX3otaTNKOUFnWVI4WDMtQmpyTHNCY3JMSm9fdGxsNGFXRFhrUUppLXNYR1doQ3NSX1Y4dzlyeFN5Z1k0cmw4UkNXSVEtaQ?oc=5",
-      "published_at": "2026-12-01T11:00:00+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 15
+      "score": 14
     }
   ],
   "themes": [
-    {
-      "id": "prices_energy",
-      "title": "Giá cả, lạm phát và năng lượng",
-      "status": "Mẫu hình cần kiểm chứng",
-      "reading": "Nhiều tin về giá, tiền tệ hoặc nguồn cung có thể cùng phản ánh áp lực chi phí. Cần kiểm tra chỉ số gốc, mốc thời gian và xem các bài có thực sự nói về cùng một cơ chế hay không.",
-      "falsifier": "Bác bỏ giả thuyết nếu dữ liệu gốc không xác nhận diễn biến giá/nguồn cung hoặc các bài nói về thị trường và thời kỳ không liên quan.",
-      "evidence_count": 4,
-      "source_count": 4,
-      "source_note": "Có nhiều nguồn trong batch",
-      "evidence": [
-        {
-          "title": "Reserve Bank chief warns against ‘random’ spending cuts to fight ‘uncomfortably’ high inflation",
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/01/reserve-bank-chief-warns-against-random-spending-cuts-to-fight-uncomfortably-high-inflation",
-          "published_at": "2026-12-01T11:25:40+00:00",
-          "summary": "Michele Bullock says prices have stayed higher for longer than expected and that unemployment ‘is going to have to rise’ The Reserve Bank governor has said government spending cuts and project delays could help fight “uncomfortably high” inflation, while warning against “random” cuts. Speaking in Sydney on Tuesday night, Michele Bullock said tackling inflation was still the ultimate aim and that unemployment would rise as a result, but she predicted Australia would avoid “stagflation” or recessi"
-        },
-        {
-          "title": "Is Iran's out-of-control inflation leading to a nutrition crisis ?",
-          "source": "Deutsche Welle World",
-          "url": "https://www.dw.com/en/is-iran-s-out-of-control-inflation-leading-to-a-nutrition-crisis/a-80108647?maca=en-rss-en-all-1573-xml-mrss",
-          "published_at": "2026-12-01T14:58:00+00:00",
-          "summary": "Securing basic food staples, from bread, chicken and eggs to meat, rice, cooking oil and dairy products, has become an exhausting challenge for a large segment of Iranian society."
-        },
-        {
-          "title": "Below-inflation public sector pay would be a 'disgrace', union says",
-          "source": "BBC Business",
-          "url": "https://www.bbc.co.uk/news/articles/cw8083nzje0jo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-01T09:43:07+00:00",
-          "summary": "The Treasury has warned government departments against offering more than they can afford next year."
-        },
-        {
-          "title": "Eurozone inflation eases to 3.7% in November - Financial Times",
-          "source": "Financial Times via Google News",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORlp2dklIMy1HaEpkcnFpN0kwbjJpTThHUnVWdWxGRW9OU0t4WFFzQ3g3ZjdsNzRBcnBTWEJ0cldyZGhtV09VeTVhT293ODlVbUh2WXRpTzlKQ0tVM1JSbENtWmpCM2t3blJkOWNXUDRrRGtRbTNiOU1ydWdxTWt6c3c1UTM?oc=5",
-          "published_at": "2026-12-01T10:03:21+00:00",
-          "summary": "Eurozone inflation eases to 3.7% in November Financial Times"
-        }
-      ]
-    },
     {
       "id": "ai_work",
       "title": "AI đi từ năng lực mô hình sang vận hành và công việc",
@@ -325,36 +300,36 @@
       "reading": "Các bài về mô hình, suy luận và công việc có thể cho thấy AI đang được đánh giá theo chi phí triển khai và kết quả vận hành, không chỉ theo khả năng trình diễn. Cần phân biệt nghiên cứu thử nghiệm với sản phẩm đã được triển khai.",
       "falsifier": "Bác bỏ nếu bài chỉ mô tả nghiên cứu hoặc tuyên bố của doanh nghiệp mà không có kết quả triển khai độc lập.",
       "evidence_count": 4,
-      "source_count": 2,
-      "source_note": "Có nhiều nguồn trong batch",
+      "source_count": 1,
+      "source_note": "Chỉ một nguồn xuất bản trong batch",
       "evidence": [
         {
-          "title": "A Preregistered Replication of TreeOPSD on Qwen3-4B",
-          "source": "arXiv AI",
-          "url": "https://arxiv.org/abs/2611.35156",
-          "published_at": "2026-12-01T05:00:00+00:00",
-          "summary": "arXiv:2611.35156v1 Announce Type: new Abstract: We preregister and run a replication of TreeOPSD (arXiv:2610.23181) on Qwen3-4B-Thinking-2507, training a search agent on HotpotQA and measuring transfer to BrowseComp-Plus (BC+, 830 questions). Against the paper's own control, unclipped TreePO, the pooled question-bootstrap exact-match gaps are +3.76 [+2.81, +4.76] on the four-set multi-hop QA average and +3.45 [+2.17, +4.78] on BC+, which passes our preregistered EM bars. It is not a mechanism pa"
-        },
-        {
-          "title": "Noise-Enabled Event-Domain Computing for Memristive Neural Hardware",
-          "source": "arXiv AI",
-          "url": "https://arxiv.org/abs/2611.35442",
-          "published_at": "2026-12-01T05:00:00+00:00",
-          "summary": "arXiv:2611.35442v1 Announce Type: new Abstract: Memristive crossbars perform vector-matrix multiplication efficiently in analog form, but the circuits surrounding the array offset much of this advantage. Here we use device noise to generate neuronal responses directly as stochastic binary events. Noisy comparison of array readout branches produces probabilistic firing events whose firing probability defines a smooth nonlinear response, and noisy competition among channels produces mutually exclu"
-        },
-        {
-          "title": "Empirical Reset Pose Curriculum for Multi-Step Manipulation Task",
+          "title": "Polaris-Mist: Enterprise Semantic Redaction via Unmasked Bidirectional LLMs and Punctuation-Isolated CRFs",
           "source": "arXiv Machine Learning",
-          "url": "https://arxiv.org/abs/2611.37967",
-          "published_at": "2026-12-01T05:00:00+00:00",
-          "summary": "arXiv:2611.37967v1 Announce Type: new Abstract: In reinforcement learning for robotics, particularly for long-horizon manipulation tasks, a fixed reset distribution forces the agent to keep re-traversing already mastered stages before ever reaching the point where it is currently struggling, an inefficient experience that compounds training's usual instability. We introduce a curriculum that instead adapts an environment's reset pose to the agent's own empirical sub-task performance, concentrati"
+          "url": "https://arxiv.org/abs/2612.00074",
+          "published_at": "2026-12-02T05:00:00+00:00",
+          "summary": "arXiv:2612.00074v1 Announce Type: new Abstract: Deploying large language models (LLMs) in enterprise workflows requires redacting sensitive spans before documents cross organizational boundaries. Existing de-identification pipelines face a sharp trade-off: rule-hybrid systems (Presidio) and compact token taggers (Piiranha-v1, GLiNER) miss context-dependent trade secrets and trigger false positives on benign technical identifiers (e.g., public git commit SHAs and container digests), whereas autor"
         },
         {
-          "title": "Extrapolative Operator Inference with State Correction: An Error-Triggered Windowed 4D-Var Framework",
+          "title": "PureLoRA+: Rethinking Joint Training for Multimodal Continual Instruction Tuning",
           "source": "arXiv Machine Learning",
-          "url": "https://arxiv.org/abs/2611.38085",
-          "published_at": "2026-12-01T05:00:00+00:00",
-          "summary": "arXiv:2611.38085v1 Announce Type: new Abstract: Reduced-order models (ROMs) can lose accuracy over long forecast horizons, particularly outside their training regime. We show that accurate long-horizon prediction remains possible when the ROM retains sufficient short-horizon fidelity and is intermittently corrected using sparse observations. We achieve this by coupling Operator Inference (OpInf) with correction-windowed 4D-Variational data assimilation and strategically selected measurements. As"
+          "url": "https://arxiv.org/abs/2612.00077",
+          "published_at": "2026-12-02T05:00:00+00:00",
+          "summary": "arXiv:2612.00077v1 Announce Type: new Abstract: Full-data joint training is commonly regarded as a performance upper bound for multimodal continual instruction tuning (MCIT). We revisit this view by comparing a shared adapter, jointly trained experts, and independently trained experts under the same LoRA parameter budget. Surprisingly, the simple PureLoRA baseline can outperform joint training by learning task-specific adaptations separately and combining experts through soft routing only at inf"
+        },
+        {
+          "title": "Large Language and Vision-Language Models as World Models: A Survey",
+          "source": "arXiv Machine Learning",
+          "url": "https://arxiv.org/abs/2612.00190",
+          "published_at": "2026-12-02T05:00:00+00:00",
+          "summary": "arXiv:2612.00190v1 Announce Type: new Abstract: Recent advances have reframed Artificial Intelligence (AI) around world models, internal simulators that predict environmental dynamics and support general intelligence. This review surveys Large Language Models (LLMs) and Vision-Language Models (VLMs) not merely as text or vision processors, but as predictive systems capable of modeling state, causality, and dynamics. We organize the literature with a dual taxonomy: a theoretical taxonomy covering"
+        },
+        {
+          "title": "Spatiotemporal Learning of Microstructure Evolution in Coupled Phase-Field Systems from Partial Physical State Observations",
+          "source": "arXiv Machine Learning",
+          "url": "https://arxiv.org/abs/2612.00201",
+          "published_at": "2026-12-02T05:00:00+00:00",
+          "summary": "arXiv:2612.00201v1 Announce Type: new Abstract: Accurate prediction of microstructure evolution is important for understanding and accelerating materials processes, yet forecasting coupled phase-field dynamics from incomplete physical-state observations remains challenging. In this work, we investigate a fully convolutional, non-recurrent spatiotemporal learning framework for predicting microstructure evolution in two distinct coupled phase-field systems: diffusion-driven phase coarsening and de"
         }
       ]
     },
@@ -369,11 +344,25 @@
       "source_note": "Có nhiều nguồn trong batch",
       "evidence": [
         {
-          "title": "Judge AI: A Case-Study of Large Language Models as Judges",
-          "source": "arXiv AI",
-          "url": "https://arxiv.org/abs/2611.35187",
-          "published_at": "2026-12-01T05:00:00+00:00",
-          "summary": "arXiv:2611.35187v1 Announce Type: new Abstract: Can large language models (LLMs) replace human judges? By replicating a prior 2 x 2 factorial experiment conducted on 31 U.S. federal judges, we evaluate the judicial ability of OpenAI's GPT-4o. The experiment involves a simulated appeal in an international war crimes case, with two altered variables: the degree to which the defendant is sympathetically portrayed and the consistency of the lower court's decision with precedent. We find that GPT-4o "
+          "title": "Spatiotemporal Learning of Microstructure Evolution in Coupled Phase-Field Systems from Partial Physical State Observations",
+          "source": "arXiv Machine Learning",
+          "url": "https://arxiv.org/abs/2612.00201",
+          "published_at": "2026-12-02T05:00:00+00:00",
+          "summary": "arXiv:2612.00201v1 Announce Type: new Abstract: Accurate prediction of microstructure evolution is important for understanding and accelerating materials processes, yet forecasting coupled phase-field dynamics from incomplete physical-state observations remains challenging. In this work, we investigate a fully convolutional, non-recurrent spatiotemporal learning framework for predicting microstructure evolution in two distinct coupled phase-field systems: diffusion-driven phase coarsening and de"
+        },
+        {
+          "title": "Sparse Autoencoders Find Causal, Lineage-Specific Context Features in Chromatin Foundation Models",
+          "source": "arXiv Machine Learning",
+          "url": "https://arxiv.org/abs/2612.00003",
+          "published_at": "2026-12-02T05:00:00+00:00",
+          "summary": "arXiv:2612.00003v1 Announce Type: new Abstract: Sparse autoencoders (SAEs) have produced important insights in language model interpretability, but their utility on transformers trained on scientific data remains underexplored. We extend the SAE-plus-causal-intervention toolkit to an epigenomics foundation model, EpiBERT, and ask whether it internally encodes a biologically meaningful contrast: in vitro (cell line) vs. in vivo (primary tissue) chromatin context. We train layer-wise Sparse Autoen"
+        },
+        {
+          "title": "UAE exits Sudan alliance as it hopes UK will lift veto on UN secretary general candidate",
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/02/uae-exits-sudan-quad-alliance-uk-veto-lana-nusseibeh-un-secretary-general",
+          "published_at": "2026-12-02T16:56:00+00:00",
+          "summary": "Abu Dhabi’s withdrawal from Quad is apparent attempt to prove its commitment to a ceasefire and civilian rule in Sudan The United Arab Emirates has withdrawn from a diplomatic alliance in an apparent attempt to prove it is committed to a ceasefire and civilian rule in Sudan. The surprise initiative also appears to be linked to an effort to lift the British veto on a former UAE diplomat’s campaign to become the next UN secretary general. Abu Dhabi’s withdrawal from the Quad, a Sudan diplomatic gr"
         },
         {
           "title": "Trump officials warn US companies of China risks amid Nvidia scandal",
@@ -381,46 +370,6 @@
           "url": "https://www.theguardian.com/us-news/2026/nov/30/trump-officials-china-risks",
           "published_at": "2026-11-30T21:23:57+00:00",
           "summary": "Government warns of ‘elevated risks’ and says all companies doing business in China ‘should be concerned’ The United States on Monday issued a dire new warning to American companies operating in China, saying that recent moves by Beijing have led to a deteriorating business environment that makes it increasingly risky for firms to comply with US laws and may cause them to rethink their relationships there. In a joint notice issued by the state department and the homeland security department, alo"
-        },
-        {
-          "title": "‘A gas tax is something I really support’: cracks appear in federal Labor as MPs call for ‘bold’ action from Albanese",
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/02/a-gas-tax-is-something-i-really-support-cracks-appear-in-federal-labor-as-mps-call-for-bold-action-from-albanese",
-          "published_at": "2026-12-01T14:00:04+00:00",
-          "summary": "Exclusive: In wake of Victoria election disaster, prime minister faces calls from parliamentary colleagues to revisit taxes on big business Get our daily political email , free app or daily news podcast Numerous federal Labor MPs say a gas or resources export tax should be high on the Albanese government’s agenda for 2027 amid calls for an ambitious policy agenda or even a “reset” to address public anger and the cost-of-living crisis. Other Labor politicians argue the government has already unde"
-        },
-        {
-          "title": "Rodrigo Duterte trial begins at ICC over killings during Philippine ‘war on drugs’",
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/world/2026/nov/30/rodrigo-duterte-trial-begins-over-killings-during-philippine-war-on-drugs",
-          "published_at": "2026-11-30T12:03:53+00:00",
-          "summary": "Former president, 81, faces charges of crimes against humanity at international criminal court in The Hague Rodrigo Duterte has become the first Asian leader to go on trial at the international criminal court, where the former president of the Philippines has pleaded not guilty to charges of crimes against humanity for his deadly “war on drugs”. The 81-year-old, who oversaw a campaign of police and vigilante violence that killed thousands, had been awaiting trial in a detention cell in the Nethe"
-        }
-      ]
-    },
-    {
-      "id": "vietnam_business",
-      "title": "Việt Nam: chính sách và điều kiện kinh doanh",
-      "status": "Mẫu hình cần kiểm chứng",
-      "reading": "Chỉ đáng nâng thành tín hiệu khi có văn bản hoặc số liệu gốc, phạm vi áp dụng và nhóm chịu tác động xác định được. Tin kinh doanh đơn lẻ chưa đủ để kết luận xu hướng kinh tế Việt Nam.",
-      "falsifier": "Bác bỏ nếu không có văn bản/số liệu gốc hoặc nội dung không tạo thay đổi đáng kể với doanh nghiệp.",
-      "evidence_count": 2,
-      "source_count": 1,
-      "source_note": "Chỉ một nguồn xuất bản trong batch",
-      "evidence": [
-        {
-          "title": "Yêu cầu giao đất trước Tết cho doanh nghiệp hơn 7 năm chưa nhận tài sản đấu giá",
-          "source": "VnExpress Kinh doanh",
-          "url": "https://vnexpress.net/yeu-cau-giao-dat-truoc-tet-cho-doanh-nghiep-hon-7-nam-chua-nhan-tai-san-dau-gia-5151173.html",
-          "published_at": "2026-12-01T13:38:20+00:00",
-          "summary": "Phó thủ tướng yêu cầu tỉnh Hưng Yên rà soát, cưỡng chế, bàn giao đất trước Tết cho doanh nghiệp trúng đấu giá hơn 7 năm nhưng chưa được nhận tài sản."
-        },
-        {
-          "title": "Xuất khẩu sầu riêng cao kỷ lục, tăng gấp 9 lần sau 4 năm",
-          "source": "VnExpress Kinh doanh",
-          "url": "https://vnexpress.net/xuat-khau-sau-rieng-cao-ky-luc-tang-gap-9-lan-sau-4-nam-5151016.html",
-          "published_at": "2026-12-01T09:26:30+00:00",
-          "summary": "10 tháng, xuất khẩu sầu riêng đạt gần 4 tỷ USD - cao kỷ lục, mức này tăng hơn 9 lần so với năm 2022, chủ yếu nhờ sức mua lớn từ Trung Quốc."
         }
       ]
     }
@@ -429,8 +378,8 @@
     {
       "category": "ai",
       "domain": "AI & công nghệ",
-      "items": 39,
-      "usable": 38,
+      "items": 40,
+      "usable": 39,
       "sources": 9
     },
     {
@@ -438,42 +387,42 @@
       "domain": "Thế giới",
       "items": 65,
       "usable": 65,
-      "sources": 14
+      "sources": 15
     },
     {
       "category": "vietnam",
       "domain": "Việt Nam",
-      "items": 17,
-      "usable": 17,
-      "sources": 5
+      "items": 3,
+      "usable": 3,
+      "sources": 1
     },
     {
       "category": "water",
       "domain": "Nước & năng lượng",
-      "items": 0,
-      "usable": 0,
-      "sources": 0
+      "items": 1,
+      "usable": 1,
+      "sources": 1
     },
     {
       "category": "football",
       "domain": "Arsenal & Premier League",
-      "items": 18,
-      "usable": 18,
-      "sources": 4
+      "items": 22,
+      "usable": 22,
+      "sources": 3
     },
     {
       "category": "books",
       "domain": "Sách",
       "items": 6,
       "usable": 6,
-      "sources": 5
+      "sources": 4
     },
     {
       "category": "creator",
       "domain": "Sáng tạo nội dung",
-      "items": 3,
-      "usable": 3,
-      "sources": 2
+      "items": 12,
+      "usable": 12,
+      "sources": 4
     },
     {
       "category": "trends",
@@ -485,78 +434,57 @@
   ],
   "links": [
     {
-      "a": "Trump officials warn US companies of China risks amid Nvidia scandal",
-      "b": "After 15 Years of a Sleeping Beauty: Revitalizing and Extending the GPU Planner",
+      "a": "Gradient-Aware Scheduling: Coupling Curriculum and Staleness for Async Reinforcement Learning",
+      "b": "Victoria’s election broke the two-party system – and it’s making the count more complex than ever",
       "terms": [
-        "recent",
-        "state"
+        "making",
+        "results"
       ],
       "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
     },
     {
-      "a": "Trump officials warn US companies of China risks amid Nvidia scandal",
-      "b": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+      "a": "Fine-Grained Analysis of Adam's Implicit Bias Near the Minimizer Manifold",
+      "b": "With a Counterexample, Mathematicians Show That It’s an Unfair World",
       "terms": [
-        "companies",
-        "information"
+        "studied",
+        "widely"
       ],
       "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
     },
     {
-      "a": "After 15 Years of a Sleeping Beauty: Revitalizing and Extending the GPU Planner",
-      "b": "Greens set to be Victorian opposition after securing more seats than Labor in 2026 state election",
+      "a": "Fine-Grained Analysis of Adam's Implicit Bias Near the Minimizer Manifold",
+      "b": "Wastewater recycling and digital monitoring: Can Finland help Uzbekistan save water?",
       "terms": [
-        "more",
-        "results",
-        "state",
+        "less",
+        "much",
         "than"
       ],
       "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
     },
     {
-      "a": "After 15 Years of a Sleeping Beauty: Revitalizing and Extending the GPU Planner",
-      "b": "Google expands its tools for publishers as search traffic dries up",
+      "a": "Victoria’s election broke the two-party system – and it’s making the count more complex than ever",
+      "b": "2026’s BEST HOCKEY CONTENT CREATOR IS @sweetannieod 🎉 @MikeBartner & @JLazzy23 round out the podium, with over 2,000 total submissions and some tight races til the very end! Swipe to see each of the winners reactions 🤣 - X",
       "terms": [
-        "feature",
-        "more",
-        "while"
+        "2026",
+        "very"
       ],
       "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
     },
     {
-      "a": "A Preregistered Replication of TreeOPSD on Qwen3-4B",
-      "b": "Google expands its tools for publishers as search traffic dries up",
+      "a": "Victoria’s election broke the two-party system – and it’s making the count more complex than ever",
+      "b": "Wastewater recycling and digital monitoring: Can Finland help Uzbekistan save water?",
       "terms": [
-        "search",
-        "while"
+        "half",
+        "than"
       ],
       "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
     },
     {
-      "a": "Noise-Enabled Event-Domain Computing for Memristive Neural Hardware",
-      "b": "‘A gas tax is something I really support’: cracks appear in federal Labor as MPs call for ‘bold’ action from Albanese",
+      "a": "Our untitled open-world satirical action-adventure game set within the Absurdaverse will be published in partnership with Smilegate. “We’ve always enjoyed stories about misfits, and in this one, you will meet plenty of unusual and unhinged weirdos – and som - X",
+      "b": "With a Counterexample, Mathematicians Show That It’s an Unfair World",
       "terms": [
-        "exclusive",
-        "high"
-      ],
-      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
-    },
-    {
-      "a": "Noise-Enabled Event-Domain Computing for Memristive Neural Hardware",
-      "b": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
-      "terms": [
-        "like",
-        "responses",
-        "these"
-      ],
-      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
-    },
-    {
-      "a": "Greens set to be Victorian opposition after securing more seats than Labor in 2026 state election",
-      "b": "Palace & Sunderland eye Richarlison - Tuesday's gossip",
-      "terms": [
-        "more",
-        "tuesday"
+        "always",
+        "world"
       ],
       "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
     }
@@ -565,7 +493,7 @@
     {
       "domain": "Nước & năng lượng",
       "status": "Thiếu dữ liệu",
-      "note": "Chỉ 0 mục có tóm tắt dùng được; không tạo kết luận mạnh."
+      "note": "Chỉ 1 mục có tóm tắt dùng được; không tạo kết luận mạnh."
     },
     {
       "domain": "Google Trends",

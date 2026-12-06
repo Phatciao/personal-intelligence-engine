@@ -1,11 +1,41 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T07:46:40.479582+00:00",
-  "input_generated_at": "2026-12-05T07:46:40.430342+00:00",
+  "generated_at": "2026-12-06T07:32:53.758823+00:00",
+  "input_generated_at": "2026-12-06T07:32:53.717837+00:00",
   "method": "Quy tắc miễn phí: loại trùng URL/tiêu đề, ưu tiên mục có tóm tắt và link nguồn. Không dùng LLM; diễn giải chỉ là khung kiểm chứng, không phải phân tích chuyên gia.",
   "items_in": 150,
-  "items_after_dedup": 150,
+  "items_after_dedup": 149,
   "signals": [
+    {
+      "domain": "Thế giới",
+      "category": "world",
+      "title": "Man arrested as crowds begin to gather at Sydney’s Bondi beach to honour victims of terror attack",
+      "summary": "Large police presence in area ahead of event expected to draw about 15,000 people Get our breaking news email , free app or daily news podcast Jewish community members are beginning to gather at Sydney’s Bondi beach where there is a major security and police presence to remember the victims of a terror attack last December. About 15,000 people were expected to gather at Bondi Beach Park on Sunday evening for the Chabad of Bondi’s event, titled “We Are One – From Darkness to Light”. The event was touted as an opportunity to remember those lives lost, and find a way through collective grief to a celebration of Jewish identity. Continue reading...",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/06/bondi-beach-anniversary-terror-attack-we-are-one-event-ntwnfb",
+      "published_at": "2026-12-06T06:40:36+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 33
+    },
+    {
+      "domain": "Thế giới",
+      "category": "world",
+      "title": "Wilson government weighs cancellation of Melbourne Suburban Rail Loop as review into project ordered",
+      "summary": "Sir Rod Eddington to lead review into controversial transport development as new premier Jess Wilson asks whether SRL is in Victoria’s best interests Get our daily political email , free app or daily news podcast Victoria’s Coalition government will investigate cancelling Melbourne’s controversial Suburban Rail Loop in a three-month review of the costly project already under construction. Jess Wilson said the review, one of her first acts as premier, would determine whether the project’s eastern arm was worth progressing without the rest of the proposed loop. Sign up for Guardian Australia’s Politics, really newsletter here Continue reading...",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/06/wilson-government-weighs-cancellation-of-melbourne-suburban-rail-loop-as-review-into-project-ordered",
+      "published_at": "2026-12-06T03:55:29+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 33
+    },
     {
       "domain": "Thế giới",
       "category": "world",
@@ -19,67 +49,37 @@
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
       "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
       "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 36
-    },
-    {
-      "domain": "Thế giới",
-      "category": "world",
-      "title": "Voters prepare to drop their marbles in ‘uniquely Gambian’ electoral process",
-      "summary": "System dates back to colonial era and country’s first universal suffrage election, and endures due to simplicity and transparency In the nine presidential elections that the Gambia has held since independence in 1965, polling stations have echoed with the sound of glass marbles being dropped into metal drums. The voting system, unique to the small west African country, dates back to 1960 when the then British colony held its first election with universal suffrage. It is also used for parliamentary elections. It was instituted to solve two practical problems: low literacy rates of about 5-10%, and logistical difficulties stemming from the division of the country into two – a coastal colony centred on Bathurst (now Banjul) that extended about 10 miles inland, and the protectorate, a hinterland stretching 180 to 250 miles along both sides of the Gambia River into rural provinces. Continue reading...",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/world/2026/dec/03/gambia-election-voters-drop-marbles",
-      "published_at": "2026-12-03T05:00:42+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 34
-    },
-    {
-      "domain": "Thế giới",
-      "category": "world",
-      "title": "UAE exits Sudan alliance as it hopes UK will lift veto on UN secretary general candidate",
-      "summary": "Abu Dhabi’s withdrawal from Quad is apparent attempt to prove its commitment to a ceasefire and civilian rule in Sudan The United Arab Emirates has withdrawn from a diplomatic alliance in an apparent attempt to prove it is committed to a ceasefire and civilian rule in Sudan. The surprise initiative also appears to be linked to an effort to lift the British veto on a former UAE diplomat’s campaign to become the next UN secretary general. Abu Dhabi’s withdrawal from the Quad, a Sudan diplomatic grouping, is designed to show the UAE wants a ceasefire and a rapid transfer to civilian rule. The UAE has been accused of prolonging the Sudan civil war by arming the Rapid Support Forces, a faction accused of numerous war crimes. Continue reading...",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/world/2026/dec/02/uae-exits-sudan-quad-alliance-uk-veto-lana-nusseibeh-un-secretary-general",
-      "published_at": "2026-12-02T16:56:00+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
       "score": 33
     },
     {
       "domain": "AI & công nghệ",
       "category": "ai",
-      "title": "Rumors of the encryption AI apocalypse keep coming",
-      "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as soon as possible,\" declared a group of some of the world's most powerful tech companies. Rumors […]",
+      "title": "Ask HN: Are PRs still the right way to review AI written code?",
+      "summary": "PR's were created before AI. They assume the person who opened it wrote the code and understands it, but that isn't always true anymore! I'm wondering how you guys are dealing with them now, and whether the concept of a PR should be updated for modern times? If you have opinions or ideas, hit me up, I'd love to chat :) (@DavidEstrine on X) Comments URL: https://news.ycombinator.com/item?id=50780860 Points: 14 # Comments: 8",
+      "source": "Hacker News AI Discussions",
+      "url": "https://news.ycombinator.com/item?id=50780860",
+      "published_at": "2026-12-06T04:08:14+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 26
+    },
+    {
+      "domain": "AI & công nghệ",
+      "category": "ai",
+      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard […]",
       "source": "The Verge AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
-      "published_at": "2026-12-04T22:09:09+00:00",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "published_at": "2026-12-05T22:49:05+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
       "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
       "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
       "score": 23
-    },
-    {
-      "domain": "AI & công nghệ",
-      "category": "ai",
-      "title": "Silicon Valley, is this your king?",
-      "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Banking […]",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
-      "published_at": "2026-12-04T19:15:02+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 22
     },
     {
       "domain": "Sách",
@@ -99,11 +99,11 @@
     {
       "domain": "AI & công nghệ",
       "category": "ai",
-      "title": "Show HN: Pulse – Give your AI harnesses subscription usage context",
-      "summary": "I'm a broke student with ~$50/month spread across random-ass AI plans. I use Claude to distribute work so I built this so my agents know how much usage I have left and can spread work accordingly. Comments URL: https://news.ycombinator.com/item?id=50770648 Points: 3 # Comments: 1",
-      "source": "Hacker News AI Discussions",
-      "url": "https://github.com/ashwnn/pulse",
-      "published_at": "2026-12-05T05:36:30+00:00",
+      "title": "Rethinking governance for AI at scale",
+      "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to find them. That kind of frictionless experience starts at the blueprint…",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+      "published_at": "2026-12-03T14:00:00+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -114,11 +114,11 @@
     {
       "domain": "Sáng tạo nội dung",
       "category": "creator",
-      "title": "Decode chips keep getting faster. So, what slows them down next? We think KV cache swapping becomes the metric that matters most for agentic inference. Agents work in turns, and while one waits on a tool, its cache often leaves the chip. Every turn has to br - X",
-      "summary": "Decode chips keep getting faster. So, what slows them down next? We think KV cache swapping becomes the metric that matters most for agentic inference. Agents work in turns, and while one waits on a tool, its cache often leaves the chip. Every turn has to br X",
+      "title": "Thank you to everyone who participated in the @MarvelRivals Creator Awards. Whether you are a creator, a person who voted, or even a person who just wanted to watch. I appreciate you. I want to say as well a big thank you to my community for voting for me - X",
+      "summary": "Thank you to everyone who participated in the @MarvelRivals Creator Awards. Whether you are a creator, a person who voted, or even a person who just wanted to watch. I appreciate you. I want to say as well a big thank you to my community for voting for me X",
       "source": "Google News X Threads & Creator Discussions",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9rZzFMSkVBRE9ERFNqYXhNX19La0hOQlpsS0ZnQlUwQkh3VmU2QVFoZHBCXzFHMl9XVEVRUVFUYzZabzhlN0NoaU8xREF6R3FWQUtsZ1F0WDg4STN5eGpBc1FjVl8?oc=5",
-      "published_at": "2026-12-04T20:03:31+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04YkQyeVh3Qlo3Tkl6TWhSbVFiMy1yXzdldnVUUWNoZEFnd3V0cnVNMkFzVXp2YUJROGZIVkl2MG5IZmFndmhLYWFfQTJnclJPemVwODZRa29QQ1E?oc=5",
+      "published_at": "2026-12-05T22:49:23+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -129,11 +129,41 @@
     {
       "domain": "Sáng tạo nội dung",
       "category": "creator",
-      "title": "Talk about being on trend! Our adoptable budgies are rocking this year's Pantone color of the year, Aqua Splash. 💙🦜 Want to add a little color to your life? Adopt one of these cuties through the link in our bio! - TikTok",
-      "summary": "Talk about being on trend! Our adoptable budgies are rocking this year's Pantone color of the year, Aqua Splash. 💙🦜 Want to add a little color to your life? Adopt one of these cuties through the link in our bio! TikTok",
-      "source": "Google News TikTok & Short-form Video",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBQY0doWHVVWU9kWURNNUlubTViYXM5dHpFQzN1cExsTmY2SWhIRTNpUUg4OWNTSFdBb2FCNF80cE43OFRsalBoV0ZCUjdyNkJwYThUNl9IcGZJdG95RW9HSmRQbWNCaHFGX21UdHJlNjZKMUQxQUk3cFZXVTRDeEU?oc=5",
-      "published_at": "2026-12-05T00:00:08+00:00",
+      "title": "Ok fineeee one more thing before I get on a plane. T3 Code Mobile 2.5 is out too: configurable fonts, same thread row customizations as on desktop, and a small upgrade to the model picker. Resuming the app after a dropped connection is now up to 3x faster - X",
+      "summary": "Ok fineeee one more thing before I get on a plane. T3 Code Mobile 2.5 is out too: configurable fonts, same thread row customizations as on desktop, and a small upgrade to the model picker. Resuming the app after a dropped connection is now up to 3x faster X",
+      "source": "Google News X Threads & Creator Discussions",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5BV202bFlvSzdTSE9TYlNlZkl3WWRYYURoWkdrWkpHa2N4ZFEwakFTcTdHb2dkS09MeVA2YzdQZ0IzMGVSMmVrUS1rUzkwMHA0X0dydHBjT0xHVk9ndHFn?oc=5",
+      "published_at": "2026-12-05T22:43:46+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 20
+    },
+    {
+      "domain": "Sáng tạo nội dung",
+      "category": "creator",
+      "title": "The @meetmotes creator campaign continues with Epoch 2. Together with the Motes team, we are expanding our commitment to creators through current market conditions, extending the campaign by two months and doubling the total reward allocation. → Ep - X",
+      "summary": "The @meetmotes creator campaign continues with Epoch 2. Together with the Motes team, we are expanding our commitment to creators through current market conditions, extending the campaign by two months and doubling the total reward allocation. → Ep X",
+      "source": "Google News X Threads & Creator Discussions",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9sekJRT1h1a0l2bjA2WHM4R3RYandob0hRMlE3YzViMS0xN3d4M0Iwc203Z2VuTUZvSjFZb0ViTzZ6WlpqUVEzeTJPZW85T2pTWDFuamw1NXhwY3htYmc?oc=5",
+      "published_at": "2026-12-05T18:36:44+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 20
+    },
+    {
+      "domain": "Arsenal & Premier League",
+      "category": "football",
+      "title": "Preview: Tottenham Hotspur v Arsenal - Arsenal.com",
+      "summary": "Preview: Tottenham Hotspur v Arsenal Arsenal.com Tottenham vs Arsenal head-to-head record leaves Spurs needing to break a second curse Spurs Web Arsenal XI vs Tottenham: Predicted lineup and confirmed team news London Evening Standard",
+      "source": "Google News Arsenal",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNM01OUTF2dE1ReXVURWpPMEpBaGpjVUphcC1CZUZnTS1Vd3A3TDdxUFI3TWlqeVVwMmV2bG13bHRYTlgwTm5hVmg4ZHI2ZVNobDlWdWtmMmNlaTJtR3dTMGV0ZnVPQUVzRi1aY1ZneEtZQV85dDI3US0xcU1meENqV1M5bw?oc=5",
+      "published_at": "2026-12-05T07:49:29+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -142,73 +172,43 @@
       "score": 19
     },
     {
-      "domain": "Việt Nam",
-      "category": "vietnam",
-      "title": "220 ha 'đất vàng' Vũng Tàu Paradise trước ngày thu hồi",
-      "summary": "Nhiều công trình, tòa nhà tại khu đất Vũng Tàu Paradise hư hỏng, đổ sập, cỏ dại phủ kín, trái ngược với sân golf vẫn hoạt động, đón khách, trước thời điểm dự án bị TP HCM thông báo thu hồi.",
-      "source": "VnExpress Thời sự",
-      "url": "https://vnexpress.net/220-ha-dat-vang-vung-tau-paradise-truoc-ngay-thu-hoi-5151745.html",
-      "published_at": "2026-12-04T23:00:00+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 18
-    },
-    {
-      "domain": "Việt Nam",
-      "category": "vietnam",
-      "title": "'Hà Nội cần phối hợp liên vùng để giảm ô nhiễm không khí'",
-      "summary": "Phó chủ nhiệm Ủy ban Khoa học, Công nghệ và Môi trường Đỗ Đức Hồng Hà cho rằng để cải thiện chất lượng không khí, Hà Nội cần kiểm soát đồng bộ các nguồn phát thải, tăng cường phối hợp với các tỉnh lân cận.",
-      "source": "VnExpress Thời sự",
-      "url": "https://vnexpress.net/ha-noi-can-phoi-hop-lien-vung-de-giam-o-nhiem-khong-khi-5151750.html",
-      "published_at": "2026-12-04T22:00:00+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 18
-    },
-    {
-      "domain": "Arsenal & Premier League",
-      "category": "football",
-      "title": "European giants eye Donnarumma - Saturday's gossip",
-      "summary": "Manchester City look to retain Gianluigi Donnarumma amid European interest, Liverpool weigh up whether to sign Ronald Araujo permanently and Napoli eye Aston Villa's Tammy Abraham.",
-      "source": "BBC Sport Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwn70j4pnd5ko?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-04T22:51:24+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 18
-    },
-    {
-      "domain": "Arsenal & Premier League",
-      "category": "football",
-      "title": "Fans will start to trust me when Man Utd win games - Pochettino",
-      "summary": "Manchester United head coach Mauricio Pochettino accepts that some of the club's supporters \"don't trust\" him currently but says that will change when the Red Devils start to win games.",
-      "source": "BBC Sport Football",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c6zxv1xgyv08o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-04T18:49:00+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 18
-    },
-    {
-      "domain": "Sáng tạo nội dung",
-      "category": "creator",
-      "title": "The human centipede that is AI Twitter",
-      "summary": "Article URL: https://www.lesswrong.com/posts/Ctia6zyXF69N3tzhv/the-vast-human-centipede-that-is-ai-twitter Comments URL: https://news.ycombinator.com/item?id=50769756 Points: 6 # Comments: 1",
+      "domain": "Sách",
+      "category": "books",
+      "title": "Production Companies, Literary Agents, Foreign Languages: AI-Driven Scams",
+      "summary": "Article URL: https://writerbeware.blog/2026/08/28/production-companies-literary-agents-foreign-languages-ai-driven-scams-continue-to-morph/ Comments URL: https://news.ycombinator.com/item?id=50779873 Points: 2 # Comments: 0",
       "source": "Hacker News AI Discussions",
-      "url": "https://www.lesswrong.com/posts/Ctia6zyXF69N3tzhv/the-vast-human-centipede-that-is-ai-twitter",
-      "published_at": "2026-12-05T03:01:27+00:00",
+      "url": "https://writerbeware.blog/2026/08/28/production-companies-literary-agents-foreign-languages-ai-driven-scams-continue-to-morph/",
+      "published_at": "2026-12-06T01:18:52+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 19
+    },
+    {
+      "domain": "Arsenal & Premier League",
+      "category": "football",
+      "title": "Barrow through to FA Cup third round after dramatic penalty shoot-out",
+      "summary": "Innes Cameron scores the decisive penalty as Barrow become the first non-league side into the FA Cup third round after a dramatic win over National League rivals Kidderminster Harriers.",
+      "source": "BBC Sport Football",
+      "url": "https://www.bbc.co.uk/sport/football/videos/crkgvy7xvxxpo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-06T00:41:29+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 18
+    },
+    {
+      "domain": "Arsenal & Premier League",
+      "category": "football",
+      "title": "Did protest delay help Man Utd 'play angry' against Coventry?",
+      "summary": "Match of the Day's Joe Hart and Jermain Defoe discuss how Manchester United \"played angry\" in their 3-1 win over Coventry City, delayed after a protest at United Carrington training ground.",
+      "source": "BBC Sport Football",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cjp3v223ggwxo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-05T23:55:17+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -219,11 +219,26 @@
     {
       "domain": "Việt Nam",
       "category": "vietnam",
-      "title": "Vietjet ra mắt giao diện website mới",
-      "summary": "Giao diện website mới của Vietjet giúp đơn giản hóa thao tác đặt vé, tích hợp quản lý chuyến bay và dịch vụ du lịch, giúp chủ động lựa chọn tiện ích, ngân sách.",
-      "source": "VnExpress Kinh doanh",
-      "url": "https://vnexpress.net/vietjet-ra-mat-giao-dien-website-moi-5152719.html",
-      "published_at": "2026-12-05T07:30:00+00:00",
+      "title": "Giấc mơ tháp lúc lắc của 'dị nhân' sáng chế",
+      "summary": "Là người Việt đầu tiên được Mỹ cấp bằng sáng chế, tác giả hệ thống phun nước cầu Rồng, ông Phan Đình Phương đau đáu gọi vốn cho dự án tòa tháp biết quay tròn, lúc lắc bên sông Hàn.",
+      "source": "VnExpress Thời sự",
+      "url": "https://vnexpress.net/giac-mo-thap-luc-lac-cua-di-nhan-sang-che-5151169.html",
+      "published_at": "2026-12-05T23:00:00+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 18
+    },
+    {
+      "domain": "Việt Nam",
+      "category": "vietnam",
+      "title": "Áp thấp nhiệt đới hình thành trên Biển Đông",
+      "summary": "Trưa 6/12, áp thấp nhiệt đới hình thành trên vùng biển phía nam đặc khu Hoàng Sa, dự báo di chuyển theo hướng bắc tây bắc rồi suy yếu thành vùng áp thấp.",
+      "source": "VnExpress Thời sự",
+      "url": "https://vnexpress.net/ap-thap-nhiet-doi-hinh-thanh-tren-bien-dong-5152938.html",
+      "published_at": "2026-12-06T05:21:39+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -232,13 +247,13 @@
       "score": 17
     },
     {
-      "domain": "Arsenal & Premier League",
-      "category": "football",
-      "title": "Man-management is harder without full control of your club - Pulis",
-      "summary": "BBC Sport columnist Tony Pulis explains why psychology and man-management is still a big part of being a manager, but is more difficult in the modern game.",
-      "source": "BBC Sport Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqly4m78er66o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-05T07:12:34+00:00",
+      "domain": "Việt Nam",
+      "category": "vietnam",
+      "title": "Người cứu bạn trước mũi tàu hỏa dự định mua gạo giúp xóm ăn Tết",
+      "summary": "Ông Thân Nhơn, người cứu bạn thoát khỏi mũi tàu hỏa trong gang tấc, dự định trích một phần tiền khen thưởng mua gạo hỗ trợ hộ khó khăn trong thôn dịp Tết.",
+      "source": "VnExpress Thời sự",
+      "url": "https://vnexpress.net/nguoi-cuu-ban-truoc-mui-tau-hoa-du-dinh-mua-gao-giup-xom-an-tet-5152902.html",
+      "published_at": "2026-12-06T05:09:17+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -259,22 +274,7 @@
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
       "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
       "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 17
-    },
-    {
-      "domain": "Sách",
-      "category": "books",
-      "title": "What was coding?",
-      "summary": "AI now writes much of our software. Some developers mourn; others rejoice. But coding was just one season of programming - by Samuel Arbesman Read on Aeon",
-      "source": "Aeon Essays",
-      "url": "https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too",
-      "published_at": "2026-12-01T11:00:00+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 12
+      "score": 14
     }
   ],
   "themes": [
@@ -284,23 +284,37 @@
       "status": "Mẫu hình cần kiểm chứng",
       "reading": "Nhiều tin về giá, tiền tệ hoặc nguồn cung có thể cùng phản ánh áp lực chi phí. Cần kiểm tra chỉ số gốc, mốc thời gian và xem các bài có thực sự nói về cùng một cơ chế hay không.",
       "falsifier": "Bác bỏ giả thuyết nếu dữ liệu gốc không xác nhận diễn biến giá/nguồn cung hoặc các bài nói về thị trường và thời kỳ không liên quan.",
-      "evidence_count": 2,
-      "source_count": 2,
+      "evidence_count": 4,
+      "source_count": 4,
       "source_note": "Có nhiều nguồn trong batch",
       "evidence": [
+        {
+          "title": "Barrow seeking third term in Gambia's presidential election",
+          "source": "Deutsche Welle World",
+          "url": "https://www.dw.com/en/barrow-seeking-third-term-in-gambia-s-presidential-election/a-80147951?maca=en-rss-en-all-1573-xml-mrss",
+          "published_at": "2026-12-06T05:56:00+00:00",
+          "summary": "Polls show incumbent Adama Barrow is on course for a third election victory, despite rising voter concern about inflation and the country's unstable electricity supply."
+        },
+        {
+          "title": "Vĩnh Long hướng đến trung tâm năng lượng tái tạo ở miền Tây",
+          "source": "VnExpress Thời sự",
+          "url": "https://vnexpress.net/vinh-long-huong-den-trung-tam-nang-luong-tai-tao-o-mien-tay-5152364.html",
+          "published_at": "2026-12-06T00:00:00+00:00",
+          "summary": "Với lợi thế bờ biển dài 130 km và hành lang kinh tế mở, Vĩnh Long đẩy mạnh phát triển năng lượng tái tạo nhằm tạo động lực tăng trưởng xanh, thu hút đầu tư."
+        },
+        {
+          "title": "Qatar mất hàng tỷ USD vì eo biển Hormuz",
+          "source": "VnExpress Kinh doanh",
+          "url": "https://vnexpress.net/qatar-mat-hang-ty-usd-vi-eo-bien-hormuz-5152896.html",
+          "published_at": "2026-12-06T04:13:30+00:00",
+          "summary": "Bộ trưởng Năng lượng Qatar cho biết 2026 là năm tồi tệ và đáng quên với họ, khi nguồn thu sụt giảm nghiêm trọng vì gián đoạn tại Hormuz."
+        },
         {
           "title": "OECD upgrades UK growth outlook but says inflation risks remain",
           "source": "BBC Business",
           "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-04T12:17:21+00:00",
           "summary": "The research organisation says higher energy costs and weather volatility could undermine growth next year."
-        },
-        {
-          "title": "India warns on inflation and makes biggest rate rise in four years - Financial Times",
-          "source": "Financial Times via Google News",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZTJlUUlYdjZwakpGYkxZWUZDWUExVTlVRjR1eURvbkhFQU81WTFrYkhOVHhHcDM3eThOYmpHSk5pWFctV3h6aFd6X2dESkpCNnV0LUZUemRZbmhpTzNMNTdYY0h6U2RjRlpPdC02V1BtQnhMN2FqVmFhemlVTVNsRk15NU8?oc=5",
-          "published_at": "2026-12-04T07:01:45+00:00",
-          "summary": "India warns on inflation and makes biggest rate rise in four years Financial Times"
         }
       ]
     },
@@ -315,32 +329,32 @@
       "source_note": "Có nhiều nguồn trong batch",
       "evidence": [
         {
-          "title": "Decode chips keep getting faster. So, what slows them down next? We think KV cache swapping becomes the metric that matters most for agentic inference. Agents work in turns, and while one waits on a tool, its cache often leaves the chip. Every turn has to br - X",
-          "source": "Google News X Threads & Creator Discussions",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9rZzFMSkVBRE9ERFNqYXhNX19La0hOQlpsS0ZnQlUwQkh3VmU2QVFoZHBCXzFHMl9XVEVRUVFUYzZabzhlN0NoaU8xREF6R3FWQUtsZ1F0WDg4STN5eGpBc1FjVl8?oc=5",
-          "published_at": "2026-12-04T20:03:31+00:00",
-          "summary": "Decode chips keep getting faster. So, what slows them down next? We think KV cache swapping becomes the metric that matters most for agentic inference. Agents work in turns, and while one waits on a tool, its cache often leaves the chip. Every turn has to br X"
+          "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+          "source": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+          "published_at": "2026-12-05T22:49:05+00:00",
+          "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard […]"
         },
         {
-          "title": "Show HN: Dani, a team of AI agents that works on your own computer",
+          "title": "Gas workers in Lima uncover two pre-Hispanic tombs with human remains and Chancay figures",
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/06/gas-workers-in-lima-uncover-two-pre-hispanic-tombs-with-human-remains-and-chancay-figures",
+          "published_at": "2026-12-06T06:33:26+00:00",
+          "summary": "Workers from the distributor Cálidda discover pre-Hispanic remains in Peru: two burials with eight ceramics in Lima's Puente Piedra district."
+        },
+        {
+          "title": "Apple can beat instinct and muse at the personal AI agents game",
           "source": "Hacker News AI Discussions",
-          "url": "https://dani.danlab.dev",
-          "published_at": "2026-12-05T05:14:00+00:00",
-          "summary": "Article URL: https://dani.danlab.dev Comments URL: https://news.ycombinator.com/item?id=50770524 Points: 2 # Comments: 0"
+          "url": "https://www.notespink.com",
+          "published_at": "2026-12-06T06:06:45+00:00",
+          "summary": "Article URL: https://www.notespink.com Comments URL: https://news.ycombinator.com/item?id=50781419 Points: 1 # Comments: 2"
         },
         {
-          "title": "Meta dự định tạo thiết bị 'giống smartphone'",
-          "source": "VnExpress Khoa học công nghệ",
-          "url": "https://vnexpress.net/meta-du-dinh-tao-thiet-bi-giong-smartphone-5152555.html",
-          "published_at": "2026-12-05T05:00:00+00:00",
-          "summary": "Meta đang nghiên cứu thiết bị có màn hình cảm ứng, hình dáng tương tự smartphone, tập trung vào trải nghiệm tác nhân AI."
-        },
-        {
-          "title": "Show HN: Uikits.tech – 84 open-source UI Skill Packs for AI coding agents",
+          "title": "I let an AI agent organise my life and it became weirdly protective of me",
           "source": "Hacker News AI Discussions",
-          "url": "https://uikits.tech",
-          "published_at": "2026-12-05T05:39:49+00:00",
-          "summary": "Article URL: https://uikits.tech Comments URL: https://news.ycombinator.com/item?id=50770664 Points: 3 # Comments: 1"
+          "url": "https://www.bbc.co.uk/news/articles/cxvg21mzypyyo",
+          "published_at": "2026-12-06T04:28:35+00:00",
+          "summary": "Article URL: https://www.bbc.co.uk/news/articles/cxvg21mzypyyo Comments URL: https://news.ycombinator.com/item?id=50780961 Points: 3 # Comments: 1"
         }
       ]
     },
@@ -351,7 +365,7 @@
       "reading": "Các diễn biến chính trị và thương mại có thể ảnh hưởng đến vận tải, giá đầu vào hoặc quyết định đầu tư. Chưa thể suy ra tác động tới Việt Nam nếu chưa biết tuyến hàng, mặt hàng và mức độ phơi nhiễm.",
       "falsifier": "Bác bỏ nếu chưa có thay đổi chính sách/luồng hàng thực tế hoặc mặt hàng liên quan không gắn với Việt Nam.",
       "evidence_count": 4,
-      "source_count": 2,
+      "source_count": 3,
       "source_note": "Có nhiều nguồn trong batch",
       "evidence": [
         {
@@ -362,25 +376,65 @@
           "summary": "Abu Dhabi’s withdrawal from Quad is apparent attempt to prove its commitment to a ceasefire and civilian rule in Sudan The United Arab Emirates has withdrawn from a diplomatic alliance in an apparent attempt to prove it is committed to a ceasefire and civilian rule in Sudan. The surprise initiative also appears to be linked to an effort to lift the British veto on a former UAE diplomat’s campaign to become the next UN secretary general. Abu Dhabi’s withdrawal from the Quad, a Sudan diplomatic gr"
         },
         {
-          "title": "Security Council LIVE: Yemen’s renewed war drives record hunger and mass displacement",
-          "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168917",
-          "published_at": "2026-12-02T12:00:00+00:00",
-          "summary": "The relative calm that followed Yemen’s 2022 truce has collapsed. Renewed fighting, economic freefall and shrinking aid budgets are pushing needs ever higher. The Security Council is in session to discuss the faltering peace effort and a humanitarian crisis that aid agencies warn is getting worse by the week. Follow below for live coverage."
+          "title": "China’s electric vehicle price war is coming to Britain, Geely boss says",
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/business/2026/dec/05/china-electric-vehicle-price-war-coming-to-uk-geely-boss-says",
+          "published_at": "2026-12-05T11:00:24+00:00",
+          "summary": "Chinese exporters see UK as attractive because it is one of wealthiest car markets and has not imposed steep tariffs New Chinese entrants to the British car market could prompt manufacturers to drop prices, as they export their home country’s brutal electric vehicle price war, according to the UK boss of one brand. Michael Yang, the UK managing director of Geely Auto, said he believed newer manufacturers would offer lower-priced models in the UK with “more price competition”. Continue reading..."
         },
         {
-          "title": "Gaza: Suspected meningitis cases quadruple",
-          "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168934",
-          "published_at": "2026-12-04T12:00:00+00:00",
-          "summary": "More than 570 suspected cases of meningitis have been reported in war-torn Gaza since mid-October, the World Health Organization (WHO) said on Friday, highlighting a worsening humanitarian situation as temperatures plummet."
+          "title": "War has made Iran 'stronger', foreign minister claims in defiant speech at Doha Forum",
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/05/war-has-made-iran-stronger-foreign-minister-claims-in-defiant-speech-at-doha-forum",
+          "published_at": "2026-12-05T17:55:21+00:00",
+          "summary": "Iran's foreign minister warned that tensions with Washington could spiral out of control, saying Tehran was prepared for further fighting but remained open to talks. He also addressed Iran's nuclear programme, Gulf security and the war in Lebanon."
         },
         {
-          "title": "Born amid the floods of Gaza: UN calls for removal of aid barriers",
-          "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168930",
-          "published_at": "2026-12-04T12:00:00+00:00",
-          "summary": "In a camp for displaced Palestinians just west of war-ravaged Gaza City, Nour Khalifa holds her baby, born just a day earlier, surrounded by rainwater that has flooded her tent where she and her children are staying."
+          "title": "Iran says 5 tankers 'struck by explosions' in Strait of Hormuz",
+          "source": "Deutsche Welle World",
+          "url": "https://www.dw.com/en/iran-says-5-tankers-struck-by-explosions-in-strait-of-hormuz/a-80151330?maca=en-rss-en-all-1573-xml-mrss",
+          "published_at": "2026-12-05T22:20:00+00:00",
+          "summary": "Tehran has kept the strategic strait largely closed for around ten months since the US and Israel launched their war. While some tankers have gotten through, the number is massively reduced from before the war."
+        }
+      ]
+    },
+    {
+      "id": "vietnam_business",
+      "title": "Việt Nam: chính sách và điều kiện kinh doanh",
+      "status": "Mẫu hình cần kiểm chứng",
+      "reading": "Chỉ đáng nâng thành tín hiệu khi có văn bản hoặc số liệu gốc, phạm vi áp dụng và nhóm chịu tác động xác định được. Tin kinh doanh đơn lẻ chưa đủ để kết luận xu hướng kinh tế Việt Nam.",
+      "falsifier": "Bác bỏ nếu không có văn bản/số liệu gốc hoặc nội dung không tạo thay đổi đáng kể với doanh nghiệp.",
+      "evidence_count": 4,
+      "source_count": 2,
+      "source_note": "Có nhiều nguồn trong batch",
+      "evidence": [
+        {
+          "title": "Vĩnh Long đẩy mạnh hoàn thiện thủ tục dự án cao tốc nối TP HCM - Cần Thơ",
+          "source": "VnExpress Thời sự",
+          "url": "https://vnexpress.net/vinh-long-day-manh-hoan-thien-thu-tuc-du-an-cao-toc-noi-tp-hcm-can-tho-5152531.html",
+          "published_at": "2026-12-06T02:00:00+00:00",
+          "summary": "Lãnh đạo tỉnh Vĩnh Long yêu cầu đến cuối năm phải hoàn thiện thủ tục dự án cao tốc kết nối TPHCM - miền Tây, trình cấp thẩm quyền quyết định chủ trương đầu tư."
+        },
+        {
+          "title": "Vĩnh Long hướng đến trung tâm năng lượng tái tạo ở miền Tây",
+          "source": "VnExpress Thời sự",
+          "url": "https://vnexpress.net/vinh-long-huong-den-trung-tam-nang-luong-tai-tao-o-mien-tay-5152364.html",
+          "published_at": "2026-12-06T00:00:00+00:00",
+          "summary": "Với lợi thế bờ biển dài 130 km và hành lang kinh tế mở, Vĩnh Long đẩy mạnh phát triển năng lượng tái tạo nhằm tạo động lực tăng trưởng xanh, thu hút đầu tư."
+        },
+        {
+          "title": "Shake Shack công bố thực đơn cho thị trường Việt Nam",
+          "source": "VnExpress Kinh doanh",
+          "url": "https://vnexpress.net/shake-shack-cong-bo-thuc-don-cho-thi-truong-viet-nam-5150804.html",
+          "published_at": "2026-12-05T10:00:00+00:00",
+          "summary": "Thực đơn của Shake Shack tại Thảo Điền là sự kết hợp các món burger đặc trưng New York với những sáng tạo lấy cảm hứng từ cà phê sữa, sinh tố bơ và chè Việt."
+        },
+        {
+          "title": "Warren Buffett: Mua nhà là một trong những khoản đầu tư tốt nhất",
+          "source": "VnExpress Kinh doanh",
+          "url": "https://vnexpress.net/warren-buffett-mua-nha-la-mot-trong-nhung-khoan-dau-tu-tot-nhat-5152929.html",
+          "published_at": "2026-12-06T04:55:49+00:00",
+          "summary": "Tỷ phú đầu tư quá cố tin rằng sở hữu nhà là quyết định tài chính khôn ngoan, dù chưa chắc sinh lời nhiều nhất."
         }
       ]
     }
@@ -389,23 +443,23 @@
     {
       "category": "ai",
       "domain": "AI & công nghệ",
-      "items": 36,
-      "usable": 36,
-      "sources": 8
+      "items": 34,
+      "usable": 34,
+      "sources": 7
     },
     {
       "category": "world",
       "domain": "Thế giới",
       "items": 65,
       "usable": 65,
-      "sources": 11
+      "sources": 12
     },
     {
       "category": "vietnam",
       "domain": "Việt Nam",
-      "items": 18,
-      "usable": 18,
-      "sources": 4
+      "items": 19,
+      "usable": 19,
+      "sources": 3
     },
     {
       "category": "water",
@@ -417,81 +471,91 @@
     {
       "category": "football",
       "domain": "Arsenal & Premier League",
-      "items": 18,
-      "usable": 18,
-      "sources": 3
+      "items": 19,
+      "usable": 19,
+      "sources": 2
     },
     {
       "category": "books",
       "domain": "Sách",
-      "items": 3,
-      "usable": 3,
-      "sources": 2
+      "items": 4,
+      "usable": 4,
+      "sources": 3
     },
     {
       "category": "creator",
       "domain": "Sáng tạo nội dung",
-      "items": 10,
-      "usable": 10,
-      "sources": 5
+      "items": 7,
+      "usable": 7,
+      "sources": 3
     },
     {
       "category": "trends",
       "domain": "Google Trends",
-      "items": 0,
+      "items": 1,
       "usable": 0,
       "sources": 0
     }
   ],
   "links": [
     {
-      "a": "Voters prepare to drop their marbles in ‘uniquely Gambian’ electoral process",
-      "b": "Ron Johnson: Building the Apple Store with Steve Jobs",
+      "a": "Man arrested as crowds begin to gather at Sydney’s Bondi beach to honour victims of terror attack",
+      "b": "Preview: Tottenham Hotspur v Arsenal - Arsenal.com",
       "terms": [
-        "first",
-        "small"
+        "evening",
+        "news"
       ],
       "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
     },
     {
-      "a": "Rumors of the encryption AI apocalypse keep coming",
-      "b": "Decode chips keep getting faster. So, what slows them down next? We think KV cache swapping becomes the metric that matters most for agentic inference. Agents work in turns, and while one waits on a tool, its cache often leaves the chip. Every turn has to br - X",
+      "a": "Man arrested as crowds begin to gather at Sydney’s Bondi beach to honour victims of terror attack",
+      "b": "Production Companies, Literary Agents, Foreign Languages: AI-Driven Scams",
       "terms": [
-        "keep",
-        "most"
+        "continue",
+        "news"
       ],
       "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
     },
     {
-      "a": "Rumors of the encryption AI apocalypse keep coming",
-      "b": "What was coding?",
+      "a": "Wilson government weighs cancellation of Melbourne Suburban Rail Loop as review into project ordered",
+      "b": "Ask HN: Are PRs still the right way to review AI written code?",
       "terms": [
-        "read",
-        "some"
+        "news",
+        "review",
+        "whether"
       ],
       "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
     },
     {
-      "a": "Silicon Valley, is this your king?",
-      "b": "Man-management is harder without full control of your club - Pulis",
+      "a": "Wilson government weighs cancellation of Melbourne Suburban Rail Loop as review into project ordered",
+      "b": "Production Companies, Literary Agents, Foreign Languages: AI-Driven Scams",
       "terms": [
-        "without",
-        "your"
+        "continue",
+        "news"
       ],
       "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
     },
     {
-      "a": "Show HN: Pulse – Give your AI harnesses subscription usage context",
-      "b": "Decode chips keep getting faster. So, what slows them down next? We think KV cache swapping becomes the metric that matters most for agentic inference. Agents work in turns, and while one waits on a tool, its cache often leaves the chip. Every turn has to br - X",
+      "a": "Ask HN: Are PRs still the right way to review AI written code?",
+      "b": "Thank you to everyone who participated in the @MarvelRivals Creator Awards. Whether you are a creator, a person who voted, or even a person who just wanted to watch. I appreciate you. I want to say as well a big thank you to my community for voting for me - X",
       "terms": [
-        "agents",
-        "work"
+        "person",
+        "whether"
       ],
       "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
     },
     {
-      "a": "Show HN: Pulse – Give your AI harnesses subscription usage context",
-      "b": "The human centipede that is AI Twitter",
+      "a": "Ask HN: Are PRs still the right way to review AI written code?",
+      "b": "Ok fineeee one more thing before I get on a plane. T3 Code Mobile 2.5 is out too: configurable fonts, same thread row customizations as on desktop, and a small upgrade to the model picker. Resuming the app after a dropped connection is now up to 3x faster - X",
+      "terms": [
+        "before",
+        "code"
+      ],
+      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
+    },
+    {
+      "a": "Ask HN: Are PRs still the right way to review AI written code?",
+      "b": "Production Companies, Literary Agents, Foreign Languages: AI-Driven Scams",
       "terms": [
         "comments",
         "https",
@@ -503,11 +567,11 @@
       "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
     },
     {
-      "a": "Talk about being on trend! Our adoptable budgies are rocking this year's Pantone color of the year, Aqua Splash. 💙🦜 Want to add a little color to your life? Adopt one of these cuties through the link in our bio! - TikTok",
-      "b": "Man-management is harder without full control of your club - Pulis",
+      "a": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "b": "Did protest delay help Man Utd 'play angry' against Coventry?",
       "terms": [
-        "being",
-        "your"
+        "against",
+        "play"
       ],
       "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
     }

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T10:57:02.355945+00:00",
-  "input_generated_at": "2026-12-08T10:57:02.311084+00:00",
+  "generated_at": "2026-12-09T11:22:37.050038+00:00",
+  "input_generated_at": "2026-12-09T11:22:37.006327+00:00",
   "method": "Quy tắc miễn phí: loại trùng URL/tiêu đề, ưu tiên mục có tóm tắt và link nguồn. Không dùng LLM; diễn giải chỉ là khung kiểm chứng, không phải phân tích chuyên gia.",
   "items_in": 150,
   "items_after_dedup": 150,
@@ -9,11 +9,11 @@
     {
       "domain": "AI & công nghệ",
       "category": "ai",
-      "title": "Adaptive Curriculum Learning with Difficulty-Conditioned Entropy Regularization for RL Fine-Tuning of Large Language Models",
-      "summary": "arXiv:2612.08005v1 Announce Type: new Abstract: Reinforcement learning (RL) fine-tuning has been shown to significantly improve reasoning capabilities of large language models (LLMs). However, during early training stages of hard tasks, base model rarely solves a problem and reward signal becomes very sparse, making early-stage RL optimization challenging and very inefficient. In addition, using a flat entropy regularization to encourage exploration for hard tasks is suboptimal. We propose combining adaptive curriculum RL training with difficulty based entropy regularization to enhance Reinforce Leave-One-Out (RLOO) algorithm. Specifically, adaptively increasing curriculum complexity based on training accuracy allows the model to warm up fast on easier examples to reach acceptable accuracy, then gradually transition toward more difficult reasoning tasks. In addition, difficulty-conditioned entropy regularization encourages more exploration for difficult examples while avoids unnecessary exploration noise for easier ones. For the Countdown arithmetic reasoning, our proposed combined technique achieves up to 44.7\\% and 51.2\\% pass@1 on medium and hard difficulty questions respectivel",
-      "source": "arXiv Machine Learning",
-      "url": "https://arxiv.org/abs/2612.08005",
-      "published_at": "2026-12-08T05:00:00+00:00",
+      "title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
+      "summary": "arXiv:2612.11759v1 Announce Type: new Abstract: Deploying Large Language Models in automated medical screening and recommendation systems requires balanc- ing clinical precision with empathetic, patient-centred communi- cation. However, traditional language metrics fail to assess clinical safety, and standard evaluation paradigms struggle with the structural tension between optimizing empathy and maintaining factual accuracy, often leading to ungrounded medical advice, sycophantic compliance, or cold, preachy refusals. To address these challenges, this paper presents a safety-gated, dual-pillar quantitative evaluation framework. Our approach decouples evaluation into clinical integrity (SI ) and relational empathy (SE ), introducing two primary indices: the Clinical Chatbot Index (CCI) for standard clinical intake and the Informative Warm Refusal Index (IWRI) for managing unsafe or out-of-scope requests. We benchmark five frontier and domain-specialized LLMs (Gemma 4, Qwen-3.6, MedGemma-1.5, Gemini 3.5, and ChatGPT-5.5) across a curated dataset of 500 physical and mental health queries. Experimental results demonstrate that frontier generalists achieve superior performance, led by ",
+      "source": "arXiv AI",
+      "url": "https://arxiv.org/abs/2612.11759",
+      "published_at": "2026-12-09T05:00:00+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -24,11 +24,11 @@
     {
       "domain": "AI & công nghệ",
       "category": "ai",
-      "title": "A Temporal Concept Bottleneck Model for Interpretable Early Warning of Sepsis",
-      "summary": "arXiv:2612.08008v1 Announce Type: new Abstract: Most sepsis early-warning models on the PhysioNet/CinC 2019 benchmark are black boxes, and the ones that carry an explanation use post-hoc methods (SHAP, attention) on an already-trained model, which cannot be audited or corrected at the level of clinical concepts. We propose a temporal concept bottleneck model: a causal GRU concept encoder updates an estimate of each clinical concept hour-by-hour, and a task head predicts sepsis from the concept vector alone, so every prediction is a function of named concepts and supports concept-level intervention. The concepts are the standard SIRS/qSOFA/SOFA sub-scores and shock index, computed from closed-form clinical formulas, so the encoder is trained by self-supervision with no manual labels and no LLM. On the full dataset (40,336 ICU stays, 1.55M patient-hours), scored with the official utility metric over 10 seeds with paired significance testing, the model reaches a mean utility of 0.292, against 0.201 for a static concept-only baseline and 0.399 for a black-box XGBoost model. The improvement over the static baseline is +0.091 (95% bootstrap CI [+0.078, +0.105], Wilcoxon p=0.002) and surv",
-      "source": "arXiv Machine Learning",
-      "url": "https://arxiv.org/abs/2612.08008",
-      "published_at": "2026-12-08T05:00:00+00:00",
+      "title": "Graph-Grounded Multimodal Agent for Trustworthy Power-Line Operations and Maintenance",
+      "summary": "arXiv:2612.11766v1 Announce Type: new Abstract: Trustworthy operations and maintenance (O&M) decision support for power transmission infrastructure requires more than detecting faults in UAV imagery: defects must be linked to component information, severity, engineering knowledge, and operational risk. We propose a graph-grounded, physics-aware multimodal agentic framework that combines three evidence streams: structured visual claims from a fine-tuned YOLO model and a vision-language model adapted through Many-Shot In-Context Learning; an expert-curated knowledge graph of components, defects, severities, failure modes, engineering standards, risks, and maintenance actions; and physics-informed simulation data demonstrated through a reduced-order Stockbridge-damper case study. An agentic workflow validates visual claims against graph and physics evidence, then generates severity-conditioned maintenance actions and work orders under deterministic guardrails. The resulting decisions are auditable and traceable from image to work order. On a held-out validation set of 51 samples, the perception pipeline achieved an F1 score of 0.83. Human evaluation of 11 work orders yielded a knowled",
+      "source": "arXiv AI",
+      "url": "https://arxiv.org/abs/2612.11766",
+      "published_at": "2026-12-09T05:00:00+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -39,11 +39,26 @@
     {
       "domain": "AI & công nghệ",
       "category": "ai",
-      "title": "LAGEN: Are Vision-Language Agents Latency Aware?",
-      "summary": "arXiv:2612.08038v1 Announce Type: new Abstract: Foundation-model agents, such as vision-language-action (VLA) policies, suffer from action latency: the environment keeps changing while the policy computes. Faster inference reduces this delay but does not eliminate it, and training with a delay chosen in advance may not match the target deployment. Current benchmarks hide the problem by pausing the environment during inference; evaluated in real time on an RTX 3090 GPU, VLA policies on 12 environments retain a median of only 6.6% of their zero-latency return. We study how to estimate the residual latency of a deployment, adapt a policy to it, and determine when the adaptation transfers. We introduce a latency profiling and replay framework that models which delays occur and whether large delays occur on consecutive requests, then replays new delay sequences in simulation. We find that (1) Across five GPU types, three tasks, and two models, Temporal replay best matches hardware-timed performance, reducing normalized mean absolute error (NMAE) from 8.93 to 3.81 percentage points compared with a fixed mean delay. (2) Training under the target profile improves hardware-timed return in a",
-      "source": "arXiv Machine Learning",
-      "url": "https://arxiv.org/abs/2612.08038",
-      "published_at": "2026-12-08T05:00:00+00:00",
+      "title": "Can Large Language Models Pilot UAVs? A Capability-Boundary Study",
+      "summary": "arXiv:2612.11870v1 Announce Type: new Abstract: Generalist language models are increasingly proposed as controllers for embodied agents, but their ability to pilot unmanned aerial vehicles (UAVs) on long-horizon, partially observed missions remains unclear. We introduce AeroLab, a frozen, latency-aware benchmark spanning bridge inspection, powerline inspection, industrial indoor navigation, and disaster response. Classical, learned, and language-model policies share a shaped-velocity interface above a conventional flight controller, with held-out mission splits and sensor-distribution shifts. Under a locked 130-run protocol, a persistent-map planner achieves 70.6% weighted progress and completes half the held-out missions, whereas language-model pilots remain below 10% progress and record 0/17 strict completions, failing at the first clearance-critical detour. The same models reliably decompose multi-stage missions (structural score 0.919) and ground scenes and intents, separating high-level mission reasoning from closed-loop navigation. An 18-episode frontier-model extension exposes a distinct throughput barrier: models score 0% progress, with 5-13 seconds per generation yielding ",
+      "source": "arXiv AI",
+      "url": "https://arxiv.org/abs/2612.11870",
+      "published_at": "2026-12-09T05:00:00+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 37
+    },
+    {
+      "domain": "Sách",
+      "category": "books",
+      "title": "PreReviewBench: Benchmarking LLMs for Editorial Desk Screening in Scholarly Publishing",
+      "summary": "arXiv:2612.11746v1 Announce Type: cross Abstract: Before any reviewer is assigned, a journal editor decides whether a manuscript merits external review. Yet this routine desk screening has no benchmark. We present PreReviewBench, the first controlled benchmark for journal desk screening. Because real desk decisions are confidential, we pair Web of Science papers published in 2025 with journals to construct proxy labels: true matches, within-field caliber surpluses and deficits, and cross-field scope mismatches. The 7,292 balanced paper-journal instances span four broad areas and 58 journals, supporting desk triage, branch-specific assessment (caliber fit or rejection cause), and transfer-journal recommendation. Evaluating four frontier LLM families, we find average triage accuracy of 0.965 on cross-field scope mismatches but only 0.572 on within-field caliber deficits, where blind expert-led review reproduces the triage labels perfectly. Transfer recommendation is weaker still, with the best Hit@1 at just 0.369. Models are also sensitive to input perturbations, and a cue suggesting that most papers merit review sharply shifts GPT-5.5's decisions. These results point to a clear divi",
+      "source": "arXiv AI",
+      "url": "https://arxiv.org/abs/2612.11746",
+      "published_at": "2026-12-09T05:00:00+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -54,11 +69,11 @@
     {
       "domain": "Thế giới",
       "category": "world",
-      "title": "Australia Post reveals 5m customers affected by cyber-attack while Woolworths shuts down online shopping over new incident",
-      "summary": "Potential breach affecting Australia and New Zealand prompts Woolworths to temporarily close online shopping and Everyday Rewards Get our breaking news email , free app or daily news podcast Woolworths has shut down its online shopping services after the second cyber-attack on the company within days, while Australia Post says five million customers’ personal details have been affected in a separate incident. Users trying to access the Woolworths website on Tuesday afternoon found a message saying: “We understand this is an inconvenience. We’re currently fixing the issue, and we’ll have the website back as soon as possible. Thank you.” Continue reading...",
+      "title": "Woolworths cyber-attack: customers refunded for online orders amid second data breach in a week",
+      "summary": "Cybersecurity minister Tony Burke warns hackers can now find and exploit online vulnerabilities in just 31 minutes Get our breaking news email , free app or daily news podcast Woolworths is unable to say when its online shopping services will return after two cyber-attacks in a week, as Tony Burke warned that attackers have access to tools that were previously “unheard of”. The supermarket chain on Wednesday assured customers they could still make purchases in-person as all stores remained open and its Everyday Rewards service was still operational after the breach, which it first reported on Tuesday. Sign up for the Breaking News Australia email Continue reading...",
       "source": "The Guardian World",
-      "url": "https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack",
-      "published_at": "2026-12-08T08:38:37+00:00",
+      "url": "https://www.theguardian.com/business/2026/dec/09/woolworths-customers-refunded-for-online-orders-amid-second-cyber-attack-this-month",
+      "published_at": "2026-12-09T06:27:21+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -69,11 +84,11 @@
     {
       "domain": "Thế giới",
       "category": "world",
-      "title": "Australia lags behind Asian trading partners in electrification, report finds",
-      "summary": "WWF-Australia says structural shift across Asia towards electricity and domestic sources of energy leaves Australian economy exposed Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here Major Asian economies that rely on fossil fuel imports are electrifying at a faster rate than Australia, leaving Australian households and the national economy vulnerable as markets for coal and gas exports threaten to dry up, according to a new analysis. Nine of Australia’s main fossil fuel customers – China, Japan, South Korea, India, Vietnam, Taiwan, Singapore, Thailand and the Philippines – have increased their reliance on electricity compared with other forms of energy by between 2.5% and 13.9% since 2010 while Australia lagged on 0.7%, the report by WWF-Australia found. Continue reading...",
+      "title": "Australia’s top Google searches of 2026 laid bare: Fifa, the Epstein files, negative gearing and GTA VI",
+      "summary": "Tech giant’s annual round-up paints a picture of a sports-mad nation with a thing for news – and rooftop restaurants with a view Get our breaking news email , free app or daily news podcast From international wars to Grand Theft Auto VI to niche browser games, Australians’ 2026 Google searches painted a picture of a country keen to “stay ahead of the curve”, according to the tech company. The company has released its annual Year in Search recap, revealing the most popular searches between 1 January and 23 November 2026. For Australians, sport dominated, making up half of the top 10 searches this year. Sign up for the Breaking News Australia email Continue reading...",
       "source": "The Guardian World",
-      "url": "https://www.theguardian.com/environment/2026/dec/07/australia-lags-behind-asian-trading-partners-electrification",
-      "published_at": "2026-12-06T14:01:00+00:00",
+      "url": "https://www.theguardian.com/technology/2026/dec/09/australia-top-google-search-year-in-searches-2026",
+      "published_at": "2026-12-09T05:37:43+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -84,32 +99,47 @@
     {
       "domain": "Thế giới",
       "category": "world",
-      "title": "Voters prepare to drop their marbles in ‘uniquely Gambian’ electoral process",
-      "summary": "System dates back to colonial era and country’s first universal suffrage election, and endures due to simplicity and transparency In the nine presidential elections that the Gambia has held since independence in 1965, polling stations have echoed with the sound of glass marbles being dropped into metal drums. The voting system, unique to the small west African country, dates back to 1960 when the then British colony held its first election with universal suffrage. It is also used for parliamentary elections. It was instituted to solve two practical problems: low literacy rates of about 5-10%, and logistical difficulties stemming from the division of the country into two – a coastal colony centred on Bathurst (now Banjul) that extended about 10 miles inland, and the protectorate, a hinterland stretching 180 to 250 miles along both sides of the Gambia River into rural provinces. Continue reading...",
+      "title": "Former premier calls on world to prevent Sudan becoming failed state ‘worse than Somalia’",
+      "summary": "Abdalla Hamdok, ousted in 2021 coup, highlights risk of a state collapse, warning ‘all the world has experienced from terrorists before would be a drop in the ocean’ The former prime minister of Sudan has called for international leaders to focus attention on ending the war in their own national interests, warning that the country faces becoming a global security risk as a “failed state”. Abdalla Hamdok, who was ousted from office in a 2021 coup d’état , attacked all sides in the country’s war as caring nothing for people’s lives and said that to talk of peace in Sudan at the moment is akin “to treason”. Continue reading...",
       "source": "The Guardian World",
-      "url": "https://www.theguardian.com/world/2026/dec/03/gambia-election-voters-drop-marbles",
-      "published_at": "2026-12-03T05:00:42+00:00",
+      "url": "https://www.theguardian.com/global-development/2026/dec/09/abdalla-hamdok-sudan-war-failed-state-worse-than-somalia-terrorism-refugees",
+      "published_at": "2026-12-09T11:00:37+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
       "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
       "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 32
+      "score": 33
     },
     {
-      "domain": "Việt Nam",
-      "category": "vietnam",
-      "title": "Vietnam unveils plans for an 86-storey Trump Tower in Hanoi, making it the city’s tallest skyscraper",
-      "summary": "At 360 metres, the 86-storey skyscraper was announced as the country attempts to secure a new trade deal with the US to avoid latest round of tariffs Vietnam’s government has unveiled plans for the construction of an 86-storey Trump Tower in Hanoi which would dominate the capital’s skyline as its tallest skyscraper and cost more than $900m. The Hanoi finance department documents seen by the AFP news agency outline the project branded with the name of President Donald Trump standing “approximately 360 metres” in the city’s downtown Xuan Dinh ward, with investment capital of 23,866bn dong ($919m). Continue reading...",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/world/2026/dec/08/vietnam-unveils-plans-for-an-86-storey-trump-tower-in-hanoi-making-it-the-citys-tallest-skyscraper",
-      "published_at": "2026-12-08T01:19:54+00:00",
+      "domain": "Sáng tạo nội dung",
+      "category": "creator",
+      "title": "You’ve got dotmail! Your dot can now have its own email address. Email it a task, forward it a message, or cc it on a thread, and your dot can do the work and reply from its own email. Rolling out today for Pro and Business users, and in preview for Enterprise. T - X",
+      "summary": "You’ve got dotmail! Your dot can now have its own email address. Email it a task, forward it a message, or cc it on a thread, and your dot can do the work and reply from its own email. Rolling out today for Pro and Business users, and in preview for Enterprise. T X",
+      "source": "Google News X Threads & Creator Discussions",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBwN0xDSXdOZjZ1Rml0b2FQTGJESEFQOTlqbjFudlZDSVJybVI5Q0p3cFhGMEFpdnB0b3RHQm1BWmVNRDByamdOVzQ2LV9RTnZZV2RMOHQ5VkRmNkg1?oc=5",
+      "published_at": "2026-12-08T22:08:02+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
       "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
       "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 32
+      "score": 20
+    },
+    {
+      "domain": "Sách",
+      "category": "books",
+      "title": "Thomas Nagel",
+      "summary": "Thomas Nagel is one of the best-known and most interesting of contemporary philosophers. In November it was announced that he has been awarded the prestigious 2026 Berggruen Prize for Philosophy & Culture. He answered a few questions from Rick Lewis of Philosophy Now about his current ideas on consciousness, ethics and the universe.",
+      "source": "Philosophy Now",
+      "url": "https://philosophynow.org/issues/177/Thomas_Nagel",
+      "published_at": "2026-12-08T00:00:00+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 20
     },
     {
       "domain": "Sách",
@@ -129,26 +159,11 @@
     {
       "domain": "Việt Nam",
       "category": "vietnam",
-      "title": "'Xử phạt hành chính phải hướng đến thay đổi hành vi'",
-      "summary": "Ủy viên chuyên trách Ủy ban Pháp luật và Tư pháp của Quốc hội Lê Thanh Hoàn cho rằng đổi mới phương thức và chế tài xử phạt hành chính hướng đến nâng cao ý thức tuân thủ pháp luật, đồng thời tạo thuận lợi cho người dân.",
+      "title": "Triển lãm Quốc phòng 2026 có gì đặc biệt?",
+      "summary": "Với quy mô gần 124.000 m2, triển lãm Quốc phòng 2026 thu hút 80 đoàn khách quốc tế từ 44 nước, giới thiệu 48 chủng loại khí tài Việt Nam mới tham gia trưng bày và lần đầu có khu trải nghiệm quân sự cho khách tham quan.",
       "source": "VnExpress Thời sự",
-      "url": "https://vnexpress.net/xu-phat-hanh-chinh-phai-huong-den-thay-doi-hanh-vi-5151485.html",
-      "published_at": "2026-12-08T03:30:00+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 19
-    },
-    {
-      "domain": "Sáng tạo nội dung",
-      "category": "creator",
-      "title": "The creator of Clannad and Angel Beats, Jun Maeda, has died from throat cancer at the age of 51 Just two months ago he chose palliative care over active treatment so he could continue working on his projects for as long as possible - X",
-      "summary": "The creator of Clannad and Angel Beats, Jun Maeda, has died from throat cancer at the age of 51 Just two months ago he chose palliative care over active treatment so he could continue working on his projects for as long as possible X",
-      "source": "Google News X Threads & Creator Discussions",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ocjdwMi13dzk3d3ZXLXlSVVNOdDhrUFNvWFJickExaGU3QUk5Ui1WeXZJb014cHhMc3cyMGFVaEVBNER2SzdMbFg0eEtzTDhLUnoyWmVQOE5PYUFB?oc=5",
-      "published_at": "2026-12-08T08:38:38+00:00",
+      "url": "https://vnexpress.net/trien-lam-quoc-phong-2026-co-gi-dac-biet-5153872.html",
+      "published_at": "2026-12-09T04:00:00+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -159,11 +174,11 @@
     {
       "domain": "Arsenal & Premier League",
       "category": "football",
-      "title": "Speed merchant Mbaye only getting started at Villa",
-      "summary": "Ibrahim Mbaye has given Aston Villa a tantalising glimpse into the future, but will he be the difference against his former club Paris St-Germain in the Champions League on Tuesday?",
+      "title": "Man Utd keen on Spurs' Udogie - Wednesday's gossip",
+      "summary": "Destiny Udogie is on Man Utd's radar, Brighton's hopes of landing Alphadjo Cisse look doomed, Enzo Maresca's contract does not contain any clauses about Man City sanctions, plus more.",
       "source": "BBC Sport Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c68x0711jdylo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-08T08:22:28+00:00",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6879qd1vz1eo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-08T21:06:21+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -174,11 +189,11 @@
     {
       "domain": "Việt Nam",
       "category": "vietnam",
-      "title": "Cơ quan đề xuất tăng biên chế phải giải trình lý do",
-      "summary": "Tổng Bí thư, Chủ tịch nước yêu cầu các cơ quan xây dựng lộ trình tinh giản biên chế hàng năm, điều chuyển nhân lực từ nơi thừa sang nơi thiếu, giải trình rõ lý do nếu đề xuất tăng.",
-      "source": "VnExpress Thời sự",
-      "url": "https://vnexpress.net/co-quan-de-xuat-tang-bien-che-phai-giai-trinh-ly-do-5153735.html",
-      "published_at": "2026-12-08T09:05:59+00:00",
+      "title": "Vietnam Airlines muốn sản xuất nhiên liệu bay xanh từ phụ phẩm nông nghiệp",
+      "summary": "Vietnam Airlines có kế hoạch tận dụng phụ phẩm lúa gạo tại Đồng bằng sông Cửu Long để sản xuất nhiên liệu hàng không bền vững (SAF), mở cơ hội đầu tư cho ngành nông nghiệp và năng lượng.",
+      "source": "VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/vietnam-airlines-muon-san-xuat-nhien-lieu-bay-xanh-tu-phu-pham-nong-nghiep-5154323.html",
+      "published_at": "2026-12-09T10:00:00+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -187,28 +202,28 @@
       "score": 18
     },
     {
-      "domain": "Arsenal & Premier League",
-      "category": "football",
-      "title": "'I learned from Ronaldo and Nani' - now Nusa takes on Man Utd",
-      "summary": "Antonio Nusa is flying as RB Leipzig prepare to face Manchester United in the Champions League - the winger tells BBC Sport how he took his game to a new level.",
-      "source": "BBC Sport Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqzjrgnevpy0o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-08T08:59:42+00:00",
+      "domain": "Việt Nam",
+      "category": "vietnam",
+      "title": "TP HCM để lại gần 1.400 tỷ đồng cổ tức cho Becamex",
+      "summary": "TP HCM bổ sung gần 1.400 tỷ đồng vốn nhà nước cho Becamex từ nguồn cổ tức bằng cổ phiếu, tạo nguồn lực cho doanh nghiệp đầu tư cao tốc TP HCM - Thủ Dầu Một - Chơn Thành và Vành đai 4.",
+      "source": "VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/tp-hcm-de-lai-gan-1-400-ty-dong-co-tuc-cho-becamex-5153886.html",
+      "published_at": "2026-12-09T09:17:45+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
       "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
       "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 17
+      "score": 18
     },
     {
-      "domain": "Arsenal & Premier League",
-      "category": "football",
-      "title": "Messi considering future 'year by year'",
-      "summary": "Lionel Messi says he will make a decision on his retirement on a \"year by year\" basis as he seeks to rediscover his love of the game following \"six very difficult months\".",
-      "source": "BBC Sport Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6rrgpldlqk9o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-08T07:22:25+00:00",
+      "domain": "Sáng tạo nội dung",
+      "category": "creator",
+      "title": "VISUAL ARTS announced that creator Jun Maeda passed away on November 28, 2026 at at the age of 51. As a writer and composer, he was involved with many unforgettable Key titles such as Kanon, AIR, CLANNAD, Little Busters, Angel Beats, Heaven Burn - X",
+      "summary": "VISUAL ARTS announced that creator Jun Maeda passed away on November 28, 2026 at at the age of 51. As a writer and composer, he was involved with many unforgettable Key titles such as Kanon, AIR, CLANNAD, Little Busters, Angel Beats, Heaven Burn X",
+      "source": "Google News X Threads & Creator Discussions",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE84MHhVcHp0SEs1Z0hhdGlnQUdGVk8wR3ZPZGVrLXZXQTdYdEZnQmlxc09waElENU5ta2plb0VPYjJDUnY4QmlRMDU2amppcm9oUE53ZXZTYXI3MlJCTXdzQzJjaHM?oc=5",
+      "published_at": "2026-12-08T08:13:16+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -219,62 +234,62 @@
     {
       "domain": "Sáng tạo nội dung",
       "category": "creator",
-      "title": "A Path Forward on AI: Safeguarding Americans and Setting Guardrails - YouTube",
-      "summary": "A Path Forward on AI: Safeguarding Americans and Setting Guardrails YouTube",
-      "source": "Google News YouTube Videos & Creators",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5DdTQtOThsbGcwWjl0ZmlGdmI2cnpha3lxaDJRZnQ3RnVFY0pLcWI0UGFYdl94eDhGa0tsSEVmcmVkZXE4SVZubmg1cElBVUZNRk16ZGRn?oc=5",
-      "published_at": "2026-12-07T16:58:48+00:00",
+      "title": "I would endorse this thread... there are economic historians who for quite some time quietly harbored and privately discussed the doubts that @andy_garin describes, at least about the solo papers. But there's not an easy or straightforward way to raise those d - X",
+      "summary": "I would endorse this thread... there are economic historians who for quite some time quietly harbored and privately discussed the doubts that @andy_garin describes, at least about the solo papers. But there's not an easy or straightforward way to raise those d X",
+      "source": "Google News X Threads & Creator Discussions",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5tMlRieDF2NzktZDY1c1pYSDFFcXVWRFhsWDFUbW0zMzhud2U2QmEzUUpRdjFSeG42MkIxWGdaU2VoSmZQdTJDLWZDVGU2Mk90RTRBXzE5dlA2LV9CSDBBZHFOeEIzdw?oc=5",
+      "published_at": "2026-12-07T16:58:59+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
       "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
       "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 14
+      "score": 17
     },
     {
-      "domain": "Sáng tạo nội dung",
-      "category": "creator",
-      "title": "Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers | Jack Gaul (Founding Deployed SWE @ Serval) - Lenny's Newsletter",
-      "summary": "Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers | Jack Gaul (Founding Deployed SWE @ Serval) Lenny's Newsletter",
-      "source": "Lenny's Newsletter via Google News",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB3NWNZRXEzMF9TX3NHNFR0QVNaX2ZTYmVzdFVUVnNoc1VpTWJkUnI0RmFmREJZWkJXME9pZ281eFNsUXJIOFhqSU56UC1Ia0dYOVlTQmRuMjdMdFRON0Y5WjhvS0paNTNHMzNHdzBiQU9Pb05rWU1n?oc=5",
-      "published_at": "2026-12-06T13:31:28+00:00",
+      "domain": "Arsenal & Premier League",
+      "category": "football",
+      "title": "How Bellingham is building a brand beyond the game",
+      "summary": "Jude Bellingham is developing a commercial identity that is becoming almost as significant as his footballing reputation. So just how big could his brand Bellingham become?",
+      "source": "BBC Sport Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqgm32d90y48o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-09T08:26:17+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
       "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
       "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 13
+      "score": 17
     },
     {
-      "domain": "Sách",
-      "category": "books",
-      "title": "When I vanished",
-      "summary": "A seizure dissolved my sense of self, yet awareness remained. Years later, a philosopher helped me understand what I had glimpsed - by Webb Wright Read on Aeon",
-      "source": "Aeon Essays",
-      "url": "https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind",
-      "published_at": "2026-12-04T11:00:00+00:00",
+      "domain": "Arsenal & Premier League",
+      "category": "football",
+      "title": "Arsenal equaliser v Man City among VAR errors - Premier League panel",
+      "summary": "Arsenal's late equaliser at home to Manchester City should have been ruled out for a foul on Gianluigi Donnarumma, the KMI Panel has ruled.",
+      "source": "BBC Sport Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwx2e13n83z7o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-09T10:22:54+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
       "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
       "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 12
+      "score": 16
     },
     {
-      "domain": "Sách",
-      "category": "books",
-      "title": "What was coding?",
-      "summary": "AI now writes much of our software. Some developers mourn; others rejoice. But coding was just one season of programming - by Samuel Arbesman Read on Aeon",
-      "source": "Aeon Essays",
-      "url": "https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too",
-      "published_at": "2026-12-01T11:00:00+00:00",
+      "domain": "Nước & năng lượng",
+      "category": "water",
+      "title": "Deep Bed Filters Market Forecast to Expand Through 2035, Driven by Municipal Water Quality Regulations - IndexBox",
+      "summary": "Deep Bed Filters Market Forecast to Expand Through 2035, Driven by Municipal Water Quality Regulations IndexBox",
+      "source": "Google News Water Technology",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdmwxT21kalIwbUZUS2dtN1RXQkdDRmFEd2cyRE9iSmtZaDg4VlR6TUZJUXNNd0hNd19NVEh4bGVGaHFTV3c2YklKZTlkY2NaYTZXVXhSMzdBTmJVN2NUZTRkQ1RGZnphTXp1aTQ2MFlCYVBIYzlWODQ1NEpDU1Q1WjVZd1RSRXJmNTZzWWJVb3FkT3lPbHpMLWVZRkQyMnlRSkp1c01iSWJQZ3NhX0hrcXpQcEllZ0ZIemtBYlJqUFNuZUxfYjRSOGVqcw?oc=5",
+      "published_at": "2026-12-09T11:11:15+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
       "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
       "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 12
+      "score": 15
     }
   ],
   "themes": [
@@ -284,37 +299,30 @@
       "status": "Mẫu hình cần kiểm chứng",
       "reading": "Nhiều tin về giá, tiền tệ hoặc nguồn cung có thể cùng phản ánh áp lực chi phí. Cần kiểm tra chỉ số gốc, mốc thời gian và xem các bài có thực sự nói về cùng một cơ chế hay không.",
       "falsifier": "Bác bỏ giả thuyết nếu dữ liệu gốc không xác nhận diễn biến giá/nguồn cung hoặc các bài nói về thị trường và thời kỳ không liên quan.",
-      "evidence_count": 4,
-      "source_count": 4,
+      "evidence_count": 3,
+      "source_count": 3,
       "source_note": "Có nhiều nguồn trong batch",
       "evidence": [
         {
-          "title": "RBA interest rates: Reserve Bank governor says ‘difficult year’ ahead despite board decision to keep cash rate on hold",
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/08/reserve-bank-australia-rba-interest-rates-decision-december-2026",
-          "published_at": "2026-12-08T09:26:48+00:00",
-          "summary": "At final meeting of 2026, Reserve Bank of Australia board held its official cash rate at 4.85%, avoiding a sixth rate hike in a year Get our breaking news email , free app or daily news podcast The Reserve Bank has held its official cash rate at 4.85%, with governor Michele Bullock warning rates would have to stay high and 2027 would be “a difficult year for many Australians”. “Today’s decision does not mean our job is done. Inflation remains too high and financial conditions will need to remain"
+          "title": "Constitutional Multi-Order Recursive Self-Improvement: Anytime-Valid Statistical Gating and Sandboxed Meta-Optimization",
+          "source": "arXiv AI",
+          "url": "https://arxiv.org/abs/2612.11856",
+          "published_at": "2026-12-09T05:00:00+00:00",
+          "summary": "arXiv:2612.11856v1 Announce Type: new Abstract: Self-improving agent architectures modify their own prompts, search policies, or source code to raise task performance across iterations. Without an immutable statistical and structural boundary, multi-generation self-modification degrades through sequential multiple-testing inflation, proxy reward hacking under fixed-length output truncation, and silent capability regression. We present PESCO-RSI, a constitutional multi-order recursive self-improv"
         },
         {
-          "title": "Soaring prices: Can central banks bring inflation under control?",
-          "source": "Deutsche Welle World",
-          "url": "https://www.dw.com/en/soaring-prices-can-central-banks-bring-inflation-under-control/a-80154260?maca=en-rss-en-all-1573-xml-mrss",
-          "published_at": "2026-12-08T10:52:00+00:00",
-          "summary": "Inflation in the eurozone and the United States has remained sticky, forcing the European Central Bank and the Federal Reserve to balance efforts to bring it back to target without slowing economic growth."
-        },
-        {
-          "title": "CEO Vietranstimex: 'Làn sóng đầu tư hạ tầng mở cơ hội cho vận tải siêu trọng'",
+          "title": "Vietnam Airlines muốn sản xuất nhiên liệu bay xanh từ phụ phẩm nông nghiệp",
           "source": "VnExpress Kinh doanh",
-          "url": "https://vnexpress.net/ceo-vietranstimex-lan-song-dau-tu-ha-tang-mo-co-hoi-cho-van-tai-sieu-trong-5153792.html",
-          "published_at": "2026-12-08T09:00:00+00:00",
-          "summary": "Theo ông Dương Việt Cường, các dự án giao thông, năng lượng quy mô lớn đang triển khai mở ra cơ hội cho doanh nghiệp vận chuyển, lắp đặt cấu kiện lớn."
+          "url": "https://vnexpress.net/vietnam-airlines-muon-san-xuat-nhien-lieu-bay-xanh-tu-phu-pham-nong-nghiep-5154323.html",
+          "published_at": "2026-12-09T10:00:00+00:00",
+          "summary": "Vietnam Airlines có kế hoạch tận dụng phụ phẩm lúa gạo tại Đồng bằng sông Cửu Long để sản xuất nhiên liệu hàng không bền vững (SAF), mở cơ hội đầu tư cho ngành nông nghiệp và năng lượng."
         },
         {
-          "title": "Mexico hikes minimum wage for 2027 despite inflation concerns - Reuters",
-          "source": "Reuters via Google News",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWjZMdi1adjRkYzJjYkJMYlI5MDRwSUVwQ3JVc0JYcGFUQ2tyUnVRZXNYeEFqdUM5VXNCSTYxVklBb29ia1E3em9QNGxPcm5BajBMZ2U1WWZvcktkSS1FSmIzTl9BRkphbnVqQnM2Qm93VlV4VnZoS28wM2hPVHpnSTB6d0o4QmRJYUotSFI0eHRrV1c2cjBNeS00ZnJKaHBUeWt6Mjc0TXhQZw?oc=5",
-          "published_at": "2026-12-07T16:27:15+00:00",
-          "summary": "Mexico hikes minimum wage for 2027 despite inflation concerns Reuters"
+          "title": "China's trend inflation turns negative, IMF research shows - Nikkei Asia",
+          "source": "Nikkei Asia via Google News",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOc2hGbTh3UFAzT25ndy15bW15eXJKSFIyOU95bmxuVVBFS3BMY1VQVnJmaERGUHBDT2loSHVtWG0zdC1uNXprd2lUcDNsR2J3WWhyZUpKNWhiWEEtRzNqU2o0MlRMb1g3TnEyYjd3amVSdnBCUmsxNGJYUnVmaUhwbEROVEhaRGtEdThleHlfMUxUeDg?oc=5",
+          "published_at": "2026-12-06T18:58:00+00:00",
+          "summary": "China's trend inflation turns negative, IMF research shows Nikkei Asia"
         }
       ]
     },
@@ -329,32 +337,32 @@
       "source_note": "Chỉ một nguồn xuất bản trong batch",
       "evidence": [
         {
-          "title": "A Temporal Concept Bottleneck Model for Interpretable Early Warning of Sepsis",
-          "source": "arXiv Machine Learning",
-          "url": "https://arxiv.org/abs/2612.08008",
-          "published_at": "2026-12-08T05:00:00+00:00",
-          "summary": "arXiv:2612.08008v1 Announce Type: new Abstract: Most sepsis early-warning models on the PhysioNet/CinC 2019 benchmark are black boxes, and the ones that carry an explanation use post-hoc methods (SHAP, attention) on an already-trained model, which cannot be audited or corrected at the level of clinical concepts. We propose a temporal concept bottleneck model: a causal GRU concept encoder updates an estimate of each clinical concept hour-by-hour, and a task head predicts sepsis from the concept v"
+          "title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
+          "source": "arXiv AI",
+          "url": "https://arxiv.org/abs/2612.11759",
+          "published_at": "2026-12-09T05:00:00+00:00",
+          "summary": "arXiv:2612.11759v1 Announce Type: new Abstract: Deploying Large Language Models in automated medical screening and recommendation systems requires balanc- ing clinical precision with empathetic, patient-centred communi- cation. However, traditional language metrics fail to assess clinical safety, and standard evaluation paradigms struggle with the structural tension between optimizing empathy and maintaining factual accuracy, often leading to ungrounded medical advice, sycophantic compliance, or"
         },
         {
-          "title": "LAGEN: Are Vision-Language Agents Latency Aware?",
-          "source": "arXiv Machine Learning",
-          "url": "https://arxiv.org/abs/2612.08038",
-          "published_at": "2026-12-08T05:00:00+00:00",
-          "summary": "arXiv:2612.08038v1 Announce Type: new Abstract: Foundation-model agents, such as vision-language-action (VLA) policies, suffer from action latency: the environment keeps changing while the policy computes. Faster inference reduces this delay but does not eliminate it, and training with a delay chosen in advance may not match the target deployment. Current benchmarks hide the problem by pausing the environment during inference; evaluated in real time on an RTX 3090 GPU, VLA policies on 12 environ"
+          "title": "Graph-Grounded Multimodal Agent for Trustworthy Power-Line Operations and Maintenance",
+          "source": "arXiv AI",
+          "url": "https://arxiv.org/abs/2612.11766",
+          "published_at": "2026-12-09T05:00:00+00:00",
+          "summary": "arXiv:2612.11766v1 Announce Type: new Abstract: Trustworthy operations and maintenance (O&M) decision support for power transmission infrastructure requires more than detecting faults in UAV imagery: defects must be linked to component information, severity, engineering knowledge, and operational risk. We propose a graph-grounded, physics-aware multimodal agentic framework that combines three evidence streams: structured visual claims from a fine-tuned YOLO model and a vision-language model adap"
         },
         {
-          "title": "SPIRIT: Speed-Driven Online Adaptation for Self-Speculative Decoding",
-          "source": "arXiv Machine Learning",
-          "url": "https://arxiv.org/abs/2612.08211",
-          "published_at": "2026-12-08T05:00:00+00:00",
-          "summary": "arXiv:2612.08211v1 Announce Type: new Abstract: Self-speculative decoding offers a plug-and-play route to accelerating autoregressive large language model (LLM) inference, but its practical success hinges on identifying effective layer-skipping configurations online without retraining or offline profiling. Existing methods mainly optimize agreement-based proxies that capture draft--target consistency, yet overlook intrinsic runtime differences across draft configurations. Consequently, configura"
+          "title": "Late Activation: A Better Reward-Diversity Trade-off for RL-Tuned Flow Models",
+          "source": "arXiv AI",
+          "url": "https://arxiv.org/abs/2612.02142",
+          "published_at": "2026-12-09T05:00:00+00:00",
+          "summary": "arXiv:2612.02142v1 Announce Type: cross Abstract: Online reinforcement learning (RL) has become a standard way to align text-to-image flow models with human preferences, but it erodes a property users value as much as quality: variety. After RL tuning, the images for one prompt converge on one composition; on SD3.5-Medium tuned with DiffusionNFT, held-out CLIP diversity falls to 38% of the base model's. Rather than retrain with a new objective, as most existing remedies do, we ask where along th"
         },
         {
-          "title": "Many Decisions, One Interface: Evaluating and Adapting Multimodal Decision Models for Industrial Classification",
-          "source": "arXiv Machine Learning",
-          "url": "https://arxiv.org/abs/2612.08250",
-          "published_at": "2026-12-08T05:00:00+00:00",
-          "summary": "arXiv:2612.08250v1 Announce Type: new Abstract: Decision models offer a general-purpose, unified interface for answering natural-language classification schemas, but their industrial quality and cost remain understudied. We present the first systematic evaluation of three open-weight multimodal decision models on 85 private operational tasks across three marketplace surfaces from a game platform. Zero-shot models provide useful coverage, and surface-level adaptation improves at least 80 of 85 ta"
+          "title": "Reflex-Guard: A Low-Latency Guardrail for LLM Prompt Safety Using Dense Semantic Embeddings",
+          "source": "arXiv AI",
+          "url": "https://arxiv.org/abs/2612.11742",
+          "published_at": "2026-12-09T05:00:00+00:00",
+          "summary": "arXiv:2612.11742v1 Announce Type: cross Abstract: Large Language Models (LLMs) deployed in real-world applications face prompts crafted to bypass their safety controls. Generative guardrails, such as LLM-based moderators and cloud moderation APIs, detect adversarial content but add hundreds of milliseconds per request and, in the cloud case, route user text to third parties. A compact sentence-embedding classifier avoids these costs, but where it succeeds and fails, and how many false alarms it "
         }
       ]
     },
@@ -365,36 +373,36 @@
       "reading": "Các diễn biến chính trị và thương mại có thể ảnh hưởng đến vận tải, giá đầu vào hoặc quyết định đầu tư. Chưa thể suy ra tác động tới Việt Nam nếu chưa biết tuyến hàng, mặt hàng và mức độ phơi nhiễm.",
       "falsifier": "Bác bỏ nếu chưa có thay đổi chính sách/luồng hàng thực tế hoặc mặt hàng liên quan không gắn với Việt Nam.",
       "evidence_count": 4,
-      "source_count": 2,
+      "source_count": 3,
       "source_note": "Có nhiều nguồn trong batch",
       "evidence": [
         {
-          "title": "Australia lags behind Asian trading partners in electrification, report finds",
+          "title": "Former premier calls on world to prevent Sudan becoming failed state ‘worse than Somalia’",
           "source": "The Guardian World",
-          "url": "https://www.theguardian.com/environment/2026/dec/07/australia-lags-behind-asian-trading-partners-electrification",
-          "published_at": "2026-12-06T14:01:00+00:00",
-          "summary": "WWF-Australia says structural shift across Asia towards electricity and domestic sources of energy leaves Australian economy exposed Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here Major Asian economies that rely on fossil fuel imports are electrifying at a faster rate than Australia, leaving Australian households and the national economy vulnerable as markets for coal and gas exports threaten to dry up, according to a new analysis. Nine of Australia’s mai"
+          "url": "https://www.theguardian.com/global-development/2026/dec/09/abdalla-hamdok-sudan-war-failed-state-worse-than-somalia-terrorism-refugees",
+          "published_at": "2026-12-09T11:00:37+00:00",
+          "summary": "Abdalla Hamdok, ousted in 2021 coup, highlights risk of a state collapse, warning ‘all the world has experienced from terrorists before would be a drop in the ocean’ The former prime minister of Sudan has called for international leaders to focus attention on ending the war in their own national interests, warning that the country faces becoming a global security risk as a “failed state”. Abdalla Hamdok, who was ousted from office in a 2021 coup d’état , attacked all sides in the country’s war a"
         },
         {
-          "title": "Vietnam unveils plans for an 86-storey Trump Tower in Hanoi, making it the city’s tallest skyscraper",
+          "title": "Harvard says manager accused of producing ‘propaganda’ for rebel group no longer at university",
           "source": "The Guardian World",
-          "url": "https://www.theguardian.com/world/2026/dec/08/vietnam-unveils-plans-for-an-86-storey-trump-tower-in-hanoi-making-it-the-citys-tallest-skyscraper",
-          "published_at": "2026-12-08T01:19:54+00:00",
-          "summary": "At 360 metres, the 86-storey skyscraper was announced as the country attempts to secure a new trade deal with the US to avoid latest round of tariffs Vietnam’s government has unveiled plans for the construction of an 86-storey Trump Tower in Hanoi which would dominate the capital’s skyline as its tallest skyscraper and cost more than $900m. The Hanoi finance department documents seen by the AFP news agency outline the project branded with the name of President Donald Trump standing “approximatel"
+          "url": "https://www.theguardian.com/education/2026/dec/09/harvard-administrator-propaganda-rebel-group-m23",
+          "published_at": "2026-12-09T11:00:38+00:00",
+          "summary": "Human rights experts raised alarms over Bojana Coulibaly’s activities championing Rwanda-backed M23, which is accused of war crimes in the Democratic Republic of the Congo This story was supported by the Pulitzer Center . Harvard University has for years been warned by experts that one of its managers has used social media and other outlets to champion a sanctioned rebel movement that is backed by Rwanda and accused of war crimes in the eastern Democratic Republic of the Congo , a Guardian inves"
         },
         {
-          "title": "North Korea calls on its citizens to crowdfund warship construction",
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/world/2026/dec/07/north-korea-crowdfunding-warship-construction-smartphone-app-kim-jong-un",
-          "published_at": "2026-12-07T05:58:28+00:00",
-          "summary": "State TV aired footage of citizens donating to national projects using a smartphone app, as Kim Jong-un pushes to expand the country’s navy North Korea has turned to its citizens to crowdfund the construction of warships, with the country’s state broadcaster airing footage of citizens donating to state projects through a smartphone app, as Pyongyang presses ahead to expand its navy. The footage was aired on North Korean state broadcaster Korean Central Television on 3 December in a programme abo"
+          "title": "Gender-based violence surges across crises worldwide as UN agency launches critical aid appeal",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168962",
+          "published_at": "2026-12-08T12:00:00+00:00",
+          "summary": "In Sudan, where years of civil war have displaced millions, women and girls face particularly harrowing threats: many are raped or abused while fleeing, only to find themselves in overcrowded displacement camps where violence and exploitation remain widespread."
         },
         {
-          "title": "The hidden and deadly obstacle to Syria's recovery",
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/08/the-hidden-and-deadly-obstacle-to-syrias-recovery",
-          "published_at": "2026-12-08T09:11:21+00:00",
-          "summary": "Two years after Assad’s fall, Syria’s future is taking shape. In Europe, reconstruction is associated with cranes, concrete and investment conferences. In post-war countries such as Syria, however, it begins with mine clearance, writes Major General (retired) James Cowan in an op-ed for Euronews."
+          "title": "Chaotic Hezbollah protests in Beirut: Another Lebanese civil war?",
+          "source": "Deutsche Welle World",
+          "url": "https://www.dw.com/en/chaotic-hezbollah-protests-in-beirut-another-lebanese-civil-war/a-80170157?maca=en-rss-en-all-1573-xml-mrss",
+          "published_at": "2026-12-08T16:20:00+00:00",
+          "summary": "The Lebanese group Hezbollah has been protesting for over a week now, blocking roads, burning tires and injuring security officers. How likely is it that protests could escalate into a wider, more dangerous conflict?"
         }
       ]
     },
@@ -405,36 +413,36 @@
       "reading": "Chỉ đáng nâng thành tín hiệu khi có văn bản hoặc số liệu gốc, phạm vi áp dụng và nhóm chịu tác động xác định được. Tin kinh doanh đơn lẻ chưa đủ để kết luận xu hướng kinh tế Việt Nam.",
       "falsifier": "Bác bỏ nếu không có văn bản/số liệu gốc hoặc nội dung không tạo thay đổi đáng kể với doanh nghiệp.",
       "evidence_count": 4,
-      "source_count": 1,
-      "source_note": "Chỉ một nguồn xuất bản trong batch",
+      "source_count": 2,
+      "source_note": "Có nhiều nguồn trong batch",
       "evidence": [
         {
-          "title": "CEO Vietranstimex: 'Làn sóng đầu tư hạ tầng mở cơ hội cho vận tải siêu trọng'",
+          "title": "Vietnam Airlines muốn sản xuất nhiên liệu bay xanh từ phụ phẩm nông nghiệp",
           "source": "VnExpress Kinh doanh",
-          "url": "https://vnexpress.net/ceo-vietranstimex-lan-song-dau-tu-ha-tang-mo-co-hoi-cho-van-tai-sieu-trong-5153792.html",
-          "published_at": "2026-12-08T09:00:00+00:00",
-          "summary": "Theo ông Dương Việt Cường, các dự án giao thông, năng lượng quy mô lớn đang triển khai mở ra cơ hội cho doanh nghiệp vận chuyển, lắp đặt cấu kiện lớn."
+          "url": "https://vnexpress.net/vietnam-airlines-muon-san-xuat-nhien-lieu-bay-xanh-tu-phu-pham-nong-nghiep-5154323.html",
+          "published_at": "2026-12-09T10:00:00+00:00",
+          "summary": "Vietnam Airlines có kế hoạch tận dụng phụ phẩm lúa gạo tại Đồng bằng sông Cửu Long để sản xuất nhiên liệu hàng không bền vững (SAF), mở cơ hội đầu tư cho ngành nông nghiệp và năng lượng."
         },
         {
-          "title": "Vinamilk dẫn đầu top 50 thương hiệu Việt với định giá 3,32 tỷ USD",
+          "title": "TP HCM để lại gần 1.400 tỷ đồng cổ tức cho Becamex",
           "source": "VnExpress Kinh doanh",
-          "url": "https://vnexpress.net/vinamilk-dan-dau-top-50-thuong-hieu-viet-voi-dinh-gia-3-32-ty-usd-5153793.html",
-          "published_at": "2026-12-08T08:15:00+00:00",
-          "summary": "Vinamilk có giá trị thương hiệu 3,32 tỷ USD, đứng đầu danh sách 50 Thương hiệu dẫn đầu Việt Nam 2026 do Forbes công bố, đồng thời 15 năm liền là công ty kinh doanh hiệu quả."
+          "url": "https://vnexpress.net/tp-hcm-de-lai-gan-1-400-ty-dong-co-tuc-cho-becamex-5153886.html",
+          "published_at": "2026-12-09T09:17:45+00:00",
+          "summary": "TP HCM bổ sung gần 1.400 tỷ đồng vốn nhà nước cho Becamex từ nguồn cổ tức bằng cổ phiếu, tạo nguồn lực cho doanh nghiệp đầu tư cao tốc TP HCM - Thủ Dầu Một - Chơn Thành và Vành đai 4."
         },
         {
-          "title": "Loạt ngân hàng hạ chỉ tiêu lợi nhuận vì giảm lãi suất",
-          "source": "VnExpress Kinh doanh",
-          "url": "https://vnexpress.net/loat-ngan-hang-ha-chi-tieu-loi-nhuan-vi-giam-lai-suat-5153492.html",
-          "published_at": "2026-12-07T22:59:30+00:00",
-          "summary": "VietABank, Vietbank và SeABank hạ mục tiêu lợi nhuận năm nay từ vài trăm đến nghìn tỷ đồng sau gần hai tháng giảm lãi suất theo chỉ đạo của Ngân hàng Nhà nước."
+          "title": "APEC đồng thuận về ba ưu tiên hợp tác năm 2027",
+          "source": "VnExpress Thời sự",
+          "url": "https://vnexpress.net/apec-dong-thuan-ve-ba-uu-tien-hop-tac-nam-2027-5154309.html",
+          "published_at": "2026-12-09T09:32:12+00:00",
+          "summary": "Các nền kinh tế APEC đồng thuận cao với đề xuất của Việt Nam về nâng năng suất, thúc đẩy thương mại và đầu tư, tăng sức chống chịu."
         },
         {
-          "title": "Người dân bớt để tiền trong tài khoản thanh toán",
-          "source": "VnExpress Kinh doanh",
-          "url": "https://vnexpress.net/nguoi-dan-bot-de-tien-trong-tai-khoan-thanh-toan-5153366.html",
-          "published_at": "2026-12-07T22:51:05+00:00",
-          "summary": "Lượng tiền gửi thanh toán của người dân tại ngân hàng tiếp tục giảm xuống 1,176 triệu tỷ, trong bối cảnh lãi suất tiết kiệm lên cao."
+          "title": "TP HCM chi gần 1.700 tỷ đồng hỗ trợ di dời cơ sở sản xuất",
+          "source": "VnExpress Thời sự",
+          "url": "https://vnexpress.net/tp-hcm-chi-gan-1-700-ty-dong-ho-tro-di-doi-co-so-san-xuat-5153878.html",
+          "published_at": "2026-12-09T08:03:50+00:00",
+          "summary": "Hơn 800 cơ sở sản xuất dự kiến được hỗ trợ chi phí di dời, thuê nhà xưởng và trợ cấp người lao động khi chuyển khỏi khu dân cư."
         }
       ]
     }
@@ -443,8 +451,8 @@
     {
       "category": "ai",
       "domain": "AI & công nghệ",
-      "items": 35,
-      "usable": 35,
+      "items": 40,
+      "usable": 40,
       "sources": 7
     },
     {
@@ -452,42 +460,42 @@
       "domain": "Thế giới",
       "items": 65,
       "usable": 65,
-      "sources": 11
+      "sources": 13
     },
     {
       "category": "vietnam",
       "domain": "Việt Nam",
-      "items": 25,
-      "usable": 25,
-      "sources": 4
+      "items": 23,
+      "usable": 23,
+      "sources": 3
     },
     {
       "category": "water",
       "domain": "Nước & năng lượng",
-      "items": 0,
-      "usable": 0,
-      "sources": 0
+      "items": 1,
+      "usable": 1,
+      "sources": 1
     },
     {
       "category": "football",
       "domain": "Arsenal & Premier League",
-      "items": 17,
-      "usable": 17,
-      "sources": 5
+      "items": 8,
+      "usable": 8,
+      "sources": 2
     },
     {
       "category": "books",
       "domain": "Sách",
-      "items": 3,
-      "usable": 3,
-      "sources": 2
+      "items": 8,
+      "usable": 8,
+      "sources": 5
     },
     {
       "category": "creator",
       "domain": "Sáng tạo nội dung",
       "items": 5,
       "usable": 5,
-      "sources": 4
+      "sources": 3
     },
     {
       "category": "trends",
@@ -499,78 +507,89 @@
   ],
   "links": [
     {
-      "a": "Adaptive Curriculum Learning with Difficulty-Conditioned Entropy Regularization for RL Fine-Tuning of Large Language Models",
-      "b": "Australia Post reveals 5m customers affected by cyber-attack while Woolworths shuts down online shopping over new incident",
+      "a": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
+      "b": "PreReviewBench: Benchmarking LLMs for Editorial Desk Screening in Scholarly Publishing",
       "terms": [
-        "been",
-        "while"
+        "2612",
+        "abstract",
+        "accuracy",
+        "announce",
+        "arxiv",
+        "benchmark"
       ],
       "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
     },
     {
-      "a": "Adaptive Curriculum Learning with Difficulty-Conditioned Entropy Regularization for RL Fine-Tuning of Large Language Models",
-      "b": "Vietnam unveils plans for an 86-storey Trump Tower in Hanoi, making it the city’s tallest skyscraper",
+      "a": "Graph-Grounded Multimodal Agent for Trustworthy Power-Line Operations and Maintenance",
+      "b": "PreReviewBench: Benchmarking LLMs for Editorial Desk Screening in Scholarly Publishing",
       "terms": [
-        "making",
-        "more"
+        "2612",
+        "abstract",
+        "announce",
+        "arxiv",
+        "decisions",
+        "expert"
       ],
       "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
     },
     {
-      "a": "Adaptive Curriculum Learning with Difficulty-Conditioned Entropy Regularization for RL Fine-Tuning of Large Language Models",
-      "b": "Messi considering future 'year by year'",
+      "a": "Graph-Grounded Multimodal Agent for Trustworthy Power-Line Operations and Maintenance",
+      "b": "Woolworths cyber-attack: customers refunded for online orders amid second data breach in a week",
       "terms": [
-        "difficult",
-        "very"
+        "data",
+        "operational",
+        "orders"
       ],
       "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
     },
     {
-      "a": "A Temporal Concept Bottleneck Model for Interpretable Early Warning of Sepsis",
+      "a": "Graph-Grounded Multimodal Agent for Trustworthy Power-Line Operations and Maintenance",
+      "b": "Former premier calls on world to prevent Sudan becoming failed state ‘worse than Somalia’",
+      "terms": [
+        "risk",
+        "than"
+      ],
+      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
+    },
+    {
+      "a": "Graph-Grounded Multimodal Agent for Trustworthy Power-Line Operations and Maintenance",
+      "b": "VISUAL ARTS announced that creator Jun Maeda passed away on November 28, 2026 at at the age of 51. As a writer and composer, he was involved with many unforgettable Key titles such as Kanon, AIR, CLANNAD, Little Busters, Angel Beats, Heaven Burn - X",
+      "terms": [
+        "many",
+        "visual"
+      ],
+      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
+    },
+    {
+      "a": "Can Large Language Models Pilot UAVs? A Capability-Boundary Study",
+      "b": "PreReviewBench: Benchmarking LLMs for Editorial Desk Screening in Scholarly Publishing",
+      "terms": [
+        "2612",
+        "abstract",
+        "announce",
+        "arxiv",
+        "benchmark",
+        "first"
+      ],
+      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
+    },
+    {
+      "a": "PreReviewBench: Benchmarking LLMs for Editorial Desk Screening in Scholarly Publishing",
+      "b": "Woolworths cyber-attack: customers refunded for online orders amid second data breach in a week",
+      "terms": [
+        "find",
+        "first",
+        "just",
+        "still"
+      ],
+      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
+    },
+    {
+      "a": "Woolworths cyber-attack: customers refunded for online orders amid second data breach in a week",
       "b": "Ron Johnson: Building the Apple Store with Steve Jobs",
       "terms": [
-        "every",
-        "post"
-      ],
-      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
-    },
-    {
-      "a": "A Temporal Concept Bottleneck Model for Interpretable Early Warning of Sepsis",
-      "b": "Speed merchant Mbaye only getting started at Villa",
-      "terms": [
-        "against",
-        "only"
-      ],
-      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
-    },
-    {
-      "a": "LAGEN: Are Vision-Language Agents Latency Aware?",
-      "b": "Australia Post reveals 5m customers affected by cyber-attack while Woolworths shuts down online shopping over new incident",
-      "terms": [
-        "five",
-        "while"
-      ],
-      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
-    },
-    {
-      "a": "LAGEN: Are Vision-Language Agents Latency Aware?",
-      "b": "Australia lags behind Asian trading partners in electrification, report finds",
-      "terms": [
-        "across",
-        "compared",
-        "environment",
-        "faster",
-        "while"
-      ],
-      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
-    },
-    {
-      "a": "Australia Post reveals 5m customers affected by cyber-attack while Woolworths shuts down online shopping over new incident",
-      "b": "Vietnam unveils plans for an 86-storey Trump Tower in Hanoi, making it the city’s tallest skyscraper",
-      "terms": [
-        "continue",
-        "news",
-        "reading"
+        "first",
+        "tuesday"
       ],
       "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
     }
@@ -579,7 +598,7 @@
     {
       "domain": "Nước & năng lượng",
       "status": "Thiếu dữ liệu",
-      "note": "Chỉ 0 mục có tóm tắt dùng được; không tạo kết luận mạnh."
+      "note": "Chỉ 1 mục có tóm tắt dùng được; không tạo kết luận mạnh."
     },
     {
       "domain": "Google Trends",

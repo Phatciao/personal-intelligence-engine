@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T14:29:13.203855+00:00",
-  "input_generated_at": "2026-12-10T14:29:13.153534+00:00",
+  "generated_at": "2026-12-11T15:07:24.862900+00:00",
+  "input_generated_at": "2026-12-11T15:07:24.808083+00:00",
   "method": "Quy tắc miễn phí: loại trùng URL/tiêu đề, ưu tiên mục có tóm tắt và link nguồn. Không dùng LLM; diễn giải chỉ là khung kiểm chứng, không phải phân tích chuyên gia.",
   "items_in": 150,
   "items_after_dedup": 150,
@@ -9,11 +9,11 @@
     {
       "domain": "Thế giới",
       "category": "world",
-      "title": "CDs are back and we’re making more films – but not watching them: what’s the state of Australian culture in 2026?",
-      "summary": "A major new report by Creative Australia tracks the health of the arts industries. Some of it we already knew – but there are a few surprises Get our weekend culture and lifestyle email Creative Australia and Screen Australia have released their inaugural State of Australian Culture report: a sprawling 462-page document spanning books, games, screen, music, visual art, craft and design, dance and theatre. Intended to be “the most comprehensive national picture to date of the health and impact of Australian arts and culture, and a baseline for tracking change over time”, it examines all these industries with four key areas of focus: how each art form is made and shared; how it is valued – by Australians individually, as well as in the economy; how Australians engage with that art form; and the foundations underpinning it – so the workers, the institutions and organisations, the philanthropy and government funding, and codes of practice driving the industries. Sign up for the fun stuff with our rundown of must-reads, pop culture and tips for the weekend, every Sunday morning Continue reading...",
+      "title": "US shipped more than half a billion in cash to Venezuela after Maduro seizure",
+      "summary": "Money, reportedly shipped in airplanes, is from Venezuelan oil sales after US took over financial management The US government shipped more than half a billion dollars in cash to Venezuela’s central bank from July to September 2026 after taking control of the country’s oil revenues following the capture of president Nicolás Maduro. A person familiar with the operation said the cash was shipped on pallets loaded in airplanes. The Trump administration has taken over the financial management of virtually all Venezuelan oil sales since the January abduction, though US legislators have questioned the legal basis for the arrangement. Earlier this year, 12 House Democrats warned oil companies that “the Trump Administration has not provided Congress or the American public with a full explanation of the legal authority it claims under US or international law to exert control over Venezuelan state property”. Continue reading...",
       "source": "The Guardian World",
-      "url": "https://www.theguardian.com/culture/2026/dec/11/state-of-australian-culture-creative-arts-2026-report",
-      "published_at": "2026-12-10T14:00:31+00:00",
+      "url": "https://www.theguardian.com/us-news/2026/dec/11/venezuela-maduro-oil-cash-shipment-billions",
+      "published_at": "2026-12-11T12:00:06+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -24,11 +24,71 @@
     {
       "domain": "Thế giới",
       "category": "world",
-      "title": "Chalmers says Myefo will be ‘most responsible’ ever as Labor looks to reset political narrative",
-      "summary": "Treasurer’s mid-year economic and fiscal outlook will contain more than $13bn of government savings in effort to fight inflation Get our breaking news email , free app or daily news podcast Jim Chalmers has boasted he will deliver “the most responsible mid-year budget update ever”, as he prepares to unveil net savings worth more than $13bn as part of a series of decisions to improve the budget bottom line in every financial year out to 2030. With federal Labor riding low in the polls and after a historic defeat at the state level in Victoria, the mid-year economic and fiscal outlook will be the Albanese government’s best and last chance to reset the political narrative heading into the summer holidays. Sign up for the Breaking News Australia email Continue reading...",
+      "title": "Tropical cyclone in Indian Ocean makes meteorological history",
+      "summary": "Bertrand sets record after intensifying in close proximity to equator despite Coriolis effect. Plus, abnormal heat in Asia Tropical Cyclone Bertrand has emerged as something of a meteorological oddity in the Indian Ocean, becoming the northernmost major tropical cyclone ever recorded in the southern hemisphere. On Monday, it was just over 500km (310 miles) south of the equator. This is unusual as the Coriolis effect – a consequence of the Earth’s rotation that causes storms to spin – weakens towards the equator, making it much harder for a cyclone to develop and maintain strong rotation at very low latitudes. Cyclones also naturally drift towards the poles. Bertrand’s ability to intensify so close to the equator, despite both of these factors, makes it one of the more remarkable storms of the year. Meanwhile, the winter season in parts of China, Taiwan and Japan took a sabbatical this week, with temperatures soaring to values resembling those typically observed in mid-spring. Conditions in Tokyo reached 21.9C (71.4F) on Tuesday, the third consecutive day in which the Japanese capital exceeded 20C. According to the Japan Meteorological Agency, the last time such a streak occurred du",
       "source": "The Guardian World",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/10/chalmers-says-myefo-will-be-most-responsible-ever-as-labor-looks-to-reset-political-narrative",
-      "published_at": "2026-12-10T11:30:26+00:00",
+      "url": "https://www.theguardian.com/environment/2026/dec/11/tropical-cyclone-bertrand-meteorological-history",
+      "published_at": "2026-12-11T09:37:53+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 37
+    },
+    {
+      "domain": "AI & công nghệ",
+      "category": "ai",
+      "title": "VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation",
+      "summary": "arXiv:2612.15841v1 Announce Type: new Abstract: Large language models (LLMs) have shown strong potential for generating Register-Transfer Level (RTL) code from natural language specifications. However, many LLM-generated designs are not synthesizable, making them unusable in chip design flows. Existing methods optimize LLMs for functional correctness or improve design quality, but do not directly fine-tune LLMs to produce synthesizable RTL, despite its importance. To bridge this gap, this work introduces VeriTune, the first synthesis-driven LLM alignment framework for RTL code gen- eration. VeriTune uses the synthesis engine as a deterministic, verifiable oracle to provide binary pass-or-fail feedback for preference alignment toward synthesizability, teaching a model the structural patterns to avoid by learning from its own synthesis failures. It further incorporates cross-model knowledge transfer to broaden this supervision beyond a single model's experience using other open-source models. We demonstrate the generalizability of VeriTune by applying it to three open-source LLMs: Qwen-2.5-7B, Qwen-2.5-Coder-7B, and Llama-3.1-8B. Experimental results show that VeriTune achieves up to",
+      "source": "arXiv AI",
+      "url": "https://arxiv.org/abs/2612.15841",
+      "published_at": "2026-12-11T05:00:00+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 37
+    },
+    {
+      "domain": "AI & công nghệ",
+      "category": "ai",
+      "title": "Does Answer Correctness Mean Knowledge Mastery? LLMs-Assisted Code Annotation for Knowledge Diagnosis",
+      "summary": "arXiv:2612.15956v1 Announce Type: new Abstract: Online judge systems (OJS) are efficient at verifying the functional correctness of student programs (i.e., whether they pass all test cases), but they often fall short in evaluating whether students have truly mastered the intended underlying knowledge. It is not uncommon for students to ``fool'' the system by using hard-coded answers or workaround strategies. Although instructors can manually identify such cases, the effort becomes unsustainable at scale due to the overwhelming volume of submissions. To address this challenge, we propose an automated knowledge annotation framework powered by large language models (LLMs) to annotate 43907 functionally correct submissions collected from 380 programming tasks. The framework follows a two-phase, dual-role process: LLMs first act as a teacher to assess whether each code submission demonstrates the targeted knowledge, and then as a reviewer to validate annotation consistency and, if necessary, trigger re-annotation. Experimental results, including manual inspection and fine-grained analysis of 289 accepted solutions from three representative tasks, confirm a widespread discrepancy between",
+      "source": "arXiv AI",
+      "url": "https://arxiv.org/abs/2612.15956",
+      "published_at": "2026-12-11T05:00:00+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 37
+    },
+    {
+      "domain": "AI & công nghệ",
+      "category": "ai",
+      "title": "Finding Your Mastery Frontier: Prerequisite Graphs for Shorter Cold-Start Placement on Generated Course Ontologies",
+      "summary": "arXiv:2612.15994v1 Announce Type: new Abstract: Adaptive learning systems need to place learners at useful starting points without making them repeat material they already know or advancing them beyond unmet prerequisites. We study cold-start placement on generated prerequisite graphs, where the goal is to identify the set of skills currently available for study, the learner's mastery frontier, and estimate it without prior response history. Our uncertainty-minimization question selection (UMQS) method selects each question according to its expected effect on uncertainty over this entire set, allowing one answer to clarify several possible next skills. In paired simulations on three course graphs containing 25, 72, and 34 skills, UMQS reduced average questions by 35.3%, 24.1%, and 29.1% relative to selecting among skills independently, with changes below 0.1 percentage point in prerequisite-valid release precision and frontier recall. The accompanying course-generation protocol uses a bounded evidence-driven navigator that maintains revisable structural hypotheses over source documents, chooses low-cost inspections, and supports map-reduce ontology generation for corpora beyond a s",
+      "source": "arXiv AI",
+      "url": "https://arxiv.org/abs/2612.15994",
+      "published_at": "2026-12-11T05:00:00+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 37
+    },
+    {
+      "domain": "Sách",
+      "category": "books",
+      "title": "A novel Toulmin knowledge graph framework for addressing ill-posed problems in geology: controlled experimental evaluation",
+      "summary": "arXiv:2612.16149v1 Announce Type: new Abstract: Sedimentological interpretations are argumentative: a paper asserts that a facies association records a particular process, supports the assertion with field, core or experimental evidence, and often disagrees with earlier work. Literature search returns passages, not arguments, and a general-purpose language model asked the same question answers fluently while silently inventing or misattributing the underlying evidence, a failure mode familiar from hallucination studies (Ji et al., 2023). We build, from 47 sedimentology and stratigraphy documents, a knowledge base that stores both entity-level knowledge (15,961 entities, 24,765 relations) and an argument layer of 1,470 Toulmin-style claims with 2,144 evidence spans, of which 97.5% are matched verbatim to the source text, plus 1,805 cross-paper stance judgements (292 supporting, 44 contradictory). We then evaluate six retrieval conditions that differ only in what is placed in the context window: no context, text chunks, chunks plus graph, chunks plus graph plus claims, chunks plus claims, and an oracle that receives the evidence known to be relevant. Forty cross-paper questions in fi",
+      "source": "arXiv AI",
+      "url": "https://arxiv.org/abs/2612.16149",
+      "published_at": "2026-12-11T05:00:00+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -39,77 +99,62 @@
     {
       "domain": "Thế giới",
       "category": "world",
-      "title": "Australia cyber-attacks: Bunnings hit as Chemist Warehouse briefly offline and Woolworths faces class action threat",
-      "summary": "At least 15 companies report data breaches as cybersecurity minister says businesses need to provide ‘security over service’ Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks As Australia is hit by a wave of cyber-attacks, how are they doing it? And why now? Get our breaking news email , free app or daily news podcast At least 15 Australian companies and one government department have now reported being affected by cyber-attacks that have resulted in millions of customers’ data being accessed, with the federal government urging people to protect themselves in a new era of “constant” breaches. Late on Thursday, hardware chain Bunnings became the latest victim, with parent company Wesfarmers telling the Australian Stock Exchange 70,000 customer and supplier records had been accessed in a cybersecurity incident. Continue reading...",
+      "title": "China unveils swarm drones, uncrewed stealth fighters and robot soldiers as it seeks to narrow gap with US",
+      "summary": "Showcase of military prowess suggests Beijing is making significant technological advances despite spending much less than the US From submarine-hunting helicopters, uncrewed fighter jets and drones of all sizes to combat humanoid robots: a formidable array of hardware from across China’s armed forces is on display this week at the country’s most important airshow. The event in the southern city of Zhuhai has become a biennial showcase of the People’s Liberation Army (PLA)’s growing modernisation and self-sufficiency. Dizzying aerial demonstrations and the chance to set foot on amphibious assault ships wow local crowds and reinforce state messaging around national pride and strength. While analysts caution the show gives little away about the operational capacity of the world’s largest military, it is watched closely for clues on hardware development. Continue reading...",
       "source": "The Guardian World",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day",
-      "published_at": "2026-12-10T09:28:31+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/10/china-airshow-2026-swarm-drones-uncrewed-stealth-fighters-robot-soldiers-pla-military-might",
+      "published_at": "2026-12-10T01:56:53+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
       "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
       "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 37
+      "score": 34
     },
     {
-      "domain": "AI & công nghệ",
-      "category": "ai",
-      "title": "git-signoff: Bringing Human Accountability Back to Agent-Powered Research",
-      "summary": "arXiv:2612.13894v1 Announce Type: new Abstract: As coding agents author a growing share of research and production code, traditional code review risks degrading into agent-led adversarial testing and human rubber-stamping. While future models may reliably catch bugs that currently require human oversight, improved capability does not override two fundamental principles: (1) human practitioners remain accountable for the correctness of the final artifact, and (2) justified confidence in a system requires genuine comprehension of it. Yet the volume and speed of agent-generated code make thorough human review prohibitively slow, and short-term financial and academic incentives do little to reward the effort. To begin addressing this gap, we present git-signoff, a harness-agnostic protocol that inverts the review relationship, requiring the reviewer to demonstrate what changed and why. Prior to merging, the agent interviews the human across four fixed axes: mechanics and intent, trade-offs and edge cases, boundary conditions and failure loudness, and ownership. If all axes are passed, the agent creates a Git Signoff Attestation (GSA): an empty, optionally signed commit mirrored into re",
-      "source": "arXiv AI",
-      "url": "https://arxiv.org/abs/2612.13894",
-      "published_at": "2026-12-10T05:00:00+00:00",
+      "domain": "Arsenal & Premier League",
+      "category": "football",
+      "title": "Mansfield-Spurs and Forest-Liverpool to air on BBC",
+      "summary": "BBC Sport will show two FA Cup third ties live in January, with Mansfield Town's fixture against Tottenham Hotspur and Nottingham Forest's match with Liverpool selected for broadcast.",
+      "source": "BBC Sport Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c65y1z198y09o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-11T14:42:38+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
       "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
       "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 37
+      "score": 18
     },
     {
-      "domain": "AI & công nghệ",
-      "category": "ai",
-      "title": "ELIAS: Efficient LLM Inference via Adaptive Speculative Decoding in the Collaborative Edge-Cloud Continuum",
-      "summary": "arXiv:2612.13901v1 Announce Type: new Abstract: Nowadays, LLMs are transforming smart mobile applications but demand high-quality, efficient responses. Edge computing is a solution, yet existing methods (model compression, distributed partitioned LLM inference) often compromise either response quality or efficiency. To this end, we reposition speculative decoding for robust and efficient LLM inference at the collaborative edge-cloud continuum. A lightweight edge-based draft LLM generates candidate tokens, which a powerful cloud-based target LLM batch-verifies to preserve cloud LLM-level output quality. However, naively deploying speculative decoding at edge-cloud falls short in: (1) suboptimal edge draft LLM configurations can waste local computations and slow candidate token generation, impairing end-to-end speculative decoding throughput; (2) it is non-trivial to sustain high-performance speculative decoding in dynamic edge-cloud environments. Therefore, we propose ELIAS (Efficient LLM Inference via Adaptive Speculative Decoding) in collaborative edge-cloud. ELIAS learns the user-query pattern and the speculative decoding behavior on heterogeneous edge devices, based on which edg",
-      "source": "arXiv AI",
-      "url": "https://arxiv.org/abs/2612.13901",
-      "published_at": "2026-12-10T05:00:00+00:00",
+      "domain": "Việt Nam",
+      "category": "vietnam",
+      "title": "'Chuyến công tác Mỹ dự G20 của Tổng Bí thư, Chủ tịch nước sẽ nâng tầm vị thế Việt Nam'",
+      "summary": "Thứ trưởng Ngoại giao cho hay việc Tổng Bí thư, Chủ tịch nước Tô Lâm dự Hội nghị Thượng đỉnh G20 và làm việc song phương tại Mỹ sẽ góp phần nâng tầm vị thế Việt Nam và thúc đẩy hợp tác quốc tế.",
+      "source": "VnExpress Thế giới",
+      "url": "https://vnexpress.net/chuyen-cong-tac-my-du-g20-cua-tong-bi-thu-chu-tich-nuoc-se-nang-tam-vi-the-viet-nam-5155167.html",
+      "published_at": "2026-12-11T11:49:44+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
       "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
       "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 37
+      "score": 18
     },
     {
-      "domain": "AI & công nghệ",
-      "category": "ai",
-      "title": "PatchlessBench: Can Coding Agents Spot High-Severity Fixes Inside the Patchless Window?",
-      "summary": "arXiv:2612.13924v1 Announce Type: new Abstract: When a vulnerability in open-source software is fixed, the fix is committed in public before anyone announces it. Until the advisory appears, the fix is visible to everyone and flagged to no one. This is the patchless window: attackers can read the commit and work out the vulnerability, while the scanners defenders rely on wait for the advisory and stay silent. For recent high-severity fixes the window is almost always open, and most of their commit titles give no hint that the change is a security fix. PatchlessBench measures whether coding agents can find such fixes inside the window: each task gives an agent five repositories and 200 recent commits and asks it to raise the high-severity fixes among them, 89 in all. We evaluate eight agent configurations over three attempts each and report recall with precision beside it. Even the best agent misses 59% of the fixes, and 31 of the 89 are raised by no agent in any attempt. Reading the code is not what stops them: 22 of those 31 had at least 90% of their changed code displayed to an agent at least once.",
-      "source": "arXiv AI",
-      "url": "https://arxiv.org/abs/2612.13924",
-      "published_at": "2026-12-10T05:00:00+00:00",
+      "domain": "Việt Nam",
+      "category": "vietnam",
+      "title": "Ba đột phá phát triển hệ sinh thái khởi nghiệp đổi mới sáng tạo Việt Nam",
+      "summary": "Bộ trưởng Vũ Hải Quân cho biết để phát triển hệ sinh thái khởi nghiệp đổi mới sáng tạo, ngành khoa học công nghệ đang tập trung vào ba đột phá, gồm tư duy, huy động nguồn lực và thị trường.",
+      "source": "VnExpress Khoa học công nghệ",
+      "url": "https://vnexpress.net/ba-dot-pha-phat-trien-he-sinh-thai-khoi-nghiep-doi-moi-sang-tao-viet-nam-5155127.html",
+      "published_at": "2026-12-11T10:32:08+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
       "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
       "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 37
-    },
-    {
-      "domain": "Sáng tạo nội dung",
-      "category": "creator",
-      "title": "The Fed's challenge for 2027: Do too little, and inflation stays stuck above target. Do too much, and a boom built on borrowing and stock gains could crack. This is the needle Kevin Warsh is trying to thread, with a president who has already turned on one Fed c - X",
-      "summary": "The Fed's challenge for 2027: Do too little, and inflation stays stuck above target. Do too much, and a boom built on borrowing and stock gains could crack. This is the needle Kevin Warsh is trying to thread, with a president who has already turned on one Fed c X",
-      "source": "Google News X Threads & Creator Discussions",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBXb3hqN1gyWWZkU3NfbFk3OUFNaWdYeEMxTFhCTmRReHYteVlkMWE1OEpJSnVKaWdkRUJUaTJ5ZUVVTExKMFVib01zT1d6a19WM3FPa2dwb29vSnRBZjdqbHBiTQ?oc=5",
-      "published_at": "2026-12-10T02:49:51+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 20
+      "score": 18
     },
     {
       "domain": "Sách",
@@ -124,61 +169,16 @@
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
       "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
       "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 20
+      "score": 18
     },
     {
       "domain": "Sáng tạo nội dung",
       "category": "creator",
-      "title": "Seedance 2.6 is coming to Renoise 🔥 ↳ 45 seconds, one take ↳ 70 references in one shot ↳ Any style, same character HappyWan vs Seedance 2.6: who wins? Early access applications are open now. Join our Creator Program to grab your spot ↓ - X",
-      "summary": "Seedance 2.6 is coming to Renoise 🔥 ↳ 45 seconds, one take ↳ 70 references in one shot ↳ Any style, same character HappyWan vs Seedance 2.6: who wins? Early access applications are open now. Join our Creator Program to grab your spot ↓ X",
+      "title": "Jake Strasser, co-creator of Untitled Goose Game, calls for a boycott of Xbox games and Game Pass at the Game Awards, days after pulling Untitled Goose Game from Xbox in support of the BDS boycott - X",
+      "summary": "Jake Strasser, co-creator of Untitled Goose Game, calls for a boycott of Xbox games and Game Pass at the Game Awards, days after pulling Untitled Goose Game from Xbox in support of the BDS boycott X",
       "source": "Google News X Threads & Creator Discussions",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1pYXQ3ekVoSG9oWUhPcnF1U01FamgzczBqY0VYbEhtd1BLWldCblpHSjk3UXBBRHgzYzFqaVRFY19OYzFud2tnckE1aTRzZWRVVHBoUnNrbHIxUWRVOXk0?oc=5",
-      "published_at": "2026-12-10T13:43:11+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 19
-    },
-    {
-      "domain": "Arsenal & Premier League",
-      "category": "football",
-      "title": "Women's football: Study finds 1 in 5 players unpaid for country",
-      "summary": "As FIFA gears up for the draw for next year's Women's World Cup, a survey shows that the vast majority of players remain unhappy about their pay and conditions, particularly at international tournaments.",
-      "source": "Deutsche Welle World",
-      "url": "https://www.dw.com/en/women-s-football-study-finds-1-in-5-players-unpaid-for-country/a-80188745?maca=en-rss-en-all-1573-xml-mrss",
-      "published_at": "2026-12-10T12:23:00+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 18
-    },
-    {
-      "domain": "Arsenal & Premier League",
-      "category": "football",
-      "title": "Mbappe proves he is still 'king of Europe' with 'magic' display",
-      "summary": "Arsenal were unable to handle a Kylian Mbappe at the top of his game as both the striker and Jose Mourinho showed why they could take Real Madrid all the way in this season's Champions League.",
-      "source": "BBC Sport Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6q8lp8yenj2o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-10T12:12:03+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 18
-    },
-    {
-      "domain": "Arsenal & Premier League",
-      "category": "football",
-      "title": "How 'ruthless' Real Madrid were able to beat Arsenal",
-      "summary": "Match of the Day Champions League analysts Nedum Onuoha, Stephen Warnock and Rory Smith analyse Real Madrid's 4-2 win over Arsenal and the role that Kylian Mbappe played in the victory.",
-      "source": "BBC Sport Football",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cm930x0q31wyo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-09T23:17:37+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwS2xRVG1SS3YxVVFhNWtPT3QzYVpCTXdyRVJPczJGZlJiUFNWLUViSnhpY1h0cTktaEhscF9XMHk1endsbjBxTTAteVFnWkNWNGlLa3RvaGIweTNDSng4?oc=5",
+      "published_at": "2026-12-11T02:33:52+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -189,92 +189,92 @@
     {
       "domain": "Việt Nam",
       "category": "vietnam",
-      "title": "Bộ trưởng Xây dựng: Có nhà thầu dùng bằng cấp giả",
-      "summary": "Bộ trưởng Xây dựng Trần Hồng Minh yêu cầu chấn chỉnh hoạt động đấu thầu, xử lý nghiêm tình trạng nhà thầu kê khai gian dối về năng lực, kinh nghiệm, sử dụng văn bằng, chứng chỉ giả để dự thầu.",
+      "title": "Bộ Chính trị: Không dồn giảm biên chế vào cuối giai đoạn",
+      "summary": "Bộ Chính trị yêu cầu xây dựng lộ trình tinh giản biên chế hợp lý theo từng năm, cấp ủy, người đứng đầu cơ quan, địa phương đề xuất giảm chưa đạt 5% phải trực tiếp giải trình.",
       "source": "VnExpress Thời sự",
-      "url": "https://vnexpress.net/bo-truong-xay-dung-co-nha-thau-dung-bang-cap-gia-5154716.html",
-      "published_at": "2026-12-10T09:04:45+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 18
-    },
-    {
-      "domain": "Việt Nam",
-      "category": "vietnam",
-      "title": "Home Credit: Hiểu khách hàng tạo nền tảng tăng trưởng bền vững",
-      "summary": "Home Credit kết hợp nghiên cứu nhu cầu người dùng, ứng dụng công nghệ và giáo dục tài chính nhằm phục vụ khách hàng, giúp họ chủ động khi ra quyết định tài chính, theo CMO Kevin McQuillan.",
-      "source": "VnExpress Kinh doanh",
-      "url": "https://vnexpress.net/home-credit-hieu-khach-hang-tao-nen-tang-tang-truong-ben-vung-5154700.html",
-      "published_at": "2026-12-10T08:40:00+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 18
-    },
-    {
-      "domain": "Việt Nam",
-      "category": "vietnam",
-      "title": "Đại diện Timezone: Game tương tác tại Việt Nam nhiều dư địa tăng trưởng",
-      "summary": "Timezone dự kiến mở rộng trò chơi tương tác tập thể, giúp người chơi kết nối với bạn bè và gia đình, tận dụng cơ hội thị trường sau 8 năm có mặt tại Việt Nam.",
-      "source": "VnExpress Kinh doanh",
-      "url": "https://vnexpress.net/dai-dien-timezone-game-tuong-tac-tai-viet-nam-nhieu-du-dia-tang-truong-5154732.html",
-      "published_at": "2026-12-10T12:00:00+00:00",
+      "url": "https://vnexpress.net/bo-chinh-tri-khong-don-giam-bien-che-vao-cuoi-giai-doan-5155196.html",
+      "published_at": "2026-12-11T14:03:57+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
       "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
       "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
       "score": 17
+    },
+    {
+      "domain": "Sách",
+      "category": "books",
+      "title": "Matrescence",
+      "summary": "A meditation on ‘matrescence’, the profound biological, psychological and social transformations of motherhood - Directed by Elizabeth Laferrière Watch on Psyche",
+      "source": "Psyche",
+      "url": "https://psyche.co/videos/matrescence-in-a-word-the-profound-ways-motherhood-reshapes-the-self",
+      "published_at": "2026-12-11T11:01:00+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 17
+    },
+    {
+      "domain": "Arsenal & Premier League",
+      "category": "football",
+      "title": "Hibs can 'write history' in final, says Reedijk",
+      "summary": "Hibernian have the opportunity to \"write history\" in Sunday's Scottish League Cup final meeting with Rangers at Hampden, says manager Marink Reedijk.",
+      "source": "BBC Sport Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmglr3r1de55o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-11T14:58:46+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 16
+    },
+    {
+      "domain": "Arsenal & Premier League",
+      "category": "football",
+      "title": "Five attackers Arsenal could sign in January transfer window including out of sorts Vinicius Jr and World Cup winner - The Sun",
+      "summary": "Five attackers Arsenal could sign in January transfer window including out of sorts Vinicius Jr and World Cup winner The Sun",
+      "source": "Google News Arsenal",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQby1yNzY2eExFR3ZHbF83UW9EbkpVVjJzQWtTNVhjZS0wSmUtZS15UW1DTVRnRnFjNS1KckJOT20zbTRmME8zSHVFamIyR2FUMzVfT0pZX0hXaHFfQnMxZFQxZzNMV1c0eW9GVVNfbDV0NlpYVlozMzF6S0ZEblRGYW8yM3ZpZnYyY005Q0lRLUFLWWdWZlNfVnRReHA?oc=5",
+      "published_at": "2026-12-11T13:49:00+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 16
     },
     {
       "domain": "Sáng tạo nội dung",
       "category": "creator",
-      "title": "The case against a zero-sum AI race",
-      "summary": "A winner-take-all AI contest between the U.S. and China can slow global adoption, hamper open model innovation, and make the technology less safe for everyone.",
-      "source": "Rest of World",
-      "url": "https://restofworld.org/2026/us-china-ai-race-safety/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
-      "published_at": "2026-12-10T11:00:00+00:00",
+      "title": "Sharp Tech on Video: Apple’s AI Conundrum, How Will Agents Change Phones?, Chip Controls and China Concerns - Stratechery by Ben Thompson",
+      "summary": "Sharp Tech on Video: Apple’s AI Conundrum, How Will Agents Change Phones?, Chip Controls and China Concerns Stratechery by Ben Thompson",
+      "source": "Stratechery via Google News",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMWlpeWxiZjRUMmxmU1ptNl84OWJDWEFhV3JQdzZhWUpEYUs3WHNPS3A2Z0JXVWVxek42RVdldzhxblU3b2FBMFE3RDgtZ1czWmFrWHFVS2V0LWFEOXh1RkZSNkJoZS1CWl9PVmtDNWtzNHVQZ0RUVEVqcW81dHFFOWFSak1pSVlHZkkwSXBZX3owZld0YjdCX21aUG1yN25kTjUwTjdlenBZTHEwNFM2ekt3VHJ1RHAtMGpZdDItUklGOE1LV25sNW9taHA?oc=5",
+      "published_at": "2026-12-11T11:00:00+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
       "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
       "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 17
+      "score": 16
     },
     {
-      "domain": "Sách",
-      "category": "books",
-      "title": "Ani",
-      "summary": "To help the dead in their journey to reincarnation, these Tibetan nuns work, pray, and keep a light burning day and night - by Aeon Video Watch on Aeon",
-      "source": "Aeon Essays",
-      "url": "https://aeon.co/videos/step-inside-a-himalayan-monastery-where-work-and-prayer-become-one",
-      "published_at": "2026-12-10T11:01:00+00:00",
+      "domain": "Sáng tạo nội dung",
+      "category": "creator",
+      "title": "Give it up for your Content Creator of the Year, IShowSpeed! @ishowspeedsui #TheGameAwards - X",
+      "summary": "Give it up for your Content Creator of the Year, IShowSpeed! @ishowspeedsui #TheGameAwards X",
+      "source": "Google News X Threads & Creator Discussions",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9HSHpPLXF1eDBqUXhOUWJQcHZyYW5oSGxjZzJaWEFYQUdfdWhVZ0JlSjdKaGEwN3FwRi1LWVFaRHVFWmFheTlfZUZJUFJzS3ZGa2FFclpENlNHdFRTWTZoQWltOEM?oc=5",
+      "published_at": "2026-12-11T01:01:17+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
       "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
       "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 17
-    },
-    {
-      "domain": "Sách",
-      "category": "books",
-      "title": "Our vital systems",
-      "summary": "The world runs on ecosystems. But most nations cannot say which they have, where they are, or whether they’re failing - by Nathalie Pettorelli Read on Aeon",
-      "source": "Aeon Essays",
-      "url": "https://aeon.co/essays/why-do-so-few-nations-know-which-ecosystems-they-have",
-      "published_at": "2026-12-10T11:00:00+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 17
+      "score": 15
     }
   ],
   "themes": [
@@ -285,36 +285,36 @@
       "reading": "Nhiều tin về giá, tiền tệ hoặc nguồn cung có thể cùng phản ánh áp lực chi phí. Cần kiểm tra chỉ số gốc, mốc thời gian và xem các bài có thực sự nói về cùng một cơ chế hay không.",
       "falsifier": "Bác bỏ giả thuyết nếu dữ liệu gốc không xác nhận diễn biến giá/nguồn cung hoặc các bài nói về thị trường và thời kỳ không liên quan.",
       "evidence_count": 4,
-      "source_count": 4,
+      "source_count": 3,
       "source_note": "Có nhiều nguồn trong batch",
       "evidence": [
         {
-          "title": "Chalmers says Myefo will be ‘most responsible’ ever as Labor looks to reset political narrative",
+          "title": "SafeDecontam: Risk-Controlled Benchmark Decontamination",
+          "source": "arXiv Machine Learning",
+          "url": "https://arxiv.org/abs/2612.15610",
+          "published_at": "2026-12-11T05:00:00+00:00",
+          "summary": "arXiv:2612.15610v1 Announce Type: new Abstract: Benchmark corpus filtering requires an explicit operating point: permissive rules leave leakage in place, whereas aggressive rules delete legitimate related material. SafeDecontam is a source-level deletion rule applied after an upstream retriever returns candidate documents for known benchmark items. Its evidence adapter combines lexical similarity, constraint agreement, answer support, chronology, and page-level pooling; the scorer is fixed befor"
+        },
+        {
+          "title": "Plain cakes and fewer parties: Santa tightens his belt in Japan amid surging prices",
           "source": "The Guardian World",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/10/chalmers-says-myefo-will-be-most-responsible-ever-as-labor-looks-to-reset-political-narrative",
-          "published_at": "2026-12-10T11:30:26+00:00",
-          "summary": "Treasurer’s mid-year economic and fiscal outlook will contain more than $13bn of government savings in effort to fight inflation Get our breaking news email , free app or daily news podcast Jim Chalmers has boasted he will deliver “the most responsible mid-year budget update ever”, as he prepares to unveil net savings worth more than $13bn as part of a series of decisions to improve the budget bottom line in every financial year out to 2030. With federal Labor riding low in the polls and after a"
+          "url": "https://www.theguardian.com/world/2026/dec/11/japan-inflation-surging-prices-food-costs-christmas",
+          "published_at": "2026-12-11T04:54:06+00:00",
+          "summary": "Stores in the world’s fourth-largest economy offering cheaper versions of items that once symbolised a brief period of indulgence Japan is preparing for Christmas with more “Bah humbug” than “Ho, ho, ho”, as inflationary pressures take the seasonal cheer out of everything from cakes to partying. Surging consumer prices in the world’s fourth-biggest economy are forcing households and workplaces to tighten their belts for what promises to be a more frugal festive season. Continue reading..."
         },
         {
-          "title": "The Fed's challenge for 2027: Do too little, and inflation stays stuck above target. Do too much, and a boom built on borrowing and stock gains could crack. This is the needle Kevin Warsh is trying to thread, with a president who has already turned on one Fed c - X",
-          "source": "Google News X Threads & Creator Discussions",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBXb3hqN1gyWWZkU3NfbFk3OUFNaWdYeEMxTFhCTmRReHYteVlkMWE1OEpJSnVKaWdkRUJUaTJ5ZUVVTExKMFVib01zT1d6a19WM3FPa2dwb29vSnRBZjdqbHBiTQ?oc=5",
-          "published_at": "2026-12-10T02:49:51+00:00",
-          "summary": "The Fed's challenge for 2027: Do too little, and inflation stays stuck above target. Do too much, and a boom built on borrowing and stock gains could crack. This is the needle Kevin Warsh is trying to thread, with a president who has already turned on one Fed c X"
+          "title": "EU countries agree to tax vapes and heated tobacco for the first time, but critics say the impact may wear off",
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/11/eu-countries-agree-to-tax-vapes-and-heated-tobacco-for-the-first-time-but-critics-say-the-",
+          "published_at": "2026-12-11T13:49:57+00:00",
+          "summary": "Novel nicotine products will face EU-wide minimum excise duties from 2032 under a revamped tobacco taxation framework, but health campaigners say the deal has been weakened by delays, lower rates and the removal of automatic inflation adjustments."
         },
         {
-          "title": "Giá xăng tăng, dầu giảm",
-          "source": "VnExpress Kinh doanh",
-          "url": "https://vnexpress.net/gia-xang-dau-moi-nhat-hom-nay-10-12-5154601.html",
-          "published_at": "2026-12-10T07:44:15+00:00",
-          "summary": "Từ 15h hôm nay, giá xăng tăng 80-150 đồng, dầu diesel giảm 980 đồng một lít theo diễn biến thị trường năng lượng thế giới."
-        },
-        {
-          "title": "Why is the US Fed raising interest rates and will it curb inflation?",
-          "source": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/news/2026/12/10/why-is-the-us-fed-raising-interest-rates-and-will-it-curb-inflation?traffic_source=rss",
-          "published_at": "2026-12-10T12:19:49+00:00",
-          "summary": "Analysts say the move should help tame rising prices, but possibly at the expense of higher unemployment."
+          "title": "UK economy fails to grow as car sales fall back and Bank of England weighs another rate hike",
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/11/uk-economy-fails-to-grow-as-car-sales-fall-back-and-bank-of-england-weighs-another-rate-hi",
+          "published_at": "2026-12-11T11:32:50+00:00",
+          "summary": "Unexpectedly, the UK economy recorded no growth in October. Car sales fell back after a September boost from new number plates. The figures come days before the Bank of England's 17 December rate decision, when investors expect another hike to curb inflation."
         }
       ]
     },
@@ -325,36 +325,36 @@
       "reading": "Các bài về mô hình, suy luận và công việc có thể cho thấy AI đang được đánh giá theo chi phí triển khai và kết quả vận hành, không chỉ theo khả năng trình diễn. Cần phân biệt nghiên cứu thử nghiệm với sản phẩm đã được triển khai.",
       "falsifier": "Bác bỏ nếu bài chỉ mô tả nghiên cứu hoặc tuyên bố của doanh nghiệp mà không có kết quả triển khai độc lập.",
       "evidence_count": 4,
-      "source_count": 1,
-      "source_note": "Chỉ một nguồn xuất bản trong batch",
+      "source_count": 2,
+      "source_note": "Có nhiều nguồn trong batch",
       "evidence": [
         {
-          "title": "ELIAS: Efficient LLM Inference via Adaptive Speculative Decoding in the Collaborative Edge-Cloud Continuum",
+          "title": "VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation",
           "source": "arXiv AI",
-          "url": "https://arxiv.org/abs/2612.13901",
-          "published_at": "2026-12-10T05:00:00+00:00",
-          "summary": "arXiv:2612.13901v1 Announce Type: new Abstract: Nowadays, LLMs are transforming smart mobile applications but demand high-quality, efficient responses. Edge computing is a solution, yet existing methods (model compression, distributed partitioned LLM inference) often compromise either response quality or efficiency. To this end, we reposition speculative decoding for robust and efficient LLM inference at the collaborative edge-cloud continuum. A lightweight edge-based draft LLM generates candida"
+          "url": "https://arxiv.org/abs/2612.15841",
+          "published_at": "2026-12-11T05:00:00+00:00",
+          "summary": "arXiv:2612.15841v1 Announce Type: new Abstract: Large language models (LLMs) have shown strong potential for generating Register-Transfer Level (RTL) code from natural language specifications. However, many LLM-generated designs are not synthesizable, making them unusable in chip design flows. Existing methods optimize LLMs for functional correctness or improve design quality, but do not directly fine-tune LLMs to produce synthesizable RTL, despite its importance. To bridge this gap, this work i"
         },
         {
-          "title": "PatchlessBench: Can Coding Agents Spot High-Severity Fixes Inside the Patchless Window?",
+          "title": "Does Answer Correctness Mean Knowledge Mastery? LLMs-Assisted Code Annotation for Knowledge Diagnosis",
           "source": "arXiv AI",
-          "url": "https://arxiv.org/abs/2612.13924",
-          "published_at": "2026-12-10T05:00:00+00:00",
-          "summary": "arXiv:2612.13924v1 Announce Type: new Abstract: When a vulnerability in open-source software is fixed, the fix is committed in public before anyone announces it. Until the advisory appears, the fix is visible to everyone and flagged to no one. This is the patchless window: attackers can read the commit and work out the vulnerability, while the scanners defenders rely on wait for the advisory and stay silent. For recent high-severity fixes the window is almost always open, and most of their commi"
+          "url": "https://arxiv.org/abs/2612.15956",
+          "published_at": "2026-12-11T05:00:00+00:00",
+          "summary": "arXiv:2612.15956v1 Announce Type: new Abstract: Online judge systems (OJS) are efficient at verifying the functional correctness of student programs (i.e., whether they pass all test cases), but they often fall short in evaluating whether students have truly mastered the intended underlying knowledge. It is not uncommon for students to ``fool'' the system by using hard-coded answers or workaround strategies. Although instructors can manually identify such cases, the effort becomes unsustainable "
         },
         {
-          "title": "Choosing the Second Check: Provenance-Guided Verification for AI Agents",
-          "source": "arXiv AI",
-          "url": "https://arxiv.org/abs/2612.13974",
-          "published_at": "2026-12-10T05:00:00+00:00",
-          "summary": "arXiv:2612.13974v1 Announce Type: new Abstract: When standardizing on a single agent harness, system prompts, context rules, and tool sets become homogeneous, causing agents to share identical blind spots. This phenomenon of shared blindness severely undermines simple multi-agent verification panels, as checkers fail on the exact same edge cases as the primary generator. While prior work advocates for general harness diversity or uniform human expert allocation, we propose a dynamic alternative:"
+          "title": "ReForge: LLM-Guided Redesign of High-Strength Steels for Lower Raw-Material Cost",
+          "source": "arXiv Machine Learning",
+          "url": "https://arxiv.org/abs/2612.15802",
+          "published_at": "2026-12-11T05:00:00+00:00",
+          "summary": "arXiv:2612.15802v1 Announce Type: new Abstract: Ultra-high-strength steels are essential for defense and aerospace applications, but their high material costs limit broader use. Redesigning existing alloys for lower cost while retaining mechanical performance typically requires iterative experimentation and costly simulations. Machine learning has increasingly been applied to property prediction, inverse design, and agentic workflows, but these capabilities are largely developed separately, with"
         },
         {
-          "title": "DecodingTrust-Lab: A Unified Red-Teaming Platform for Scientific LLM Agents",
+          "title": "Personal Agent Market with Verification",
           "source": "arXiv AI",
-          "url": "https://arxiv.org/abs/2612.14029",
-          "published_at": "2026-12-10T05:00:00+00:00",
-          "summary": "arXiv:2612.14029v1 Announce Type: new Abstract: As Large Language Model (LLM) agents become capable of carrying out complex scientific tasks with tools, they also raise the potential risk of misuse, such as falsifying research records or helping proliferate controlled substances. Existing evaluations of scientific agents are inadequate in either incomplete risk taxonomies, unrealistic environments, or weak adversaries. To bridge this gap, we introduce DecodingTrust-Lab (DT-Lab), a unified red-te"
+          "url": "https://arxiv.org/abs/2612.15861",
+          "published_at": "2026-12-11T05:00:00+00:00",
+          "summary": "arXiv:2612.15861v1 Announce Type: new Abstract: Personal AI agents can accumulate expertise that buyers cannot inspect directly. Procuring their work requires deciding which agent to hire, what effort its payment supports, and whether the resulting artifact earns payment. We couple contextual matching, reverse scoring and verification in an acceptance-contingent procurement market. The analysis shows how verification can restore feasible trade by narrowing the gap between the payment needed to s"
         }
       ]
     },
@@ -365,9 +365,16 @@
       "reading": "Các diễn biến chính trị và thương mại có thể ảnh hưởng đến vận tải, giá đầu vào hoặc quyết định đầu tư. Chưa thể suy ra tác động tới Việt Nam nếu chưa biết tuyến hàng, mặt hàng và mức độ phơi nhiễm.",
       "falsifier": "Bác bỏ nếu chưa có thay đổi chính sách/luồng hàng thực tế hoặc mặt hàng liên quan không gắn với Việt Nam.",
       "evidence_count": 4,
-      "source_count": 2,
+      "source_count": 3,
       "source_note": "Có nhiều nguồn trong batch",
       "evidence": [
+        {
+          "title": "VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation",
+          "source": "arXiv AI",
+          "url": "https://arxiv.org/abs/2612.15841",
+          "published_at": "2026-12-11T05:00:00+00:00",
+          "summary": "arXiv:2612.15841v1 Announce Type: new Abstract: Large language models (LLMs) have shown strong potential for generating Register-Transfer Level (RTL) code from natural language specifications. However, many LLM-generated designs are not synthesizable, making them unusable in chip design flows. Existing methods optimize LLMs for functional correctness or improve design quality, but do not directly fine-tune LLMs to produce synthesizable RTL, despite its importance. To bridge this gap, this work i"
+        },
         {
           "title": "China unveils swarm drones, uncrewed stealth fighters and robot soldiers as it seeks to narrow gap with US",
           "source": "The Guardian World",
@@ -383,18 +390,11 @@
           "summary": "Africa minister Kirsty McNeill says report shows hunger has become ‘a deliberate tactic inflicted on innocent civilians’ The use of starvation as a weapon of war in Sudan is “an affront to our shared humanity”, the UK’s Africa minister, Kirsty McNeill, has said after studying a report on the conflict. The investigation by the Centre for Information Resilience (CIR) blames the government’s Sudanese Armed Forces for exploiting food shortages. But it says their paramilitary enemies – the Rapid Supp"
         },
         {
-          "title": "Russia's war in Ukraine may spill into Libya again, UN envoy tells Euronews",
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/10/russias-war-in-ukraine-may-spill-into-libya-again-un-envoy-tells-euronews",
-          "published_at": "2026-12-10T11:04:48+00:00",
-          "summary": "UN Libya envoy Hanna Tetteh told Euronews that November's drone attacks on two ships off Benghazi created tensions that the UN has so far contained, but she remained unsure it could do so again. She also said the UN is working to treat Libya's rival governments equally."
-        },
-        {
-          "title": "Belarus regime is 'earning money from the blood of Ukrainians,' Tsikhanouskaya says",
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/10/belarus-regime-is-earning-money-from-the-blood-of-ukrainians-tsikhanouskaya-says",
-          "published_at": "2026-12-10T12:27:27+00:00",
-          "summary": "Belarusian opposition leader Sviatlana Tsikhanouskaya warned that Minsk is expanding its military infrastructure and supplying Russia's war machine, urging Europe to maintain pressure on Aliaksandr Lukashenka's regime."
+          "title": "How strong is Hamas in Gaza after years of war?",
+          "source": "Deutsche Welle World",
+          "url": "https://www.dw.com/en/how-strong-is-hamas-in-gaza-after-years-of-war/a-80191879?maca=en-rss-en-all-1573-xml-mrss",
+          "published_at": "2026-12-11T13:57:00+00:00",
+          "summary": "More than three years after the October 7 attacks, Hamas has lost much of its military leadership and suffered heavy losses. Yet the group remains armed and controls parts of Gaza."
         }
       ]
     },
@@ -405,36 +405,36 @@
       "reading": "Chỉ đáng nâng thành tín hiệu khi có văn bản hoặc số liệu gốc, phạm vi áp dụng và nhóm chịu tác động xác định được. Tin kinh doanh đơn lẻ chưa đủ để kết luận xu hướng kinh tế Việt Nam.",
       "falsifier": "Bác bỏ nếu không có văn bản/số liệu gốc hoặc nội dung không tạo thay đổi đáng kể với doanh nghiệp.",
       "evidence_count": 4,
-      "source_count": 2,
+      "source_count": 3,
       "source_note": "Có nhiều nguồn trong batch",
       "evidence": [
         {
-          "title": "Đại diện Timezone: Game tương tác tại Việt Nam nhiều dư địa tăng trưởng",
-          "source": "VnExpress Kinh doanh",
-          "url": "https://vnexpress.net/dai-dien-timezone-game-tuong-tac-tai-viet-nam-nhieu-du-dia-tang-truong-5154732.html",
-          "published_at": "2026-12-10T12:00:00+00:00",
-          "summary": "Timezone dự kiến mở rộng trò chơi tương tác tập thể, giúp người chơi kết nối với bạn bè và gia đình, tận dụng cơ hội thị trường sau 8 năm có mặt tại Việt Nam."
+          "title": "Ba đột phá phát triển hệ sinh thái khởi nghiệp đổi mới sáng tạo Việt Nam",
+          "source": "VnExpress Khoa học công nghệ",
+          "url": "https://vnexpress.net/ba-dot-pha-phat-trien-he-sinh-thai-khoi-nghiep-doi-moi-sang-tao-viet-nam-5155127.html",
+          "published_at": "2026-12-11T10:32:08+00:00",
+          "summary": "Bộ trưởng Vũ Hải Quân cho biết để phát triển hệ sinh thái khởi nghiệp đổi mới sáng tạo, ngành khoa học công nghệ đang tập trung vào ba đột phá, gồm tư duy, huy động nguồn lực và thị trường."
         },
         {
-          "title": "Giá USD ngân hàng đảo chiều tăng khi Fed nâng lãi suất",
-          "source": "VnExpress Kinh doanh",
-          "url": "https://vnexpress.net/gia-usd-ngan-hang-dao-chieu-tang-khi-fed-nang-lai-suat-5154704.html",
-          "published_at": "2026-12-10T08:54:52+00:00",
-          "summary": "Sau nhiều phiên giảm liên tiếp từ khi lập kỷ lục, giá USD hôm nay đảo chiều tăng theo quyết định nâng lãi suất thêm 25 điểm cơ bản của Cục Dự trữ Liên bang Mỹ (Fed)."
+          "title": "Việt Nam muốn tự sản xuất ray đường sắt tốc độ cao",
+          "source": "VnExpress Thời sự",
+          "url": "https://vnexpress.net/viet-nam-muon-tu-san-xuat-ray-duong-sat-toc-do-cao-5155184.html",
+          "published_at": "2026-12-11T13:48:18+00:00",
+          "summary": "Bộ Xây dựng xem xét đặt hàng ba nhiệm vụ nghiên cứu công nghệ đường sắt tốc độ cao và đường sắt đô thị, với mục tiêu nội địa hóa sản phẩm tối thiểu 40%."
         },
         {
-          "title": "Nhà đầu tư Thái Lan đã nhận gần 44.000 tỷ đồng cổ tức từ doanh nghiệp Việt",
+          "title": "Tây Ninh có khu công nghiệp hơn 5.000 tỷ đồng, liền kề cảng quốc tế Long An",
           "source": "VnExpress Kinh doanh",
-          "url": "https://vnexpress.net/nha-dau-tu-thai-lan-da-nhan-gan-44-000-ty-dong-co-tuc-tu-doanh-nghiep-viet-5154730.html",
-          "published_at": "2026-12-10T13:45:26+00:00",
-          "summary": "Trong 14 năm gần đây, các nhà đầu tư Thái Lan đã nhận khoảng 43.806 tỷ đồng cổ tức từ 5 doanh nghiệp sản xuất trên sàn chứng khoán Việt Nam."
+          "url": "https://vnexpress.net/tay-ninh-co-khu-cong-nghiep-hon-5-000-ty-dong-lien-ke-cang-quoc-te-long-an-5154956.html",
+          "published_at": "2026-12-11T11:09:26+00:00",
+          "summary": "Khu công nghiệp Đông Nam Á giai đoạn 2 rộng 209 ha, tổng vốn đầu tư 5.060 tỷ đồng liền kề cảng quốc tế Long An, mở ra nhiều cơ hội đầu tư cho các doanh nghiệp."
         },
         {
-          "title": "Việt Nam sẽ tháo gỡ vướng mắc về thuế cho kiều bào về ăn Tết",
-          "source": "VnExpress Thế giới",
-          "url": "https://vnexpress.net/viet-nam-se-thao-go-vuong-mac-ve-thue-cho-kieu-bao-ve-an-tet-5154744.html",
-          "published_at": "2026-12-10T10:10:17+00:00",
-          "summary": "Bộ Ngoại giao cho hay cơ quan chức năng Việt Nam sẽ hỗ trợ, xử lý các vướng mắc về thuế, tạo thuận lợi cho kiều bào về nước đón Tết."
+          "title": "Jotun kỷ niệm 30 năm tại Việt Nam",
+          "source": "VnExpress Kinh doanh",
+          "url": "https://vnexpress.net/jotun-ky-niem-30-nam-tai-viet-nam-5155139.html",
+          "published_at": "2026-12-11T13:00:00+00:00",
+          "summary": "Sau ba thập kỷ hiện diện tại Việt Nam, Jotun mở rộng hoạt động sản xuất, danh mục sản phẩm và củng cố vị thế trên thị trường sơn."
         }
       ]
     }
@@ -444,7 +444,7 @@
       "category": "ai",
       "domain": "AI & công nghệ",
       "items": 40,
-      "usable": 40,
+      "usable": 39,
       "sources": 7
     },
     {
@@ -452,14 +452,14 @@
       "domain": "Thế giới",
       "items": 65,
       "usable": 65,
-      "sources": 13
+      "sources": 12
     },
     {
       "category": "vietnam",
       "domain": "Việt Nam",
-      "items": 25,
-      "usable": 25,
-      "sources": 3
+      "items": 13,
+      "usable": 13,
+      "sources": 4
     },
     {
       "category": "water",
@@ -471,23 +471,23 @@
     {
       "category": "football",
       "domain": "Arsenal & Premier League",
-      "items": 9,
-      "usable": 9,
-      "sources": 4
+      "items": 20,
+      "usable": 20,
+      "sources": 5
     },
     {
       "category": "books",
       "domain": "Sách",
       "items": 6,
       "usable": 6,
-      "sources": 3
+      "sources": 4
     },
     {
       "category": "creator",
       "domain": "Sáng tạo nội dung",
-      "items": 5,
-      "usable": 5,
-      "sources": 3
+      "items": 6,
+      "usable": 6,
+      "sources": 4
     },
     {
       "category": "trends",
@@ -499,82 +499,92 @@
   ],
   "links": [
     {
-      "a": "CDs are back and we’re making more films – but not watching them: what’s the state of Australian culture in 2026?",
-      "b": "git-signoff: Bringing Human Accountability Back to Agent-Powered Research",
+      "a": "US shipped more than half a billion in cash to Venezuela after Maduro seizure",
+      "b": "A novel Toulmin knowledge graph framework for addressing ill-posed problems in geology: controlled experimental evaluation",
       "terms": [
-        "back",
-        "four"
+        "claims",
+        "earlier",
+        "familiar"
       ],
       "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
     },
     {
-      "a": "CDs are back and we’re making more films – but not watching them: what’s the state of Australian culture in 2026?",
-      "b": "PatchlessBench: Can Coding Agents Spot High-Severity Fixes Inside the Patchless Window?",
+      "a": "Tropical cyclone in Indian Ocean makes meteorological history",
+      "b": "VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation",
       "terms": [
-        "change",
-        "each",
-        "most",
-        "reading",
-        "report",
-        "them"
+        "despite",
+        "making",
+        "strong"
       ],
       "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
     },
     {
-      "a": "CDs are back and we’re making more films – but not watching them: what’s the state of Australian culture in 2026?",
-      "b": "Thomas Nagel",
+      "a": "Tropical cyclone in Indian Ocean makes meteorological history",
+      "b": "Finding Your Mastery Frontier: Prerequisite Graphs for Shorter Cold-Start Placement on Generated Course Ontologies",
       "terms": [
-        "2026",
-        "culture",
-        "most"
+        "according",
+        "effect",
+        "history",
+        "making"
       ],
       "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
     },
     {
-      "a": "Chalmers says Myefo will be ‘most responsible’ ever as Labor looks to reset political narrative",
-      "b": "git-signoff: Bringing Human Accountability Back to Agent-Powered Research",
+      "a": "Tropical cyclone in Indian Ocean makes meteorological history",
+      "b": "A novel Toulmin knowledge graph framework for addressing ill-posed problems in geology: controlled experimental evaluation",
       "terms": [
-        "effort",
-        "financial"
-      ],
-      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
-    },
-    {
-      "a": "Chalmers says Myefo will be ‘most responsible’ ever as Labor looks to reset political narrative",
-      "b": "PatchlessBench: Can Coding Agents Spot High-Severity Fixes Inside the Patchless Window?",
-      "terms": [
-        "best",
-        "most",
-        "reading"
-      ],
-      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
-    },
-    {
-      "a": "Chalmers says Myefo will be ‘most responsible’ ever as Labor looks to reset political narrative",
-      "b": "Thomas Nagel",
-      "terms": [
-        "best",
-        "most"
-      ],
-      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
-    },
-    {
-      "a": "Australia cyber-attacks: Bunnings hit as Chemist Warehouse briefly offline and Woolworths faces class action threat",
-      "b": "PatchlessBench: Can Coding Agents Spot High-Severity Fixes Inside the Patchless Window?",
-      "terms": [
-        "least",
-        "reading",
-        "report",
-        "security"
-      ],
-      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
-    },
-    {
-      "a": "git-signoff: Bringing Human Accountability Back to Agent-Powered Research",
-      "b": "Women's football: Study finds 1 in 5 players unpaid for country",
-      "terms": [
+        "both",
         "conditions",
-        "remain"
+        "plus"
+      ],
+      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
+    },
+    {
+      "a": "VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation",
+      "b": "A novel Toulmin knowledge graph framework for addressing ill-posed problems in geology: controlled experimental evaluation",
+      "terms": [
+        "2612",
+        "abstract",
+        "announce",
+        "arxiv",
+        "cross",
+        "experimental"
+      ],
+      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
+    },
+    {
+      "a": "VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation",
+      "b": "China unveils swarm drones, uncrewed stealth fighters and robot soldiers as it seeks to narrow gap with US",
+      "terms": [
+        "despite",
+        "making",
+        "show"
+      ],
+      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
+    },
+    {
+      "a": "Does Answer Correctness Mean Knowledge Mastery? LLMs-Assisted Code Annotation for Knowledge Diagnosis",
+      "b": "A novel Toulmin knowledge graph framework for addressing ill-posed problems in geology: controlled experimental evaluation",
+      "terms": [
+        "2612",
+        "abstract",
+        "announce",
+        "answers",
+        "arxiv",
+        "experimental"
+      ],
+      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
+    },
+    {
+      "a": "Finding Your Mastery Frontier: Prerequisite Graphs for Shorter Cold-Start Placement on Generated Course Ontologies",
+      "b": "A novel Toulmin knowledge graph framework for addressing ill-posed problems in geology: controlled experimental evaluation",
+      "terms": [
+        "2612",
+        "abstract",
+        "announce",
+        "arxiv",
+        "documents",
+        "evidence"
       ],
       "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
     }

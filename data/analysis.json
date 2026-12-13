@@ -1,26 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T14:49:16.083034+00:00",
-  "input_generated_at": "2026-12-12T14:49:16.026024+00:00",
+  "generated_at": "2026-12-13T13:29:12.586896+00:00",
+  "input_generated_at": "2026-12-13T13:29:12.539849+00:00",
   "method": "Quy tắc miễn phí: loại trùng URL/tiêu đề, ưu tiên mục có tóm tắt và link nguồn. Không dùng LLM; diễn giải chỉ là khung kiểm chứng, không phải phân tích chuyên gia.",
   "items_in": 150,
   "items_after_dedup": 150,
   "signals": [
-    {
-      "domain": "AI & công nghệ",
-      "category": "ai",
-      "title": "Show HN: Agent-hardware – Virtual peripherals for AI agents",
-      "summary": "I built agent-hardware because some applications rely on hardware peripherals to test certain features. Agents often skip testing those parts, or test them with mocked code. Those untested cases are usually the edge cases that the agents are rarely trained on. Many bugs appear in those areas when such code is released to real users. By using agent-hardware, my agent found multiple bugs in a real desktop app I am developing. The bugs only appeared when 3 displays were connected. I had only 2 physical displays, and I was able to emulate one extra display using agent-hardware. I also found bugs thanks to the virtual keyboard and touchscreen devices. It works in Windows, Linux, macOS, VMs, CI (GitHub Actions), and cloud sandboxes. Some devices won't work in sandboxes because of omitted kernels. And USB devices don't work in macOS (unless you build locally) until I get HID entitlement from Apple (working on that). The full list of devices that can be emulated currently: - Keyboard, mouse - Gamepad, touchscreen, pen - Webcam - Microphone, speaker - Headset - USB stick - Serial port, GPS receiver - Security key, sensors, battery - Smart card reader - Printer, scanner - MIDI - Monitor It's",
-      "source": "Hacker News AI Discussions",
-      "url": "https://github.com/gkurt/agent-hardware",
-      "published_at": "2026-12-12T14:35:21+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 37
-    },
     {
       "domain": "Thế giới",
       "category": "world",
@@ -64,7 +49,7 @@
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
       "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
       "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 34
+      "score": 32
     },
     {
       "domain": "AI & công nghệ",
@@ -84,11 +69,26 @@
     {
       "domain": "AI & công nghệ",
       "category": "ai",
-      "title": "Why dim software factories are the way forward",
-      "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a commercial showing a ball bearing rolling…",
-      "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
-      "published_at": "2026-12-11T18:23:07+00:00",
+      "title": "AI agent cracks HDMI video encryption with private keys pulled from monitor",
+      "summary": "Article URL: https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models Comments URL: https://news.ycombinator.com/item?id=50873599 Points: 9 # Comments: 2",
+      "source": "Hacker News AI Discussions",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models",
+      "published_at": "2026-12-13T07:24:56+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 24
+    },
+    {
+      "domain": "AI & công nghệ",
+      "category": "ai",
+      "title": "Ask HN: How are you doing UI/UX with AI/LLMs?",
+      "summary": "Put it simply, how are you doing UI/UX in this era (especially with LLMs)? There is a whole load of new frameworks now that I'm lost in this sea of slop and can't decide on something to even give a try And how do you prevent it from looking vibecoded slop? Comments URL: https://news.ycombinator.com/item?id=50874241 Points: 3 # Comments: 0",
+      "source": "Hacker News AI Discussions",
+      "url": "https://news.ycombinator.com/item?id=50874241",
+      "published_at": "2026-12-13T09:16:59+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -97,13 +97,73 @@
       "score": 23
     },
     {
+      "domain": "Arsenal & Premier League",
+      "category": "football",
+      "title": "Arsenal vs Bournemouth LIVE! Premier League score updates, news, prediction, line-ups - Sky Sports",
+      "summary": "Arsenal vs Bournemouth LIVE! Premier League score updates, news, prediction, line-ups Sky Sports Arsenal XI vs Bournemouth: Starting lineup and confirmed team news London Evening Standard Arsenal vs Bournemouth live: Score and latest Premier League updates The Telegraph",
+      "source": "Google News Arsenal",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOb190RHZNcEdPR190bUlRTEhwblNITTR1V2JRMVMxaUJKTWZwU0xMNUtiaFhKcF9wcXJRekhoeXkyM0taVkJ5cW01bTlBLVNhaUdaZWRQaEdYclR6VGMxZ3NyT3FyWi1DMGlrYlZHZEJQalJIeU5qNkRlcVk4dkVINjJaVzJSd2J0QzRqeHNfV3IzYmJTcENoYjJ5ME9xNUQ1SUliVWZMNS1STEVaTjVzbHAxb1NtVDlybWJQNU4zRHZLckpiM1NneVNpXzZrWUlh?oc=5",
+      "published_at": "2026-12-13T12:01:25+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 21
+    },
+    {
+      "domain": "Arsenal & Premier League",
+      "category": "football",
+      "title": "Is Fernandez-Pardo the solution for Newcastle's striker problem?",
+      "summary": "Speaking on Match of the Day, former Premier League midfielder Thomas Hitzlsperger says Matias Fernandez-Pardo could be the answer to Newcastle's goal-scoring problems after the Belgium striker scored twice in their 3-0 win at Ipswich Town.",
+      "source": "BBC Sport Football",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cr93042q48j8o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-12T23:47:35+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 20
+    },
+    {
       "domain": "Sáng tạo nội dung",
       "category": "creator",
-      "title": "How I’m using AI assistants as a creator / designer: So grateful for the OpenAI team for inviting me to their creator holiday party. We learned about AI assistants! Dot is an always-on proactive AI assistant by @OpenAI designed for long-running, ambient tasks: re - X",
-      "summary": "How I’m using AI assistants as a creator / designer: So grateful for the OpenAI team for inviting me to their creator holiday party. We learned about AI assistants! Dot is an always-on proactive AI assistant by @OpenAI designed for long-running, ambient tasks: re X",
+      "title": "Ok seems like people are catching up to this now so should probably finish up and release Workflows in GA (currently labs and I gave a sneak peak of them in my Effect Days talk). What use cases do you want? Admittedly they’re built to work for my automation - X",
+      "summary": "Ok seems like people are catching up to this now so should probably finish up and release Workflows in GA (currently labs and I gave a sneak peak of them in my Effect Days talk). What use cases do you want? Admittedly they’re built to work for my automation X",
       "source": "Google News X Threads & Creator Discussions",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE01OHVld2pyTDhSOTVYZWdGMGdLNjNfVVdLek5sZjBzVmFMU3VXd3pMSC05WVJRUDdBcUY0RXVZYVNOTDBJVlR0QkgzenhlYzhmMGNTN0FmeWI0ekc3aXZ3RlRzd1VQZV9wX2prVQ?oc=5",
-      "published_at": "2026-12-12T00:39:42+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1PY1QzcWUtV3gxT1RRZzBhYWQxYWlmVkVyRW9fVWk0SzBuZWc5OWJ3M3JDaW5ITnZWNmhtaEtJQW1OaXZCTlV0aUVWWk4xbm8xQUVxRDNXSFozN3MzcV8w?oc=5",
+      "published_at": "2026-12-13T11:10:49+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 20
+    },
+    {
+      "domain": "Sáng tạo nội dung",
+      "category": "creator",
+      "title": "Asked Astra to pick 10 things from the thread and make an edit. \"Look through https://t.co/V4ec9oRSxo and find 10 impressive and diverse examples and make a video with music to post back on x. Visual, but don't make the underlying examples about games - X",
+      "summary": "Asked Astra to pick 10 things from the thread and make an edit. \"Look through https://t.co/V4ec9oRSxo and find 10 impressive and diverse examples and make a video with music to post back on x. Visual, but don't make the underlying examples about games X",
+      "source": "Google News X Threads & Creator Discussions",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE51N2JjM0xVbDF6VmhIY1VtS1JnbzdEZWVpcUt1ZGdXSDFOWVA4NFpfSEo1Y1F0WU41eEtXOVNhcXcyNzNtbERrbkYtdWFXNWdOTVVWVXBlaDVKbUpEOTIxVg?oc=5",
+      "published_at": "2026-12-13T02:47:17+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 20
+    },
+    {
+      "domain": "Sáng tạo nội dung",
+      "category": "creator",
+      "title": "T3 Code 0.1.16 dropped last night. Contains 1,306 changes (in 4 days btw). Thank you to all 143 contributors who helped with this release! GPT-6.3 Astra said the release notes \"undersold\" it, so here's everything that changed: Big New Features - Thread grou - X",
+      "summary": "T3 Code 0.1.16 dropped last night. Contains 1,306 changes (in 4 days btw). Thank you to all 143 contributors who helped with this release! GPT-6.3 Astra said the release notes \"undersold\" it, so here's everything that changed: Big New Features - Thread grou X",
+      "source": "Google News X Threads & Creator Discussions",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9YOF85aVN4MjdXWkdkVzFEWUF3WmtQUXpONTJNbUE3T1I5WXRkeFpneHQ5UXlsTXlCUzJzdmFxMDFQaEFMSVQ1bE03aDdlejZEMDlheHFmVkE?oc=5",
+      "published_at": "2026-12-12T21:38:44+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -114,26 +174,11 @@
     {
       "domain": "Arsenal & Premier League",
       "category": "football",
-      "title": "Preview: Arsenal v Bournemouth - Arsenal.com",
-      "summary": "Preview: Arsenal v Bournemouth Arsenal.com Injured Arsenal player to return vs Bournemouth Daily Cannon Arsenal being hurt by lack of dribblers, Bournemouth's Alex Scott shows qualities their midfield still lacks - The Radar Sky Sports",
-      "source": "Google News Arsenal",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBXOVZobm5WOWlJbVI1eTFkSnpPbFluVy1YZ1dUYzBjampuUHJYWGs0dGVIaW5YaTZjQkwxOE0zZHBsTkVITUVkWGNBMlFUN2lGMU9xUW8xU2NKUXd4eDlnSjhiOXlfSTlCQ2dlb2NxNm92X0l0a3NoR1B4VQ?oc=5",
-      "published_at": "2026-12-12T07:17:30+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 19
-    },
-    {
-      "domain": "Arsenal & Premier League",
-      "category": "football",
-      "title": "Man City & Liverpool eye Kayode - Saturday's gossip",
-      "summary": "Brentford defender Michael Kayode a target for Liverpool and Manchester City, Barcelona are getting cold feet over a move for City striker Erling Haaland, Newcastle ready to offload forward Yoane Wissa, plus more.",
-      "source": "BBC Sport Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwly4e4zn48yo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-11T22:11:22+00:00",
+      "title": "Arsenal vs Bournemouth: Premier League preview, team news, stats & head-to-head - BBC",
+      "summary": "Arsenal vs Bournemouth: Premier League preview, team news, stats & head-to-head BBC Arsenal v Bournemouth: Premier League – live The Guardian Arsenal vs Bournemouth LIVE! Premier League score updates, news, prediction, line-ups Sky Sports",
+      "source": "Google News Premier League",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0xQmZmV1NuMmctTWpIRlZGRUczWVQ3ODBJd0VSUVBxNGR4QmNkNGM2QmFiZ2lZUUEtWWpKaGREUDA2MnE5UkhTNFU0dWFnekdfSXQwZXpOYU5sX1daYkFid3d2OVVXQQ?oc=5",
+      "published_at": "2026-12-13T03:05:09+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -144,71 +189,11 @@
     {
       "domain": "Việt Nam",
       "category": "vietnam",
-      "title": "Nguyên Thủ tướng Phạm Minh Chính thăm khu trưng bày tên lửa, tàu hộ vệ chống ngầm",
-      "summary": "Chiều 12/12, nguyên Thủ tướng Phạm Minh Chính cùng một số thành viên Chính phủ nhiệm kỳ 2021-2026 đến Triển lãm Quốc phòng quốc tế tại sân bay Gia Lâm, xem và nghe giới thiệu nhiều khí tài mới do Việt Nam nghiên cứu, chế tạo.",
+      "title": "Nhà tình báo Mười Hương được đề nghị truy tặng Anh hùng",
+      "summary": "Nhà tình báo Trần Quốc Hương (bí danh Mười Hương), nguyên Bí thư Trung ương Đảng, nguyên Trưởng Ban Nội chính Trung ương, được đề nghị truy tặng danh hiệu Anh hùng Lực lượng vũ trang nhân dân.",
       "source": "VnExpress Thời sự",
-      "url": "https://vnexpress.net/nguyen-thu-tuong-pham-minh-chinh-tham-khu-trung-bay-ten-lua-tau-ho-ve-chong-ngam-5155463.html",
-      "published_at": "2026-12-12T11:58:14+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 19
-    },
-    {
-      "domain": "Arsenal & Premier League",
-      "category": "football",
-      "title": "Is teenage superstar Lamine Yamal at risk of burnout?",
-      "summary": "Barcelona and Spain have a generational talent in Lamine Yamal, but a growing list of fitness problems and a huge workload are raising questions about how carefully his career is being managed.",
-      "source": "BBC Sport Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cw33gygd82nyo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-12T08:31:45+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 18
-    },
-    {
-      "domain": "Sáng tạo nội dung",
-      "category": "creator",
-      "title": "@RealstackMedia Looks like you're already in contact w/ the Creator Support team, it's best to continue the conversation w/ them by responding to the email thread & asking any follow up q's there - X",
-      "summary": "@RealstackMedia Looks like you're already in contact w/ the Creator Support team, it's best to continue the conversation w/ them by responding to the email thread & asking any follow up q's there X",
-      "source": "Google News X Threads & Creator Discussions",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8xTjJZTlhqUFBxdkp6a0dydDhDV0JqRER3Q1V2X1gtUDFpelo2XzEtTG1oZEJjNjYzdUd5S181aDM2RmhWU1otVFNSZFVBcTRWQl9YNTM2RGQ4SVlVM20zM1d3?oc=5",
-      "published_at": "2026-12-12T13:44:14+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 18
-    },
-    {
-      "domain": "Việt Nam",
-      "category": "vietnam",
-      "title": "Quân khuyển trổ tài tại Triển lãm Quốc phòng quốc tế",
-      "summary": "Những màn vượt chướng ngại vật, tìm đồ vật qua mùi hơi, truy bắt và khống chế tội phạm của quân khuyển biên phòng thu hút đông đảo khách tham quan Triển lãm Quốc phòng quốc tế Việt Nam 2026.",
-      "source": "VnExpress Thời sự",
-      "url": "https://vnexpress.net/quan-khuyen-tro-tai-tai-trien-lam-quoc-phong-quoc-te-5155416.html",
-      "published_at": "2026-12-12T09:36:13+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 18
-    },
-    {
-      "domain": "Việt Nam",
-      "category": "vietnam",
-      "title": "Người dân chen chân khám phá khí tài quân sự",
-      "summary": "Hàng nghìn người dân đến sân bay Gia Lâm tham quan, trải nghiệm, lấp kín các khu trưng bày vũ khí, khí tài, trong ngày đầu Triển lãm Quốc phòng quốc tế Việt Nam 2026 mở cửa cho công chúng.",
-      "source": "VnExpress Thời sự",
-      "url": "https://vnexpress.net/nguoi-dan-chen-chan-kham-pha-khi-tai-quan-su-5155381.html",
-      "published_at": "2026-12-12T06:52:27+00:00",
+      "url": "https://vnexpress.net/nha-tinh-bao-muoi-huong-duoc-de-nghi-truy-tang-anh-hung-5155615.html",
+      "published_at": "2026-12-13T07:10:39+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -232,13 +217,58 @@
       "score": 18
     },
     {
-      "domain": "Sáng tạo nội dung",
-      "category": "creator",
-      "title": "16 years ago today, Bitcoin creator Satoshi Nakamoto made his final public post on the Bitcoin forum before disappearing from public view. - X",
-      "summary": "16 years ago today, Bitcoin creator Satoshi Nakamoto made his final public post on the Bitcoin forum before disappearing from public view. X",
-      "source": "Google News X Threads & Creator Discussions",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9xMFdBbTlpNWowSG92SlM5bFZqWDFYc2c4Z0oyeVBTcGc2R1FDdDBLaVZFci1wWTlXY2lwamc2MHJpbTR4dkhXVlZjVHRWVVZUdHozQkR4WFVHRTB3M0tkN2ZLYw?oc=5",
-      "published_at": "2026-12-12T06:48:56+00:00",
+      "domain": "Việt Nam",
+      "category": "vietnam",
+      "title": "Tàu ngầm chở đặc công, xuồng cảm tử do Việt Nam chế tạo",
+      "summary": "Tàu ngầm mini chuyên chở đặc công nước cùng ba mẫu xuồng không người lái cảm tử do Việt Nam phát triển được giới thiệu tại Triển lãm Quốc phòng quốc tế 2026.",
+      "source": "VnExpress Thời sự",
+      "url": "https://vnexpress.net/tau-ngam-cho-dac-cong-xuong-cam-tu-do-viet-nam-che-tao-5155434.html",
+      "published_at": "2026-12-13T07:27:25+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 17
+    },
+    {
+      "domain": "Việt Nam",
+      "category": "vietnam",
+      "title": "Miền Bắc có thể đón đợt rét nhất từ đầu mùa vào tuần tới",
+      "summary": "Ba đợt không khí lạnh liên tiếp tăng cường trong tuần tới khiến miền Bắc có mưa, nhiệt độ giảm dần và có thể xuống mức thấp nhất từ đầu mùa đông sau ngày 19/12.",
+      "source": "VnExpress Thời sự",
+      "url": "https://vnexpress.net/mien-bac-co-the-don-dot-ret-nhat-tu-dau-mua-vao-tuan-toi-5155606.html",
+      "published_at": "2026-12-13T05:20:42+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 17
+    },
+    {
+      "domain": "Sách",
+      "category": "books",
+      "title": "Cuốn sách bí ẩn hơn 100 năm không thể giải mã",
+      "summary": "Nhiều chuyên gia hàng đầu thế giới tiến hành 25 phân tích khác nhau về nội dung bản thảo Voynich trong hơn 100 năm qua nhưng tất cả đều không thể giải mã thông điệp trong đó.",
+      "source": "VnExpress Khoa học công nghệ",
+      "url": "https://vnexpress.net/cuon-sach-bi-an-hon-100-nam-khong-the-giai-ma-5155157.html",
+      "published_at": "2026-12-13T05:00:00+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 17
+    },
+    {
+      "domain": "Sách",
+      "category": "books",
+      "title": "Chính phủ Bỉ sụp đổ sau thất bại đàm phán ngân sách",
+      "summary": "Thủ tướng Bỉ xin từ chức sau khi liên minh cầm quyền không thể đạt thỏa thuận ngân sách, khiến khủng hoảng tại nước này thêm trầm trọng.",
+      "source": "VnExpress Thế giới",
+      "url": "https://vnexpress.net/chinh-phu-bi-sup-do-sau-that-bai-dam-phan-ngan-sach-5155549.html",
+      "published_at": "2026-12-13T01:44:57+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -247,19 +277,19 @@
       "score": 16
     },
     {
-      "domain": "Sách",
-      "category": "books",
-      "title": "Someone else’s war",
-      "summary": "Like many young Nepalis, I went abroad for work. Mine happened to be Russia’s war - by Sunita Neupane Read on Psyche",
-      "source": "Psyche",
-      "url": "https://psyche.co/turning-points/i-survived-the-russian-army-then-i-fought-for-myself",
-      "published_at": "2026-12-08T11:00:00+00:00",
+      "domain": "Nước & năng lượng",
+      "category": "water",
+      "title": "Backwash Pumps Market Forecast to 2035: Municipal Water Treatment Upgrades Drive Growth - News and Statistics - IndexBox",
+      "summary": "Backwash Pumps Market Forecast to 2035: Municipal Water Treatment Upgrades Drive Growth - News and Statistics IndexBox",
+      "source": "Google News Water Technology",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQd2NYYWU5MUIyenpTb1V1ckNxVE92aFFZZUxKVEdRU1VqdFdEMl9WTHpZTkE5VUhaV3htdTJmRlhoZ05RWjhlOVJad1U2eVVxWl9PRGpMcVZQSWxBaG9pZDlnUkRjaU42RDBxWi10TmZUeE5NcUs5TWYtalFZTFRxSy1BOE5IRGI5LTlzTmJfai1NM2RHQ1RyOTJ3TlpCcnpQYWlUSVFSS1BTbkRhSlRCNDBITF9HQUhs?oc=5",
+      "published_at": "2026-12-13T05:26:05+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
       "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
       "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 10
+      "score": 15
     }
   ],
   "themes": [
@@ -269,8 +299,8 @@
       "status": "Mẫu hình cần kiểm chứng",
       "reading": "Nhiều tin về giá, tiền tệ hoặc nguồn cung có thể cùng phản ánh áp lực chi phí. Cần kiểm tra chỉ số gốc, mốc thời gian và xem các bài có thực sự nói về cùng một cơ chế hay không.",
       "falsifier": "Bác bỏ giả thuyết nếu dữ liệu gốc không xác nhận diễn biến giá/nguồn cung hoặc các bài nói về thị trường và thời kỳ không liên quan.",
-      "evidence_count": 4,
-      "source_count": 3,
+      "evidence_count": 2,
+      "source_count": 2,
       "source_note": "Có nhiều nguồn trong batch",
       "evidence": [
         {
@@ -281,25 +311,11 @@
           "summary": "Stores in the world’s fourth-largest economy offering cheaper versions of items that once symbolised a brief period of indulgence Japan is preparing for Christmas with more “Bah humbug” than “Ho, ho, ho”, as inflationary pressures take the seasonal cheer out of everything from cakes to partying. Surging consumer prices in the world’s fourth-biggest economy are forcing households and workplaces to tighten their belts for what promises to be a more frugal festive season. Continue reading..."
         },
         {
-          "title": "‘Why have they cut aid?’ Hungry Yemenis struggle to feed families amid war",
-          "source": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/news/2026/12/12/why-have-they-cut-aid-hungry-yemenis-struggle-to-feed-families-amid-war?traffic_source=rss",
-          "published_at": "2026-12-12T11:57:49+00:00",
-          "summary": "Renewed fighting, rising food prices, and dwindling humanitarian aid push Yemeni families deeper into hunger."
-        },
-        {
           "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
           "source": "BBC Business",
           "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-11T13:53:36+00:00",
           "summary": "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East."
-        },
-        {
-          "title": "US inflation steady at 3.7% - here's what is happening with prices",
-          "source": "BBC Business",
-          "url": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-10T14:37:50+00:00",
-          "summary": "US inflation eased slightly in November due to lower petrol prices."
         }
       ]
     },
@@ -310,16 +326,9 @@
       "reading": "Các bài về mô hình, suy luận và công việc có thể cho thấy AI đang được đánh giá theo chi phí triển khai và kết quả vận hành, không chỉ theo khả năng trình diễn. Cần phân biệt nghiên cứu thử nghiệm với sản phẩm đã được triển khai.",
       "falsifier": "Bác bỏ nếu bài chỉ mô tả nghiên cứu hoặc tuyên bố của doanh nghiệp mà không có kết quả triển khai độc lập.",
       "evidence_count": 4,
-      "source_count": 2,
+      "source_count": 3,
       "source_note": "Có nhiều nguồn trong batch",
       "evidence": [
-        {
-          "title": "Show HN: Agent-hardware – Virtual peripherals for AI agents",
-          "source": "Hacker News AI Discussions",
-          "url": "https://github.com/gkurt/agent-hardware",
-          "published_at": "2026-12-12T14:35:21+00:00",
-          "summary": "I built agent-hardware because some applications rely on hardware peripherals to test certain features. Agents often skip testing those parts, or test them with mocked code. Those untested cases are usually the edge cases that the agents are rarely trained on. Many bugs appear in those areas when such code is released to real users. By using agent-hardware, my agent found multiple bugs in a real desktop app I am developing. The bugs only appeared when 3 displays were connected. I had only 2 phys"
-        },
         {
           "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
           "source": "Microsoft Research Blog",
@@ -328,18 +337,25 @@
           "summary": "Each December, NeurIPS brings the machine learning community together to share the ideas that will carry the field forward. Microsoft's AI is at work across businesses, governments, and communities around the world. Research is happening across the company on nearly every area of AI, where new ideas have a real path to reaching billions of people. This year at NeurIPS, Microsoft researchers and their collaborators are sharing work spanning frontier AI capabilities, foundational research, efficie"
         },
         {
-          "title": "AI: More Output vs. Less Work",
+          "title": "AI agent cracks HDMI video encryption with private keys pulled from monitor",
           "source": "Hacker News AI Discussions",
-          "url": "https://nader.pm/articles/ai-more-output-vs-less-work/",
-          "published_at": "2026-12-12T14:30:38+00:00",
-          "summary": "Article URL: https://nader.pm/articles/ai-more-output-vs-less-work/ Comments URL: https://news.ycombinator.com/item?id=50865851 Points: 2 # Comments: 0"
+          "url": "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models",
+          "published_at": "2026-12-13T07:24:56+00:00",
+          "summary": "Article URL: https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models Comments URL: https://news.ycombinator.com/item?id=50873599 Points: 9 # Comments: 2"
         },
         {
-          "title": "Programming languages designed for AI agents",
+          "title": "Ok seems like people are catching up to this now so should probably finish up and release Workflows in GA (currently labs and I gave a sneak peak of them in my Effect Days talk). What use cases do you want? Admittedly they’re built to work for my automation - X",
+          "source": "Google News X Threads & Creator Discussions",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1PY1QzcWUtV3gxT1RRZzBhYWQxYWlmVkVyRW9fVWk0SzBuZWc5OWJ3M3JDaW5ITnZWNmhtaEtJQW1OaXZCTlV0aUVWWk4xbm8xQUVxRDNXSFozN3MzcV8w?oc=5",
+          "published_at": "2026-12-13T11:10:49+00:00",
+          "summary": "Ok seems like people are catching up to this now so should probably finish up and release Workflows in GA (currently labs and I gave a sneak peak of them in my Effect Days talk). What use cases do you want? Admittedly they’re built to work for my automation X"
+        },
+        {
+          "title": "The Superpowers plugin is probably making your AI coding agent worse",
           "source": "Hacker News AI Discussions",
-          "url": "https://agentlanguages.dev/",
-          "published_at": "2026-12-12T13:52:37+00:00",
-          "summary": "Article URL: https://agentlanguages.dev/ Comments URL: https://news.ycombinator.com/item?id=50865545 Points: 2 # Comments: 0"
+          "url": "https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent/",
+          "published_at": "2026-12-13T12:26:42+00:00",
+          "summary": "Article URL: https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent/ Comments URL: https://news.ycombinator.com/item?id=50875625 Points: 2 # Comments: 0"
         }
       ]
     },
@@ -389,16 +405,23 @@
       "status": "Mẫu hình cần kiểm chứng",
       "reading": "Chỉ đáng nâng thành tín hiệu khi có văn bản hoặc số liệu gốc, phạm vi áp dụng và nhóm chịu tác động xác định được. Tin kinh doanh đơn lẻ chưa đủ để kết luận xu hướng kinh tế Việt Nam.",
       "falsifier": "Bác bỏ nếu không có văn bản/số liệu gốc hoặc nội dung không tạo thay đổi đáng kể với doanh nghiệp.",
-      "evidence_count": 2,
+      "evidence_count": 3,
       "source_count": 1,
       "source_note": "Chỉ một nguồn xuất bản trong batch",
       "evidence": [
         {
-          "title": "Vietjet nhận giải vàng về phát triển bền vững hai năm liên tiếp",
+          "title": "Các doanh nghiệp bất động sản đã vay thêm 4,3 tỷ USD năm nay",
           "source": "VnExpress Kinh doanh",
-          "url": "https://vnexpress.net/vietjet-nhan-giai-vang-ve-phat-trien-ben-vung-hai-nam-lien-tiep-5155399.html",
-          "published_at": "2026-12-12T07:00:00+00:00",
-          "summary": "Vietjet nhận giải vàng tại Giải thưởng Phát triển bền vững giao thông vận tải ở Đài Loan (Trung Quốc) nhờ các hoạt động về môi trường, xã hội và quản trị doanh nghiệp."
+          "url": "https://vnexpress.net/cac-doanh-nghiep-bat-dong-san-da-vay-them-4-3-ty-usd-nam-nay-5155464.html",
+          "published_at": "2026-12-13T04:30:06+00:00",
+          "summary": "Tính đến ngày 30/9, dư nợ tăng thêm của các doanh nghiệp bất động sản nhà ở đạt 112.379 tỷ đồng, tương đương 4,3 tỷ USD, trong đó Vinhomes chiếm 84% mức tăng này."
+        },
+        {
+          "title": "Bộ Tài chính lo nhà đầu tư trạm sạc xe điện khó tính thời gian hoàn vốn",
+          "source": "VnExpress Kinh doanh",
+          "url": "https://vnexpress.net/bo-tai-chinh-lo-nha-dau-tu-tram-sac-xe-dien-kho-tinh-thoi-gian-hoan-von-5155644.html",
+          "published_at": "2026-12-13T09:28:57+00:00",
+          "summary": "Bộ Tài chính cho rằng nhà đầu tư trạm sạc xe điện có thể khó xây dựng phương án tài chính, tính thời gian hoàn vốn khi chưa rõ giá điện sau 3 năm."
         },
         {
           "title": "'Hiệu quả thu nợ thuế qua tạm hoãn xuất cảnh chưa cao'",
@@ -416,48 +439,48 @@
       "domain": "AI & công nghệ",
       "items": 40,
       "usable": 39,
-      "sources": 9
+      "sources": 8
     },
     {
       "category": "world",
       "domain": "Thế giới",
       "items": 65,
       "usable": 65,
-      "sources": 13
+      "sources": 14
     },
     {
       "category": "vietnam",
       "domain": "Việt Nam",
-      "items": 15,
-      "usable": 15,
+      "items": 16,
+      "usable": 16,
       "sources": 2
     },
     {
       "category": "water",
       "domain": "Nước & năng lượng",
-      "items": 0,
-      "usable": 0,
-      "sources": 0
+      "items": 1,
+      "usable": 1,
+      "sources": 1
     },
     {
       "category": "football",
       "domain": "Arsenal & Premier League",
-      "items": 19,
-      "usable": 19,
-      "sources": 5
+      "items": 16,
+      "usable": 16,
+      "sources": 4
     },
     {
       "category": "books",
       "domain": "Sách",
-      "items": 2,
-      "usable": 2,
-      "sources": 2
+      "items": 4,
+      "usable": 4,
+      "sources": 4
     },
     {
       "category": "creator",
       "domain": "Sáng tạo nội dung",
-      "items": 9,
-      "usable": 9,
+      "items": 8,
+      "usable": 8,
       "sources": 3
     },
     {
@@ -470,50 +493,11 @@
   ],
   "links": [
     {
-      "a": "Show HN: Agent-hardware – Virtual peripherals for AI agents",
-      "b": "Tropical cyclone in Indian Ocean makes meteorological history",
-      "terms": [
-        "also",
-        "parts",
-        "such",
-        "those"
-      ],
-      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
-    },
-    {
-      "a": "Show HN: Agent-hardware – Virtual peripherals for AI agents",
-      "b": "China unveils swarm drones, uncrewed stealth fighters and robot soldiers as it seeks to narrow gap with US",
-      "terms": [
-        "display",
-        "hardware",
-        "show"
-      ],
-      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
-    },
-    {
-      "a": "Show HN: Agent-hardware – Virtual peripherals for AI agents",
-      "b": "Someone else’s war",
-      "terms": [
-        "many",
-        "work"
-      ],
-      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
-    },
-    {
       "a": "US shipped more than half a billion in cash to Venezuela after Maduro seizure",
       "b": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
       "terms": [
         "2026",
         "year"
-      ],
-      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
-    },
-    {
-      "a": "Tropical cyclone in Indian Ocean makes meteorological history",
-      "b": "Man City & Liverpool eye Kayode - Saturday's gossip",
-      "terms": [
-        "more",
-        "plus"
       ],
       "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
     },
@@ -530,10 +514,56 @@
     },
     {
       "a": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
+      "b": "Ok seems like people are catching up to this now so should probably finish up and release Workflows in GA (currently labs and I gave a sneak peak of them in my Effect Days talk). What use cases do you want? Admittedly they’re built to work for my automation - X",
+      "terms": [
+        "people",
+        "work"
+      ],
+      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
+    },
+    {
+      "a": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
       "b": "Thomas Nagel",
       "terms": [
         "2026",
         "ideas"
+      ],
+      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
+    },
+    {
+      "a": "AI agent cracks HDMI video encryption with private keys pulled from monitor",
+      "b": "Asked Astra to pick 10 things from the thread and make an edit. \"Look through https://t.co/V4ec9oRSxo and find 10 impressive and diverse examples and make a video with music to post back on x. Visual, but don't make the underlying examples about games - X",
+      "terms": [
+        "https",
+        "video"
+      ],
+      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
+    },
+    {
+      "a": "Tàu ngầm chở đặc công, xuồng cảm tử do Việt Nam chế tạo",
+      "b": "Cuốn sách bí ẩn hơn 100 năm không thể giải mã",
+      "terms": [
+        "chuyên",
+        "giới",
+        "không"
+      ],
+      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
+    },
+    {
+      "a": "Tàu ngầm chở đặc công, xuồng cảm tử do Việt Nam chế tạo",
+      "b": "Chính phủ Bỉ sụp đổ sau thất bại đàm phán ngân sách",
+      "terms": [
+        "không",
+        "nước"
+      ],
+      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
+    },
+    {
+      "a": "Miền Bắc có thể đón đợt rét nhất từ đầu mùa vào tuần tới",
+      "b": "Cuốn sách bí ẩn hơn 100 năm không thể giải mã",
+      "terms": [
+        "không",
+        "trong"
       ],
       "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
     }
@@ -542,7 +572,7 @@
     {
       "domain": "Nước & năng lượng",
       "status": "Thiếu dữ liệu",
-      "note": "Chỉ 0 mục có tóm tắt dùng được; không tạo kết luận mạnh."
+      "note": "Chỉ 1 mục có tóm tắt dùng được; không tạo kết luận mạnh."
     },
     {
       "domain": "Google Trends",

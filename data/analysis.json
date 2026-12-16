@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T19:33:25.594396+00:00",
-  "input_generated_at": "2026-12-15T19:33:25.533948+00:00",
+  "generated_at": "2026-12-16T11:46:13.964485+00:00",
+  "input_generated_at": "2026-12-16T11:46:13.903918+00:00",
   "method": "Quy tắc miễn phí: loại trùng URL/tiêu đề, ưu tiên mục có tóm tắt và link nguồn. Không dùng LLM; diễn giải chỉ là khung kiểm chứng, không phải phân tích chuyên gia.",
   "items_in": 150,
   "items_after_dedup": 150,
   "signals": [
     {
-      "domain": "AI & công nghệ",
-      "category": "ai",
-      "title": "Has it become harder to think in a tech job b4 being told to use AI?",
-      "summary": "Maybe just me. And I'm new here so i'm not sure if i'm just repeating 1000s of others. i have 8 yrs in the tech. I had so much ideas on what to implement and what'd be fun. I was relatively respected bc i was good at art and at my job. Now neither of them feel worth doing, not fun looking at anything online, nearly 50% of my feed anywhere is AI generated, either images in instagram or videos on youtube. It's not like i'm suddenly not interested in the tech field or the latest developments. It's not usually this way, i find a way or i know what i'm heading toward. This time i think it's a lot different, either i'm being overtaken, or i have a genuine feeling that we're at a stage of \"forced unskilling\" by higher corporate. Everyday i start work, it's about what the agents did and what i did. It's annoying to not look at Stackoverflow or just do a broad search so i can learn some unique stuff that i can find. Since agents can do all this quicker, i don't exactly know where i'm adding value to my employer, apart from being a reviewer bot. I see all this, agents, sub-agents, orchestration, and vibe code. Despite doing a ton of development work, i feel like whatever i am doing now looks",
-      "source": "Hacker News AI Discussions",
-      "url": "https://news.ycombinator.com/item?id=50908432",
-      "published_at": "2026-12-15T18:09:54+00:00",
+      "domain": "Thế giới",
+      "category": "world",
+      "title": "Woolworths says online shopping won’t return until 2027 after cyber-attacks",
+      "summary": "In a statement to the ASX supermarket giant suggests DoorDash as alternative, as Australian federal police say ACT online crime reporting tool down Australia cyber-attacks: what we know so far Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Woolworths says its online shopping services won’t return until 2027 after two cyber-attacks, but has been granted an interim injunction in the New South Wales supreme court to try to protect “potentially impacted data”. “We know many of you need to plan for the week ahead, so we want you to know that our online services will not be restored until the new year,” Woolworths CEO, Amanda Bardwell, said in a statement to the ASX on Wednesday evening. Continue reading...",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks",
+      "published_at": "2026-12-16T11:02:10+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -24,11 +24,11 @@
     {
       "domain": "AI & công nghệ",
       "category": "ai",
-      "title": "Sphota-240M Technical Report: Meaning-First Language Modelling at Sub-Billion Scale",
-      "summary": "arXiv:2612.19228v1 Announce Type: new Abstract: We present Sphota-240M, a 240-million-parameter language model built on the premise that meaning should be maintained as an explicit, evolving computational state rather than left as a by-product of the token sequence that expresses it. The model is pretrained and mid-trained on roughly 2T tokens, extended from a 2K to a 48K-token context window, and post-trained with supervised fine-tuning on a structured reasoning curriculum, two stages of reinforcement learning with verifiable rewards, and a safety-alignment stage. Across 16 standard benchmarks Sphota-240M averages 54.82, the highest of the seven sub-billion-parameter models we evaluate and 4.01 points above LFM2-700M, a model with 2.9x as many parameters. It leads all four IFEval measures (79.1 prompt-level strict) while using a fraction of the training tokens reported for its closest competitors (2T, against 6-36T), and it needs the least arithmetic per request and the lowest peak memory at 32K context in our comparison. The same backbone adapts to narrow tasks from small fine-tuning sets. Sphota Decision models match CLM-8B and Jev on T-Rex survival using only a CPU, a chess che",
+      "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
+      "summary": "arXiv:2612.22966v1 Announce Type: new Abstract: To address issues in applying large language model (LLM) agents to long-cycle mechanical design, such as knowledge retrieved via retrieval-augmented generation (RAG) not being enforced as computational prerequisites, unreliable representation of engineering states through dialogue history, outdated results propagating due to lack of dependency-aware failure mechanisms for parameter changes, and process standards relying on fragile prompting rather than code-level enforcement, this paper proposes an evidence-constrained multi-agent framework based on LLMs to support auditable mechanical design. The framework introduces a constructive auditability paradigm comprising three interrelated mechanisms: evidence admission rules, which require every parameter to carry source, justification, rationale, and lifecycle status before downstream propagation; a dependency-aware recursive failure mechanism that recursively flags affected computations and geometric data as expired upon input changes; and a hard-coded gating mechanism at the code level that rejects invalid or incomplete operations at the tool layer. A master design agent coordinates CAD",
       "source": "arXiv AI",
-      "url": "https://arxiv.org/abs/2612.19228",
-      "published_at": "2026-12-15T05:00:00+00:00",
+      "url": "https://arxiv.org/abs/2612.22966",
+      "published_at": "2026-12-16T05:00:00+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -39,11 +39,26 @@
     {
       "domain": "AI & công nghệ",
       "category": "ai",
-      "title": "Silent Miscompilation and Prompt Injection in LLM-Based Compiler Optimization: A Case Study",
-      "summary": "arXiv:2612.19294v1 Announce Type: new Abstract: Large language models are increasingly used to rewrite code inside compilers, where flawed rewrites still compile while silently altering program behavior. Pairing the model with a formal checker is meant to prevent this, yet we find that checker approval does not guarantee correctness. Examining LLM-VeriOpt, an LLVM optimizer that uses Alive2 both in its training reward and as its output gate, we show that on loops, approval and correctness quietly diverge. In the system's released benchmark outputs, 46 of 65 checker-approved loop rewrites (71%) fail a deeper check, and 32 produce wrong results when run; a factorial function, for example, returns 2 instead of 6. Regenerating the rewrites reproduces this failure. In practice, the flaw is invisible: under Alive2's default loop bound, which the system keeps, these errors raise no warning, and that bound looks best on every signal visible at verification time -- yielding the most approvals, the fastest checks, and no timeouts. Deeper checking blocks every error we found, provided undecided results count as rejections, but cuts approved loop optimizations from 65 to 16 of 99, revealing ho",
-      "source": "arXiv AI",
-      "url": "https://arxiv.org/abs/2612.19294",
-      "published_at": "2026-12-15T05:00:00+00:00",
+      "title": "Decoupling Sequence Reading from Target-Selective Latent Recurrence via Asymmetric Two-Sweep Modelin",
+      "summary": "arXiv:2612.23081v1 Announce Type: new Abstract: Standard autoregressive models tie context reading and target computation in one uniform stack, forcing memory/compute to scale symmetrically over long histories and prediction frontiers. Homogeneous looped Transformers relax fixed depth via weight reuse but repeat full-sequence passes and overwrite shared residual workspace. We introduce Asymmetric Two-Sweep Architecture (ATSA), a backbone-agnostic paradigm separating linear-time reading and exclusive prefix maintenance from target-selective latent refinement. Pass 1 processes all N tokens once via a linear-time recurrent encoder, a dense latent sweep over a shared procedure library, and exclusive FP32 prefix memory; Pass 2 gathers only M<<N targets and re-executes same procedure weights conditioned on prefix memory plus Pass-2-only sparse Mixture-of-Experts bank. We prove a bfloat16 stagnation bound requiring FP32 prefix-memory accumulation, and show convexly pooled shared-weight multi-workspace branches incur collinear terminal gradients; a collapse confirmed empirically (W=3 cosine similarity 0.99895). In matched 124M from-scratch study (1.0B FineWeb-Edu tokens), ATSA outperforms ",
+      "source": "arXiv Machine Learning",
+      "url": "https://arxiv.org/abs/2612.23081",
+      "published_at": "2026-12-16T05:00:00+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 37
+    },
+    {
+      "domain": "AI & công nghệ",
+      "category": "ai",
+      "title": "Can a weight editor still identify its target after quantization?",
+      "summary": "arXiv:2612.23086v1 Announce Type: new Abstract: A language model can keep every tested answer after compression while losing the information a particular editor needs to decide whom to update. We study corrections that identify an employee by a previous assignment. A valid move requires exactly one holder. We encode site counts in a single existing projection and prove that, under a span condition, a rank-one perturbation can change the inferred counts while preserving every logit along fixed transcripts. We derive an integer uniqueness test and a sharp worst-case bound for concentrating the count response into one column during storage. On 48 new panels, a direct readout restores all decision triples for Qwen2.5-3B-Instruct after four-bit rounding. On SmolLM2-135M-Instruct, the same readout passes no panel with a dense probe and all 48 with a coordinate probe. The model also answers correctly for both movers on 29 panels. In a separate 32-panel SmolLM2 experiment, a storage-only reflection preserves all outward and return decisions on every panel, compared with none for an angle-matched random reflection. Stochastic rounding also preserves every decision cycle. Only ten aligned pa",
+      "source": "arXiv Machine Learning",
+      "url": "https://arxiv.org/abs/2612.23086",
+      "published_at": "2026-12-16T05:00:00+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -54,47 +69,32 @@
     {
       "domain": "Thế giới",
       "category": "world",
-      "title": "Victorian Greens vow to be ‘people’s opposition’ as they celebrate eclipsing Labor at home of union movement",
-      "summary": "New opposition leader Ellen Sandell tells hundreds gathered at Trades Hall the Liberal government has shown its ‘true colours’ already Full Victorian election results: votes tracker and seat counts Get our daily political email , free app or daily news podcast The Greens said they would replace Labor. Now they have – becoming the official opposition in Victorian parliament. On Tuesday, they marked the moment at a venue steeped in Labor history. The opposition leader, Ellen Sandell , addressed about 850 people gathered at Trades Hall, the spiritual home of the labour movement, vowing to be the “people’s opposition” to loud applause. Sign up for Guardian Australia’s Politics, really newsletter here Continue reading...",
+      "title": "Kunmanara (Betty) Muffler, renowned Indigenous artist, healer and activist, dies aged 82",
+      "summary": "As a child, Muffler was displaced by British nuclear testing at Maralinga. She began painting distinctive monochromatic paintings dedicated to healing Country in her seventies Get our weekend culture and lifestyle email Warning: Aboriginal and Torres Strait Islander readers are advised that this article contains images and names of Indigenous Australians who have died. Kunmanara (Betty) Muffler, the Pitjantjatjara and Yankunytjatjara senior artist and ngangkari (traditional healer), has died aged 82. Sign up for our rundown of must-reads, pop culture and tips for the weekend, every Sunday morning Continue reading...",
       "source": "The Guardian World",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/15/victorian-greens-vow-to-be-peoples-opposition-as-they-celebrate-eclipsing-labor-at-home-of-labour-movement",
-      "published_at": "2026-12-15T09:21:28+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 36
-    },
-    {
-      "domain": "Thế giới",
-      "category": "world",
-      "title": "‘Wild west’: Australian health authorities issue warning after hospitalisations following IV ‘wellness’ infusions",
-      "summary": "A number of people have become ‘severely ill’ in NSW and Victoria after having the unapproved treatments, the TGA and Ahpra say Get our breaking news email , free app or daily news podcast Federal health agencies have issued a national safety warning after a number of reported hospitalisations in New South Wales and Victoria among people who became “severely ill” after receiving IV “wellness” infusions. The Therapeutic Goods Administration (TGA) and the Australian Health Practitioner Regulation Agency (Ahpra) warned the solutions have been created through a process called pharmacy compounding, meaning they are custom-made, unapproved medicines. Continue reading...",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/15/australian-health-authorities-safety-warning-hospitalisations-iv-wellness-infusions",
-      "published_at": "2026-12-15T09:45:43+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 34
-    },
-    {
-      "domain": "Thế giới",
-      "category": "world",
-      "title": "Morocco appoints first ambassador to Israel to deepen ties",
-      "summary": "Zineb Bentahila’s new role marks step toward closer ties days after Israel swore in a new government Morocco’s King Mohammed VI appointed Zineb Bentahila ⁠as the country’s first ambassador to Israel on Monday, the royal palace said, marking ⁠another step toward closer ⁠ties ​between the countries just days after Israel swore in a new government. “This is an exciting ⁠event for all citizens of Israel, particularly for those with roots in Morocco,” said the Israeli prime minister, ⁠Gadi Eisenkot, who took office on Thursday and is himself the ​son of Moroccan Jewish ‌immigrants. Continue reading...",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador",
-      "published_at": "2026-12-14T22:54:23+00:00",
+      "url": "https://www.theguardian.com/artanddesign/2026/dec/16/kunmanara-betty-muffler-renowned-indigenous-artist-healer-and-activist-dies-aged-82",
+      "published_at": "2026-12-16T01:36:31+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
       "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
       "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
       "score": 32
+    },
+    {
+      "domain": "Thế giới",
+      "category": "world",
+      "title": "Food, toilet paper and cash: New Zealanders advised to stockpile essentials amid wave of cyber-attacks",
+      "summary": "First-ever government advisory follows surge in cyber-attacks on businesses and services in New Zealand and around the globe New Zealanders have been encouraged to stock up on three days’ worth of food, toilet-paper and cash to ensure they are prepared for a significant cyber-attack as part of the government’s first-ever advisory on cyber threats. The country’s central bank has also urged the public to set up a second account with a different bank in case an attack took financial institutions offline. Continue reading...",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/world/2026/dec/16/new-zealanders-advised-to-stockpile-essentials-amid-wave-of-cyber-attacks",
+      "published_at": "2026-12-16T01:50:29+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 29
     },
     {
       "domain": "Sáng tạo nội dung",
@@ -112,19 +112,34 @@
       "score": 27
     },
     {
-      "domain": "Sách",
-      "category": "books",
-      "title": "HoSE công bố 131 cổ phiếu trong danh sách Bảng chính",
-      "summary": "Trước khi hợp nhất với HNX, HoSE đã công bố 131 cổ phiếu nằm trong bảng chính (Prime Board), với sự thiếu vắng của nhiều mã \"quốc dân\" như GVR, HVN, DGC, BCM, GEE... do chưa đạt một số điều kiện.",
-      "source": "VnExpress Kinh doanh",
-      "url": "https://vnexpress.net/hose-cong-bo-131-co-phieu-trong-danh-sach-bang-chinh-5156155.html",
-      "published_at": "2026-12-14T19:49:06+00:00",
+      "domain": "Sáng tạo nội dung",
+      "category": "creator",
+      "title": "#AvengersDoomsday: A mixed bag. Messy storytelling, shoddy filmmaking, and there's far too much going on. But the first act is well done, a couple performances are great, and there's a handful of good moments. Easily the weakest Avengers film we've gotten - X",
+      "summary": "#AvengersDoomsday: A mixed bag. Messy storytelling, shoddy filmmaking, and there's far too much going on. But the first act is well done, a couple performances are great, and there's a handful of good moments. Easily the weakest Avengers film we've gotten X",
+      "source": "Google News X Threads & Creator Discussions",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE14TGNRcFNaWG1JendIdjRCeDI2Vjk2dFVMUFA3T3NxWXVfT29XX0FSQjNyVHZEUmNfcnJid2xMalItbWEzQ3B1Q3c0M0J5eWlXenNvdGxvTml0SkNGb25mbmJn?oc=5",
+      "published_at": "2026-12-15T17:23:55+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
       "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
       "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 18
+      "score": 20
+    },
+    {
+      "domain": "Sáng tạo nội dung",
+      "category": "creator",
+      "title": "saying I'm the most important X creator is actually crazy but I appreciate the love that thread definitely deserved more traction especially if you're trying to run profitable influencer marketing programs now or in the future - X",
+      "summary": "saying I'm the most important X creator is actually crazy but I appreciate the love that thread definitely deserved more traction especially if you're trying to run profitable influencer marketing programs now or in the future X",
+      "source": "Google News X Threads & Creator Discussions",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBOckxNVzlQRXh3OHIycW1za0ZISUV0SFVtTHJkb21hZk9iOGJ5YUV0OTRBVEdWSjhjVWNQaS1QdzhTYlBGNjhfTThxY3RBMWtfLWJTSXlEZG0wQnQyTjdORG1BZGNsOTQ?oc=5",
+      "published_at": "2026-12-16T04:50:00+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 19
     },
     {
       "domain": "Sách",
@@ -142,6 +157,51 @@
       "score": 18
     },
     {
+      "domain": "Việt Nam",
+      "category": "vietnam",
+      "title": "Phó thủ tướng yêu cầu giảm tối đa khâu trung gian kinh doanh xăng dầu",
+      "summary": "Phó thủ tướng Phạm Gia Túc yêu cầu cắt giảm các khâu trung gian không cần thiết, khắc phục mua bán lòng vòng, song không để quá trình tổ chức lại thị trường gây đứt gãy nguồn cung.",
+      "source": "VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/pho-thu-tuong-yeu-cau-giam-toi-da-khau-trung-gian-kinh-doanh-xang-dau-5156556.html",
+      "published_at": "2026-12-15T23:30:27+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 18
+    },
+    {
+      "domain": "Arsenal & Premier League",
+      "category": "football",
+      "title": "Cherki's perfect response serves as reminder of magical talent",
+      "summary": "After a spell on the sidelines, Rayan Cherki showcased his talent as holders Manchester City swept Bradford City aside to reach the Carabao Cup semi-finals.",
+      "source": "BBC Sport Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqdj1vzym0rpo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-15T23:20:06+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 17
+    },
+    {
+      "domain": "Arsenal & Premier League",
+      "category": "football",
+      "title": "Liverpool eye Newcastle's Willock - Wednesday's gossip",
+      "summary": "Newcastle midfielder Joe Willock is on Liverpool's radar, Arsenal are told the asking price for RB Leipzig's Antonio Nusa, Spurs consider forward options, plus more.",
+      "source": "BBC Sport Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmpdwgznex4lo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-15T22:28:00+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 17
+    },
+    {
       "domain": "Arsenal & Premier League",
       "category": "football",
       "title": "'Liability' Fernandes among those who should not be at Man Utd - Rooney",
@@ -157,43 +217,13 @@
       "score": 17
     },
     {
-      "domain": "Arsenal & Premier League",
-      "category": "football",
-      "title": "Iraola wants month off for players to maximise performance",
-      "summary": "European governing bodies say players should have three consecutive weeks of protected off-season rest as part of a new deal agreed to improve player welfare.",
-      "source": "BBC Sport Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cw0743g5v053o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-15T10:46:04+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 17
-    },
-    {
-      "domain": "Sáng tạo nội dung",
-      "category": "creator",
-      "title": "Big step towards the vision of a universal assistant! The new @GeminiApp agent handles errands in the background across your apps & web in one ongoing thread - and Gemini Live can now take action on what you see & talk about. Rolling out at https://t.co/V - X",
-      "summary": "Big step towards the vision of a universal assistant! The new @GeminiApp agent handles errands in the background across your apps & web in one ongoing thread - and Gemini Live can now take action on what you see & talk about. Rolling out at https://t.co/V X",
-      "source": "Google News X Threads & Creator Discussions",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA0eHdnTm8yM1NPY2ZEejAxTmN2RWpDUXpEMG51VWVfYnhseXNKSDN5dXRwaktEdVRMV3ZzeTA0Z0RQdUl6MXhnMGgtLWE3MU02R3RaM2FhRGY4eVZDQTUwNTd4N3o?oc=5",
-      "published_at": "2026-12-14T18:06:46+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 17
-    },
-    {
-      "domain": "Sáng tạo nội dung",
-      "category": "creator",
-      "title": "#BREAKING #ESETresearch identified a self-spreading worm that exploits the #NemesIIS vulnerability (CVE-2026-142748). Named NemesIIS Autohunt by its authors, the worm is designed to discover, exploit, and report internet-facing Microsoft IIS / https://t.co - X",
-      "summary": "#BREAKING #ESETresearch identified a self-spreading worm that exploits the #NemesIIS vulnerability (CVE-2026-142748). Named NemesIIS Autohunt by its authors, the worm is designed to discover, exploit, and report internet-facing Microsoft IIS / https://t.co X",
-      "source": "Google News X Threads & Creator Discussions",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1wRVRIdTU4aURqcjdGY0wyNm5tZ1VlVUZZNnZDdTQ4dkhqQ3dJWDlyTDVKLXdnVEhVUG1pcEhNX3M0Z0RRemdCeXhYQkpOcVdEOEdBTlRVMGUzYzN5bzM4elY0Zw?oc=5",
-      "published_at": "2026-12-14T17:40:47+00:00",
+      "domain": "Sách",
+      "category": "books",
+      "title": "How to become dirtbag rich",
+      "summary": "Want to wake up excited for what you get to do, rather than have to do? You can, by pursuing a different kind of wealth - by Blake Boles Read on Psyche",
+      "source": "Psyche",
+      "url": "https://psyche.co/guides/how-to-become-dirtbag-rich",
+      "published_at": "2026-12-16T11:00:00+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -204,26 +234,11 @@
     {
       "domain": "Việt Nam",
       "category": "vietnam",
-      "title": "Tàu hộ vệ tên lửa chống ngầm đa năng hiện đại nhất Việt Nam",
-      "summary": "Được khởi công đóng mới tại Đà Nẵng hồi đầu tháng 8, tàu hộ vệ tên lửa chống ngầm đa năng được giới thiệu dưới dạng mô hình tại Triển lãm Quốc phòng quốc tế Việt Nam 2026.",
-      "source": "VnExpress Thời sự",
-      "url": "https://vnexpress.net/tau-ho-ve-ten-lua-chong-ngam-da-nang-hien-dai-nhat-viet-nam-5156056.html",
-      "published_at": "2026-12-15T17:00:00+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 17
-    },
-    {
-      "domain": "Việt Nam",
-      "category": "vietnam",
-      "title": "Nhà máy thủy điện giảm phát để dành nước cho mùa khô 2027",
-      "summary": "Bộ Công Thương yêu cầu các hồ thủy điện tích nước tối đa đến cuối năm, trong bối cảnh sản lượng điện từ nguồn này năm tới có thể thấp hơn 5,4 tỷ kWh so với kịch bản cơ sở.",
+      "title": "Sân bay Phú Quốc đón 7,6 triệu lượt khách từ khi Sun Group vận hành",
+      "summary": "Cảng HKQT Phú Quốc phục vụ hơn 7,6 triệu lượt khách, tăng 38% so với cùng kỳ, đạt hơn 48.000 lượt cất, hạ cánh, sau gần một năm được Sun Group vận hành.",
       "source": "VnExpress Kinh doanh",
-      "url": "https://vnexpress.net/nha-may-thuy-dien-giam-phat-de-danh-nuoc-cho-mua-kho-2027-5156546.html",
-      "published_at": "2026-12-15T14:01:58+00:00",
+      "url": "https://vnexpress.net/san-bay-phu-quoc-don-7-6-trieu-luot-khach-tu-khi-sun-group-van-hanh-5156856.html",
+      "published_at": "2026-12-16T09:00:00+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -234,11 +249,11 @@
     {
       "domain": "Việt Nam",
       "category": "vietnam",
-      "title": "Thủ tướng thăm, tặng quà người dân vùng cao Đà Nẵng",
-      "summary": "Thủ tướng Lê Minh Hưng trao 150 suất quà cho người có công, người có uy tín và hộ nghèo xã Sông Vàng, đề nghị Đà Nẵng dành thêm nguồn lực chăm lo đời sống người dân vùng khó khăn.",
-      "source": "VnExpress Thời sự",
-      "url": "https://vnexpress.net/thu-tuong-tham-tang-qua-nguoi-dan-vung-cao-da-nang-5156508.html",
-      "published_at": "2026-12-15T13:02:45+00:00",
+      "title": "Agribank hỗ trợ 30 tỷ đồng xây nhà văn hóa cho đồng bào Cơ Tu",
+      "summary": "Agribank trao 30 tỷ đồng, hỗ trợ xây dựng nhà văn hóa xã Sông Vàng (Đà Nẵng), góp phần cải thiện điều kiện sinh hoạt cộng đồng và bảo tồn bản sắc văn hóa của đồng bào Cơ Tu.",
+      "source": "VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/agribank-ho-tro-30-ty-dong-xay-nha-van-hoa-cho-dong-bao-co-tu-5156825.html",
+      "published_at": "2026-12-16T08:00:00+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -249,32 +264,47 @@
     {
       "domain": "Sách",
       "category": "books",
-      "title": "I think about birds",
-      "summary": "A filmmaker falls down YouTube rabbit holes of toxic dating coaches, courting birds and her own fear of dying alone - Directed by Johanna Gustin Watch on Psyche",
-      "source": "Psyche",
-      "url": "https://psyche.co/videos/what-do-the-manosphere-and-birds-say-about-the-nature-of-love",
-      "published_at": "2026-12-15T11:01:00+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 17
-    },
-    {
-      "domain": "Arsenal & Premier League",
-      "category": "football",
-      "title": "What now as Dundee search for eighth manager in eight years?",
-      "summary": "Where does Steven Pressley’s shock resignation leave Dundee as the Dens Park club begin their search for an eighth manager in eight years?",
-      "source": "BBC Sport Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmj4r72j25z8o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-15T17:39:54+00:00",
+      "title": "Plato’s ship of state",
+      "summary": "For Plato, the state was a ship ruled by the power of persuasion rather than the art of navigation – sound familiar? - by Aeon Video Watch on Aeon",
+      "source": "Aeon Essays",
+      "url": "https://aeon.co/videos/why-plato-believed-charisma-would-steer-democracy-into-tyranny",
+      "published_at": "2026-12-16T11:01:00+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
       "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
       "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
       "score": 16
+    },
+    {
+      "domain": "Nước & năng lượng",
+      "category": "water",
+      "title": "Serving Diverse Water Needs: iSpring’s Three New Water Treatment Solutions Debut on December 15 - The Manila Times",
+      "summary": "Serving Diverse Water Needs: iSpring’s Three New Water Treatment Solutions Debut on December 15 The Manila Times",
+      "source": "Google News Water Technology",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPVUZmRDctX045LWk3bXlqb2dpdWVxT3NZSnRVVEZVRE4tUEVfUXc4SmdPdlZBaW1jMkkzV1IxRjZNVkgwSVNGRFkzSHZ5WFVJLWlIaTNWZ0Z1MXZnVDRTZm1OX0RwYmRDamJSbDBQSVg1X1VtN2wwUTNVTEk5eTJiWnlmZllmeTJiVE1tUWVqeTJWcGE1Tl80dzhDZUYyTTdIaDVzU3FjWjVzWlpuUEZCQUVIUWVmLVlZWlRObmJEN3pWSjBxNnhvM09pLWtRZVhQMUJVMXZDU2I5VjBkcWU0aEZsQjBYZ1llWmdaWU9ad214UHRUUW5B0gH8AUFVX3lxTFBlVjdJSTh1ek9VTG1Gdkt3RjU0OHg2NXVYNWV0MldtTjBybnJ0NEd1V21lbGNYd1VPUW9WMG5NYkVKbjhBaHVBb08wd2xyeW44V28ya0M5N1ktNTJySGZ2Nks0ZE41S2J2RFJQMzBMcnYwNlNUMGZITm1QbmZVUzZ1X2s0V0NxUS14bFNjTmxYYnlyQXo0QTVZWVFialNmM1dUbW8zU3R0aUFsWU5OUU9sNjV5Ri1CVC1kQ1ZpeVJ6QkxPd0hQaVp5bnhmd3VEdWNUT0FKN25PcE1hRHB1WDVKNUdJOTV3YlJRd0wwdXN5dWhiTWlVbWx3aUQ5Mw?oc=5",
+      "published_at": "2026-12-16T04:50:15+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 15
+    },
+    {
+      "domain": "Nước & năng lượng",
+      "category": "water",
+      "title": "TROY researcher aims to improve coastal water quality through sustainable filtration - Troy University",
+      "summary": "TROY researcher aims to improve coastal water quality through sustainable filtration Troy University",
+      "source": "Google News Water Technology",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSS1ZeHl2Nklndnl4eUdwN2VCRTY5QkJjWkJ4NzZCZW05UHViYXpJTVlaTG8tVHRacGdLZGJLVTlmUmlXZzFvMDBoVFRsdkJfTGN2SFVpTUlUNkJpdVRsRXlNWFIzdkw3MnpIR21vdi1qZWo5bWVsOHBGNm1IUGs3RFdQQ0hSOGRNT3JFUm1nZHNiOGhiYXVBVndWS29malNRSU5Ea3dfcUZ0ZTV4Ti1vSVhCcw?oc=5",
+      "published_at": "2026-12-15T22:52:41+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 15
     }
   ],
   "themes": [
@@ -284,30 +314,16 @@
       "status": "Mẫu hình cần kiểm chứng",
       "reading": "Nhiều tin về giá, tiền tệ hoặc nguồn cung có thể cùng phản ánh áp lực chi phí. Cần kiểm tra chỉ số gốc, mốc thời gian và xem các bài có thực sự nói về cùng một cơ chế hay không.",
       "falsifier": "Bác bỏ giả thuyết nếu dữ liệu gốc không xác nhận diễn biến giá/nguồn cung hoặc các bài nói về thị trường và thời kỳ không liên quan.",
-      "evidence_count": 4,
-      "source_count": 4,
+      "evidence_count": 3,
+      "source_count": 2,
       "source_note": "Có nhiều nguồn trong batch",
       "evidence": [
         {
-          "title": "When Do Redundancy Diagnostics for Frozen Representations Agree? A Preregistered, Cross-Domain Evaluation and a Shared Failure Mode",
-          "source": "arXiv AI",
-          "url": "https://arxiv.org/abs/2612.19407",
-          "published_at": "2026-12-15T05:00:00+00:00",
-          "summary": "arXiv:2612.19407v1 Announce Type: new Abstract: Practitioners often combine frozen pretrained embeddings with classical descriptor features, yet naive concatenation can fail to improve or even reduce downstream performance. We formalize two complementary diagnostics, motivated by separate unpublished pilot analyses. The residualization score removes the component of an embedding linearly predictable from a classical descriptor, then tests whether the residual improves downstream prediction. The "
-        },
-        {
-          "title": "Will the digital euro limit how much money Europeans can keep?",
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/15/will-the-digital-euro-limit-how-much-money-europeans-can-keep",
-          "published_at": "2026-12-15T17:35:40+00:00",
-          "summary": "The EU has agreed to introduce a digital euro while protecting cash. But could the new currency give authorities control over how people spend their money?"
-        },
-        {
-          "title": "Pay growth fails to outstrip price rises for first time in more than three years",
+          "title": "UK inflation rate remains at 3.6% as cheaper fuel offsets higher food costs",
           "source": "BBC Business",
-          "url": "https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-15T08:44:20+00:00",
-          "summary": "Growth in regular earnings slowed to 3.4% in the three months to October and was unchanged once the impact of inflation is taken into account."
+          "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-16T09:11:30+00:00",
+          "summary": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said."
         },
         {
           "title": "Làn sóng tăng lãi suất trên toàn cầu",
@@ -315,6 +331,13 @@
           "url": "https://vnexpress.net/lan-song-tang-lai-suat-tren-toan-cau-5156350.html",
           "published_at": "2026-12-15T17:10:00+00:00",
           "summary": "4 năm sau đợt thắt chặt hậu Covid-19, hàng loạt quốc gia năm nay lại bước vào chu kỳ nâng lãi mới để ghìm lạm phát."
+        },
+        {
+          "title": "Pay growth fails to outstrip price rises for first time in more than three years",
+          "source": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-15T08:44:20+00:00",
+          "summary": "Growth in regular earnings slowed to 3.4% in the three months to October and was unchanged once the impact of inflation is taken into account."
         }
       ]
     },
@@ -329,32 +352,32 @@
       "source_note": "Có nhiều nguồn trong batch",
       "evidence": [
         {
-          "title": "Silent Miscompilation and Prompt Injection in LLM-Based Compiler Optimization: A Case Study",
+          "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
           "source": "arXiv AI",
-          "url": "https://arxiv.org/abs/2612.19294",
-          "published_at": "2026-12-15T05:00:00+00:00",
-          "summary": "arXiv:2612.19294v1 Announce Type: new Abstract: Large language models are increasingly used to rewrite code inside compilers, where flawed rewrites still compile while silently altering program behavior. Pairing the model with a formal checker is meant to prevent this, yet we find that checker approval does not guarantee correctness. Examining LLM-VeriOpt, an LLVM optimizer that uses Alive2 both in its training reward and as its output gate, we show that on loops, approval and correctness quietl"
+          "url": "https://arxiv.org/abs/2612.22966",
+          "published_at": "2026-12-16T05:00:00+00:00",
+          "summary": "arXiv:2612.22966v1 Announce Type: new Abstract: To address issues in applying large language model (LLM) agents to long-cycle mechanical design, such as knowledge retrieved via retrieval-augmented generation (RAG) not being enforced as computational prerequisites, unreliable representation of engineering states through dialogue history, outdated results propagating due to lack of dependency-aware failure mechanisms for parameter changes, and process standards relying on fragile prompting rather "
         },
         {
-          "title": "How much ground truth does a zero-cost proxy need? A benchmark and specialization study for speech architectures",
+          "title": "Decoupling Sequence Reading from Target-Selective Latent Recurrence via Asymmetric Two-Sweep Modelin",
           "source": "arXiv Machine Learning",
-          "url": "https://arxiv.org/abs/2612.19202",
-          "published_at": "2026-12-15T05:00:00+00:00",
-          "summary": "arXiv:2612.19202v1 Announce Type: new Abstract: Zero-cost proxies rank untrained networks from a single forward/backward pass. But automatic proxy design has been studied primarily in vision. We introduce SC-ZCP-Bench, a keyword-spotting proxy-evaluation benchmark with 1{,}000 trained DS-CNN- and TC-ResNet-style architectures and three seeds per evaluation architecture. We report what is, to our knowledge, the first test-retest noise ceiling for a speech NAS resource ($\\rho=0.953$ \\ci{0.922}{0.9"
+          "url": "https://arxiv.org/abs/2612.23081",
+          "published_at": "2026-12-16T05:00:00+00:00",
+          "summary": "arXiv:2612.23081v1 Announce Type: new Abstract: Standard autoregressive models tie context reading and target computation in one uniform stack, forcing memory/compute to scale symmetrically over long histories and prediction frontiers. Homogeneous looped Transformers relax fixed depth via weight reuse but repeat full-sequence passes and overwrite shared residual workspace. We introduce Asymmetric Two-Sweep Architecture (ATSA), a backbone-agnostic paradigm separating linear-time reading and exclu"
         },
         {
-          "title": "Separating Batch Drift from User Awareness: Identification Limits and Interleaved Designs for LLM Audits",
+          "title": "Large Language Models as Graph Computational Solvers via Topology-aware Residual Attention",
           "source": "arXiv Machine Learning",
-          "url": "https://arxiv.org/abs/2612.19213",
-          "published_at": "2026-12-15T05:00:00+00:00",
-          "summary": "arXiv:2612.19213v1 Announce Type: new Abstract: Auditing whether frontier language models alter behavior under user-identity metadata (\"user awareness\") via sequential API batches with a small per-batch anonymous control creates a statistical trap: a 100-item control is simultaneously too small to detect moderate batch drift and too noisy to subtract it cleanly. Re-analyzing all public artifacts from the 2026 Transluce benchmark, we reproduce all 52 headline aggregates and confirm that primary A"
+          "url": "https://arxiv.org/abs/2612.23088",
+          "published_at": "2026-12-16T05:00:00+00:00",
+          "summary": "arXiv:2612.23088v1 Announce Type: new Abstract: Large language models (LLMs) increasingly serve as general-purpose reasoning engines, yet they remain unreliable on graph computation tasks whose inputs are discrete, permutation-equivalent, and algorithmic. We propose TRACER, a post-training framework that turns LLMs into native graph computational solvers. Our central thesis is that graph computation failures arise from mismatches within the Transformer computation itself: token order obscures gr"
         },
         {
-          "title": "Restorative Swarming: Decomposing Behavioral Rehabilitation in LLM Agent Networks",
+          "title": "OPTAgent: From Standalone Solvers to Deployment-Aware Solver Ecosystems",
           "source": "arXiv AI",
-          "url": "https://arxiv.org/abs/2612.19277",
-          "published_at": "2026-12-15T05:00:00+00:00",
-          "summary": "arXiv:2612.19277v1 Announce Type: new Abstract: As LLM agents increasingly operate in multi-agent settings with limited oversight and no single point of control, adversarial agents that violate community norms or infringe on shared infrastructure create a governance problem. Disciplinary responses such as blocking require direct control over the rogue that the intervener may lack. We propose restorative swarming, in which a coordinated swarm of benevolent agents pressures a rogue with cooperativ"
+          "url": "https://arxiv.org/abs/2612.23020",
+          "published_at": "2026-12-16T05:00:00+00:00",
+          "summary": "arXiv:2612.23020v1 Announce Type: new Abstract: Much of numerical optimization research develops and evaluates individual algorithms or solver components within fixed problem settings. As a result, continued advances in numerical optimization have steadily expanded the toolbox of potential solver methods, configurations, and complementary procedures. This has made it increasingly difficult to identify which method to use on a particular problem instance. Moreover, available computational resourc"
         }
       ]
     },
@@ -369,32 +392,32 @@
       "source_note": "Có nhiều nguồn trong batch",
       "evidence": [
         {
+          "title": "OPTAgent: From Standalone Solvers to Deployment-Aware Solver Ecosystems",
+          "source": "arXiv AI",
+          "url": "https://arxiv.org/abs/2612.23020",
+          "published_at": "2026-12-16T05:00:00+00:00",
+          "summary": "arXiv:2612.23020v1 Announce Type: new Abstract: Much of numerical optimization research develops and evaluates individual algorithms or solver components within fixed problem settings. As a result, continued advances in numerical optimization have steadily expanded the toolbox of potential solver methods, configurations, and complementary procedures. This has made it increasingly difficult to identify which method to use on a particular problem instance. Moreover, available computational resourc"
+        },
+        {
+          "title": "Forecasting AI Adoption Across U.S. States",
+          "source": "arXiv AI",
+          "url": "https://arxiv.org/abs/2612.23309",
+          "published_at": "2026-12-16T05:00:00+00:00",
+          "summary": "arXiv:2612.23309v1 Announce Type: new Abstract: As Artificial Intelligence (AI) adoption expands across sectors, understanding where and how adoption occurs has become an important research and policy question. However, AI adoption forecasting remains largely underexplored, partly due to the limited availability of timely and geographically detailed adoption data. The United States (U.S.) Census Bureau's Business Trends and Outlook Survey (BTOS) recently began tracking AI use across businesses, "
+        },
+        {
+          "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
+          "source": "Microsoft Research Blog",
+          "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+          "published_at": "2026-12-14T17:01:03+00:00",
+          "summary": "The ability to avoid giving actionable answers to harmful requests is important for AI safety. Microsoft researchers found that Fool’s Gold, a defense that makes harmful AI answers unreliable, remained effective against Sparbliterate, a new technique that removed refusal more effectively than the existing approaches tested. The results point to AI safeguards that can remain resilient even when refusal fails. The post Small model edits can remove AI refusal behavior, but a training-based defense "
+        },
+        {
           "title": "Somalia’s national airline takes off again 35 years after outbreak of civil war",
           "source": "The Guardian World",
           "url": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
           "published_at": "2026-12-14T09:57:54+00:00",
           "summary": "Ceremony at Mogadishu airport and inaugural passenger flight to Nairobi mark Somali Airlines’ return to service Somali Airlines aircraft have taken to the skies for the first time in 35 years as the country officially relaunched its national carrier. After a ceremony at Aden Abdulle international airport in the capital, Mogadishu, an aircraft carrying 164 passengers flew on Sunday to Nairobi in neighbouring Kenya. Continue reading..."
-        },
-        {
-          "title": "Trump says Zelenskyy and Putin should meet for talks on ending Ukraine war",
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/15/trump-says-zelenskyy-and-putin-should-meet-for-talks-on-ending-ukraine-war",
-          "published_at": "2026-12-15T18:57:08+00:00",
-          "summary": "Trump’s comments came a day after Putin delivered a remote speech at the G20 summit in which he hit out at \"endless\" western sanctions and denied that Russia had carried out an \"invasion\" of Ukraine."
-        },
-        {
-          "title": "Pope Leo urges world leaders not to use AI for war",
-          "source": "Hacker News AI Discussions",
-          "url": "https://www.upi.com/Top_News/World-News/2026/12/15/pope-leo-world-peace-day-ai-message/5661797350369/",
-          "published_at": "2026-12-15T18:55:12+00:00",
-          "summary": "Article URL: https://www.upi.com/Top_News/World-News/2026/12/15/pope-leo-world-peace-day-ai-message/5661797350369/ Comments URL: https://news.ycombinator.com/item?id=50909102 Points: 4 # Comments: 1"
-        },
-        {
-          "title": "Latest news bulletin | December 15th, 2026 – Evening",
-          "source": "Euronews",
-          "url": "https://www.euronews.com/video/2026/12/15/latest-news-bulletin-december-15th-2026-evening",
-          "published_at": "2026-12-15T17:00:26+00:00",
-          "summary": "Catch up with the most important stories from around Europe and beyond this December 15th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel."
         }
       ]
     },
@@ -404,30 +427,37 @@
       "status": "Mẫu hình cần kiểm chứng",
       "reading": "Chỉ đáng nâng thành tín hiệu khi có văn bản hoặc số liệu gốc, phạm vi áp dụng và nhóm chịu tác động xác định được. Tin kinh doanh đơn lẻ chưa đủ để kết luận xu hướng kinh tế Việt Nam.",
       "falsifier": "Bác bỏ nếu không có văn bản/số liệu gốc hoặc nội dung không tạo thay đổi đáng kể với doanh nghiệp.",
-      "evidence_count": 3,
+      "evidence_count": 4,
       "source_count": 1,
       "source_note": "Chỉ một nguồn xuất bản trong batch",
       "evidence": [
         {
-          "title": "Thu nhập lao động ngành đồ uống cao gấp đôi bình quân cả nước",
+          "title": "Phó thủ tướng yêu cầu giảm tối đa khâu trung gian kinh doanh xăng dầu",
           "source": "VnExpress Kinh doanh",
-          "url": "https://vnexpress.net/thu-nhap-lao-dong-nganh-do-uong-cao-gap-doi-binh-quan-ca-nuoc-5156481.html",
-          "published_at": "2026-12-15T12:11:22+00:00",
-          "summary": "Giai đoạn 2021-2025, lao động tại các doanh nghiệp đồ uống có thu nhập bình quân 16 triệu đồng một tháng, gấp đôi mức trung bình của doanh nghiệp cả nước."
+          "url": "https://vnexpress.net/pho-thu-tuong-yeu-cau-giam-toi-da-khau-trung-gian-kinh-doanh-xang-dau-5156556.html",
+          "published_at": "2026-12-15T23:30:27+00:00",
+          "summary": "Phó thủ tướng Phạm Gia Túc yêu cầu cắt giảm các khâu trung gian không cần thiết, khắc phục mua bán lòng vòng, song không để quá trình tổ chức lại thị trường gây đứt gãy nguồn cung."
         },
         {
-          "title": "Rủi ro kinh tế từ AI làm nóng G20",
+          "title": "Brazil, Canada, Mexico bắt tay trước sức ép thuế quan Mỹ",
           "source": "VnExpress Kinh doanh",
-          "url": "https://vnexpress.net/rui-ro-kinh-te-tu-ai-lam-nong-g20-5156485.html",
-          "published_at": "2026-12-15T17:02:00+00:00",
-          "summary": "Nhiều lãnh đạo tại G20 cảnh báo rủi ro kinh tế từ AI, thúc giục xây dựng cơ chế quản lý, còn ông Trump muốn doanh nghiệp tự giám sát."
+          "url": "https://vnexpress.net/brazil-canada-mexico-bat-tay-truoc-suc-ep-thue-quan-my-5156617.html",
+          "published_at": "2026-12-16T07:17:44+00:00",
+          "summary": "Brazil, Canada và Mexico công bố khuôn khổ hợp tác mới về thương mại, đầu tư, nhưng khẳng định \"không nhằm chống lại\" Mỹ."
         },
         {
-          "title": "Làn sóng tăng lãi suất trên toàn cầu",
+          "title": "Huế hỗ trợ tối đa 30 tỷ đồng xây dựng hạ tầng cụm công nghiệp",
           "source": "VnExpress Kinh doanh",
-          "url": "https://vnexpress.net/lan-song-tang-lai-suat-tren-toan-cau-5156350.html",
-          "published_at": "2026-12-15T17:10:00+00:00",
-          "summary": "4 năm sau đợt thắt chặt hậu Covid-19, hàng loạt quốc gia năm nay lại bước vào chu kỳ nâng lãi mới để ghìm lạm phát."
+          "url": "https://vnexpress.net/hue-ho-tro-toi-da-30-ty-dong-xay-dung-ha-tang-cum-cong-nghiep-5156405.html",
+          "published_at": "2026-12-16T04:34:37+00:00",
+          "summary": "TP Huế hỗ trợ tối đa 30 tỷ đồng cho mỗi dự án hạ tầng cụm công nghiệp và giảm 50% tiền thuê đất trong 5 năm cho cơ sở sản xuất di dời."
+        },
+        {
+          "title": "Các nước làm gì để gỡ khó cho bất động sản?",
+          "source": "VnExpress Kinh doanh",
+          "url": "https://vnexpress.net/cac-nuoc-lam-gi-de-go-kho-cho-bat-dong-san-5153936.html",
+          "published_at": "2026-12-16T01:05:00+00:00",
+          "summary": "Pháp, Mỹ tăng nguồn cung nhà giá phải chăng, Anh giảm thuế trước bạ, còn Hàn Quốc hỗ trợ tài chính cho cả người mua và dự án nhằm vực dậy thị trường."
         }
       ]
     }
@@ -445,134 +475,128 @@
       "domain": "Thế giới",
       "items": 65,
       "usable": 65,
-      "sources": 11
+      "sources": 13
     },
     {
       "category": "vietnam",
       "domain": "Việt Nam",
-      "items": 14,
-      "usable": 14,
-      "sources": 5
+      "items": 13,
+      "usable": 13,
+      "sources": 3
     },
     {
       "category": "water",
       "domain": "Nước & năng lượng",
-      "items": 0,
-      "usable": 0,
-      "sources": 0
+      "items": 2,
+      "usable": 2,
+      "sources": 1
     },
     {
       "category": "football",
       "domain": "Arsenal & Premier League",
-      "items": 17,
-      "usable": 17,
+      "items": 18,
+      "usable": 18,
       "sources": 3
     },
     {
       "category": "books",
       "domain": "Sách",
-      "items": 6,
-      "usable": 6,
-      "sources": 4
+      "items": 5,
+      "usable": 5,
+      "sources": 3
     },
     {
       "category": "creator",
       "domain": "Sáng tạo nội dung",
       "items": 7,
       "usable": 7,
-      "sources": 3
+      "sources": 4
     },
     {
       "category": "trends",
       "domain": "Google Trends",
-      "items": 1,
+      "items": 0,
       "usable": 0,
       "sources": 0
     }
   ],
   "links": [
     {
-      "a": "Has it become harder to think in a tech job b4 being told to use AI?",
-      "b": "Morocco appoints first ambassador to Israel to deepen ties",
+      "a": "Woolworths says online shopping won’t return until 2027 after cyber-attacks",
+      "b": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
       "terms": [
-        "just",
-        "toward"
+        "data",
+        "tool"
       ],
       "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
     },
     {
-      "a": "Has it become harder to think in a tech job b4 being told to use AI?",
+      "a": "Woolworths says online shopping won’t return until 2027 after cyber-attacks",
       "b": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
       "terms": [
+        "continue",
         "online",
-        "work"
+        "reading",
+        "services"
       ],
       "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
     },
     {
-      "a": "Has it become harder to think in a tech job b4 being told to use AI?",
-      "b": "I think about birds",
+      "a": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
+      "b": "Food, toilet paper and cash: New Zealanders advised to stockpile essentials amid wave of cyber-attacks",
       "terms": [
-        "think",
-        "youtube"
+        "paper",
+        "three"
       ],
       "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
     },
     {
-      "a": "Sphota-240M Technical Report: Meaning-First Language Modelling at Sub-Billion Scale",
-      "b": "‘Wild west’: Australian health authorities issue warning after hospitalisations following IV ‘wellness’ infusions",
+      "a": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
+      "b": "How to become dirtbag rich",
       "terms": [
-        "meaning",
-        "reported",
-        "safety"
+        "rather",
+        "than"
       ],
       "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
     },
     {
-      "a": "Sphota-240M Technical Report: Meaning-First Language Modelling at Sub-Billion Scale",
+      "a": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
+      "b": "Plato’s ship of state",
+      "terms": [
+        "rather",
+        "than"
+      ],
+      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
+    },
+    {
+      "a": "Decoupling Sequence Reading from Target-Selective Latent Recurrence via Asymmetric Two-Sweep Modelin",
+      "b": "Food, toilet paper and cash: New Zealanders advised to stockpile essentials amid wave of cyber-attacks",
+      "terms": [
+        "bank",
+        "reading"
+      ],
+      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
+    },
+    {
+      "a": "Decoupling Sequence Reading from Target-Selective Latent Recurrence via Asymmetric Two-Sweep Modelin",
       "b": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
       "terms": [
-        "across",
-        "using"
-      ],
-      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
-    },
-    {
-      "a": "Silent Miscompilation and Prompt Injection in LLM-Based Compiler Optimization: A Case Study",
-      "b": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
-      "terms": [
-        "based",
+        "reading",
         "study"
       ],
       "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
     },
     {
-      "a": "Silent Miscompilation and Prompt Injection in LLM-Based Compiler Optimization: A Case Study",
-      "b": "Thomas Nagel",
+      "a": "Can a weight editor still identify its target after quantization?",
+      "b": "Food, toilet paper and cash: New Zealanders advised to stockpile essentials amid wave of cyber-attacks",
       "terms": [
-        "best",
-        "most"
-      ],
-      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
-    },
-    {
-      "a": "Victorian Greens vow to be ‘people’s opposition’ as they celebrate eclipsing Labor at home of union movement",
-      "b": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
-      "terms": [
-        "continue",
-        "government",
-        "political",
-        "reading"
+        "also",
+        "case"
       ],
       "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
     }
   ],
   "domain_notes": [
-    {
-      "domain": "Nước & năng lượng",
-      "status": "Thiếu dữ liệu",
-      "note": "Chỉ 0 mục có tóm tắt dùng được; không tạo kết luận mạnh."
-    },
     {
       "domain": "Google Trends",
       "status": "Thiếu dữ liệu",

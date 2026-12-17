@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T11:46:13.964485+00:00",
-  "input_generated_at": "2026-12-16T11:46:13.903918+00:00",
+  "generated_at": "2026-12-17T05:57:14.730541+00:00",
+  "input_generated_at": "2026-12-17T05:57:14.688613+00:00",
   "method": "Quy tắc miễn phí: loại trùng URL/tiêu đề, ưu tiên mục có tóm tắt và link nguồn. Không dùng LLM; diễn giải chỉ là khung kiểm chứng, không phải phân tích chuyên gia.",
   "items_in": 150,
   "items_after_dedup": 150,
@@ -9,56 +9,11 @@
     {
       "domain": "Thế giới",
       "category": "world",
-      "title": "Woolworths says online shopping won’t return until 2027 after cyber-attacks",
-      "summary": "In a statement to the ASX supermarket giant suggests DoorDash as alternative, as Australian federal police say ACT online crime reporting tool down Australia cyber-attacks: what we know so far Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Woolworths says its online shopping services won’t return until 2027 after two cyber-attacks, but has been granted an interim injunction in the New South Wales supreme court to try to protect “potentially impacted data”. “We know many of you need to plan for the week ahead, so we want you to know that our online services will not be restored until the new year,” Woolworths CEO, Amanda Bardwell, said in a statement to the ASX on Wednesday evening. Continue reading...",
+      "title": "Cyber-attack live updates: Australians urged to only ‘buy what you need’ and resist panic-buying amid ‘challenging’ shortages",
+      "summary": "Follow the latest news about data breaches today Australia cyber-attacks: what we know so far Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast Parliamentary inquiry weighing up Australia’s preparedness in face of crises Liberal senator Dave Sharma , who is the deputy chair of a parliamentary inquiry into the nation’s civil preparedness and resilience, said diversity of supply was important. In Australia, we do have a relatively concentrated market structure, particularly in areas like supermarkets, telecommunications and banking, for instance. But those are some of the issues we will be looking at. How do you improve whole of nation preparedness and resilience for something that’s either conflict driven or it’s crisis driven, like what we’re seeing with cyber-attacks. The advice is actually what I call ‘enduring advice’ because New Zealand is quite different from Australia in terms of the hazards we have, which is earthquakes, volcano, tsunamis and so on. And we have always had this enduring advice to have at least three days of supplies, a plan in terms of where you are go",
       "source": "The Guardian World",
-      "url": "https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks",
-      "published_at": "2026-12-16T11:02:10+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 37
-    },
-    {
-      "domain": "AI & công nghệ",
-      "category": "ai",
-      "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
-      "summary": "arXiv:2612.22966v1 Announce Type: new Abstract: To address issues in applying large language model (LLM) agents to long-cycle mechanical design, such as knowledge retrieved via retrieval-augmented generation (RAG) not being enforced as computational prerequisites, unreliable representation of engineering states through dialogue history, outdated results propagating due to lack of dependency-aware failure mechanisms for parameter changes, and process standards relying on fragile prompting rather than code-level enforcement, this paper proposes an evidence-constrained multi-agent framework based on LLMs to support auditable mechanical design. The framework introduces a constructive auditability paradigm comprising three interrelated mechanisms: evidence admission rules, which require every parameter to carry source, justification, rationale, and lifecycle status before downstream propagation; a dependency-aware recursive failure mechanism that recursively flags affected computations and geometric data as expired upon input changes; and a hard-coded gating mechanism at the code level that rejects invalid or incomplete operations at the tool layer. A master design agent coordinates CAD",
-      "source": "arXiv AI",
-      "url": "https://arxiv.org/abs/2612.22966",
-      "published_at": "2026-12-16T05:00:00+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 37
-    },
-    {
-      "domain": "AI & công nghệ",
-      "category": "ai",
-      "title": "Decoupling Sequence Reading from Target-Selective Latent Recurrence via Asymmetric Two-Sweep Modelin",
-      "summary": "arXiv:2612.23081v1 Announce Type: new Abstract: Standard autoregressive models tie context reading and target computation in one uniform stack, forcing memory/compute to scale symmetrically over long histories and prediction frontiers. Homogeneous looped Transformers relax fixed depth via weight reuse but repeat full-sequence passes and overwrite shared residual workspace. We introduce Asymmetric Two-Sweep Architecture (ATSA), a backbone-agnostic paradigm separating linear-time reading and exclusive prefix maintenance from target-selective latent refinement. Pass 1 processes all N tokens once via a linear-time recurrent encoder, a dense latent sweep over a shared procedure library, and exclusive FP32 prefix memory; Pass 2 gathers only M<<N targets and re-executes same procedure weights conditioned on prefix memory plus Pass-2-only sparse Mixture-of-Experts bank. We prove a bfloat16 stagnation bound requiring FP32 prefix-memory accumulation, and show convexly pooled shared-weight multi-workspace branches incur collinear terminal gradients; a collapse confirmed empirically (W=3 cosine similarity 0.99895). In matched 124M from-scratch study (1.0B FineWeb-Edu tokens), ATSA outperforms ",
-      "source": "arXiv Machine Learning",
-      "url": "https://arxiv.org/abs/2612.23081",
-      "published_at": "2026-12-16T05:00:00+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 37
-    },
-    {
-      "domain": "AI & công nghệ",
-      "category": "ai",
-      "title": "Can a weight editor still identify its target after quantization?",
-      "summary": "arXiv:2612.23086v1 Announce Type: new Abstract: A language model can keep every tested answer after compression while losing the information a particular editor needs to decide whom to update. We study corrections that identify an employee by a previous assignment. A valid move requires exactly one holder. We encode site counts in a single existing projection and prove that, under a span condition, a rank-one perturbation can change the inferred counts while preserving every logit along fixed transcripts. We derive an integer uniqueness test and a sharp worst-case bound for concentrating the count response into one column during storage. On 48 new panels, a direct readout restores all decision triples for Qwen2.5-3B-Instruct after four-bit rounding. On SmolLM2-135M-Instruct, the same readout passes no panel with a dense probe and all 48 with a coordinate probe. The model also answers correctly for both movers on 29 panels. In a separate 32-panel SmolLM2 experiment, a storage-only reflection preserves all outward and return decisions on every panel, compared with none for an angle-matched random reflection. Stochastic rounding also preserves every decision cycle. Only ten aligned pa",
-      "source": "arXiv Machine Learning",
-      "url": "https://arxiv.org/abs/2612.23086",
-      "published_at": "2026-12-16T05:00:00+00:00",
+      "url": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
+      "published_at": "2026-12-17T05:38:40+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -69,32 +24,77 @@
     {
       "domain": "Thế giới",
       "category": "world",
-      "title": "Kunmanara (Betty) Muffler, renowned Indigenous artist, healer and activist, dies aged 82",
-      "summary": "As a child, Muffler was displaced by British nuclear testing at Maralinga. She began painting distinctive monochromatic paintings dedicated to healing Country in her seventies Get our weekend culture and lifestyle email Warning: Aboriginal and Torres Strait Islander readers are advised that this article contains images and names of Indigenous Australians who have died. Kunmanara (Betty) Muffler, the Pitjantjatjara and Yankunytjatjara senior artist and ngangkari (traditional healer), has died aged 82. Sign up for our rundown of must-reads, pop culture and tips for the weekend, every Sunday morning Continue reading...",
+      "title": "Australians should ‘only buy what they require’ to avoid shortages after cyber-attacks, Tony Burke says",
+      "summary": "Woolworths sheds more than $7bn after cyber security breaches as government warns ‘supply lines are stretched’ LIVE: Australia cyber-attack –latest news and updates Australia cyber-attacks: what we know so far Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast Australians should “only buy what they require” to avoid shortages in the lead-up to Christmas, the cyber security minister, Tony Burke, has warned the nation. Addressing reporters in Canberra on Thursday afternoon, Burke said he had been speaking with the Woolworths CEO, Amanda Bardwell, at least once a day about the impacts of the ongoing cyber security breach on the supermarket giant. Continue reading...",
       "source": "The Guardian World",
-      "url": "https://www.theguardian.com/artanddesign/2026/dec/16/kunmanara-betty-muffler-renowned-indigenous-artist-healer-and-activist-dies-aged-82",
-      "published_at": "2026-12-16T01:36:31+00:00",
+      "url": "https://www.theguardian.com/business/2026/dec/17/woolworths-cyber-attacks-7bn-loss-market-value-ceo-amanda-bardwell-easter-online-services",
+      "published_at": "2026-12-17T05:32:49+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
       "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
       "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 32
+      "score": 37
+    },
+    {
+      "domain": "AI & công nghệ",
+      "category": "ai",
+      "title": "ISACMoE: Modality-Specific Expert Adaptation with CSI-Anchored Selective Fusion for Multimodal Wireless Inference",
+      "summary": "arXiv:2612.25446v1 Announce Type: new Abstract: Reliable connectivity for connected vehicles and autonomous robots depends on understanding how surrounding geometry and motion affect wireless propagation. Radar and LiDAR provide complementary observations of these conditions, yet incorporating their information into wireless inference remains challenging: independently pretrained communication and sensing encoders produce representations with different physical meanings, spatial structures, and feature statistics. We propose ISACMoE, a multimodal architecture that integrates these heterogeneous pretrained models through a compact trainable interface while keeping their backbones frozen. The central contribution is to separate modality-specific adaptation from communication- directed fusion. Dedicated residual experts adapt each modality before interaction, while channel state information (CSI) serves as the reference for selectively retrieving and incorporating sensing evidence. This design preserves modality-specific processing and produces a common communication representation for channel estimation, direction-sector prediction, and angular inference. We evaluate ISACMoE on Multi",
+      "source": "arXiv Machine Learning",
+      "url": "https://arxiv.org/abs/2612.25446",
+      "published_at": "2026-12-17T05:00:00+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 37
+    },
+    {
+      "domain": "AI & công nghệ",
+      "category": "ai",
+      "title": "A Closed-Form Per-Frequency Variance Term for the Ancestral Sampler of Blurring Diffusion",
+      "summary": "arXiv:2612.25401v1 Announce Type: new Abstract: The ancestral sampler of a diffusion model draws each reverse step from the posterior of the forward process, with the network's estimate in the place of the clean image. Even with the exact denoiser, this step has the right mean and too little variance. By the law of total variance it drops the uncertainty that remains about the clean image, and the loss adds up when the steps are few. Existing corrections obtain that uncertainty from the network with extra training or extra evaluations. They do not cover blurring diffusion, whose forward process treats each frequency differently. We show that for blurring diffusion the dropped variance has a closed form per frequency when the data are modelled as independent Gaussian frequencies with the measured spectrum. Adding this term makes every step draw from the exact reverse transition of that model with the exact denoiser. A chain that starts from the forward marginal then keeps it for any number of steps and any time grid. The term costs no extra network evaluation, no training and no tuned parameter. For any data, the term is an upper bound of the average dropped variance of each frequen",
+      "source": "arXiv Machine Learning",
+      "url": "https://arxiv.org/abs/2612.25401",
+      "published_at": "2026-12-17T05:00:00+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 37
+    },
+    {
+      "domain": "AI & công nghệ",
+      "category": "ai",
+      "title": "A Laboratory Model for Studying a Simplified Transformer",
+      "summary": "arXiv:2612.25429v1 Announce Type: new Abstract: A Transformer used in practice is a complex model with many interacting components. This makes it difficult to understand what each component does and how the model learns to solve a task. To study these questions, we propose a laboratory model: a simplified Transformer applied to a test problem that is simple enough to examine in detail. The simplified Transformer used here has neither softmax in the attention mechanism nor normalization layers. The problem is to find a prescribed motif in a cyclic binary text and mark all positions at which it occurs. In this setting, we construct an explicit solution and show how positional attention and a feed-forward network work together. We also study conditions on the positional coefficients, extend the construction to several motifs, and examine what can happen during learning. The extension of this construction to texts over a finite alphabet with more than two letters will be presented in a subsequent paper.",
+      "source": "arXiv Machine Learning",
+      "url": "https://arxiv.org/abs/2612.25429",
+      "published_at": "2026-12-17T05:00:00+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 37
     },
     {
       "domain": "Thế giới",
       "category": "world",
-      "title": "Food, toilet paper and cash: New Zealanders advised to stockpile essentials amid wave of cyber-attacks",
-      "summary": "First-ever government advisory follows surge in cyber-attacks on businesses and services in New Zealand and around the globe New Zealanders have been encouraged to stock up on three days’ worth of food, toilet-paper and cash to ensure they are prepared for a significant cyber-attack as part of the government’s first-ever advisory on cyber threats. The country’s central bank has also urged the public to set up a second account with a different bank in case an attack took financial institutions offline. Continue reading...",
+      "title": "Queensland health service apologises after wrong body buried due to hospital mix-up",
+      "summary": "Urgent review into how Logan hospital incorrectly identified deceased patient ordered by health minister Get our breaking news email , free app or daily news podcast A Queensland health service has apologised and the state government has ordered an urgent investigation after it was discovered the wrong body had been buried in a Brisbane cemetery after a mix-up in a south-east Queensland hospital. Metro South hospital and health service chief executive, Noelle Cridland, said Queensland Health had commissioned “a comprehensive external review by an independent clinical expert” after a “deceased patient was incorrectly identified” at the Logan hospital and “released for burial”. Continue reading...",
       "source": "The Guardian World",
-      "url": "https://www.theguardian.com/world/2026/dec/16/new-zealanders-advised-to-stockpile-essentials-amid-wave-of-cyber-attacks",
-      "published_at": "2026-12-16T01:50:29+00:00",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/17/queensland-health-service-apologises-after-wrong-body-buried-due-to-hospital-mix-up",
+      "published_at": "2026-12-17T04:35:14+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
       "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
       "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 29
+      "score": 35
     },
     {
       "domain": "Sáng tạo nội dung",
@@ -112,34 +112,64 @@
       "score": 27
     },
     {
-      "domain": "Sáng tạo nội dung",
-      "category": "creator",
-      "title": "#AvengersDoomsday: A mixed bag. Messy storytelling, shoddy filmmaking, and there's far too much going on. But the first act is well done, a couple performances are great, and there's a handful of good moments. Easily the weakest Avengers film we've gotten - X",
-      "summary": "#AvengersDoomsday: A mixed bag. Messy storytelling, shoddy filmmaking, and there's far too much going on. But the first act is well done, a couple performances are great, and there's a handful of good moments. Easily the weakest Avengers film we've gotten X",
-      "source": "Google News X Threads & Creator Discussions",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE14TGNRcFNaWG1JendIdjRCeDI2Vjk2dFVMUFA3T3NxWXVfT29XX0FSQjNyVHZEUmNfcnJid2xMalItbWEzQ3B1Q3c0M0J5eWlXenNvdGxvTml0SkNGb25mbmJn?oc=5",
-      "published_at": "2026-12-15T17:23:55+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 20
-    },
-    {
-      "domain": "Sáng tạo nội dung",
-      "category": "creator",
-      "title": "saying I'm the most important X creator is actually crazy but I appreciate the love that thread definitely deserved more traction especially if you're trying to run profitable influencer marketing programs now or in the future - X",
-      "summary": "saying I'm the most important X creator is actually crazy but I appreciate the love that thread definitely deserved more traction especially if you're trying to run profitable influencer marketing programs now or in the future X",
-      "source": "Google News X Threads & Creator Discussions",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBOckxNVzlQRXh3OHIycW1za0ZISUV0SFVtTHJkb21hZk9iOGJ5YUV0OTRBVEdWSjhjVWNQaS1QdzhTYlBGNjhfTThxY3RBMWtfLWJTSXlEZG0wQnQyTjdORG1BZGNsOTQ?oc=5",
-      "published_at": "2026-12-16T04:50:00+00:00",
+      "domain": "Sách",
+      "category": "books",
+      "title": "These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They?",
+      "summary": "Newly discovered ‘superfast rotators’ are challenging what scientists assumed about the makeup of asteroids. The post These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They? first appeared on Quanta Magazine",
+      "source": "Quanta Magazine",
+      "url": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/",
+      "published_at": "2026-12-16T14:55:43+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
       "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
       "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
       "score": 19
+    },
+    {
+      "domain": "Việt Nam",
+      "category": "vietnam",
+      "title": "Vì sao VEC được lựa chọn cho các concert quy mô lớn?",
+      "summary": "Trung tâm Triển lãm Việt Nam (VEC) là địa điểm tổ chức 5 concert âm nhạc với 6 đêm diễn thuộc nhiều thể loại trong hơn một tháng nhờ không gian ngoài trời, trong nhà rộng, hạ tầng đồng bộ.",
+      "source": "VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/vi-sao-vec-duoc-lua-chon-cho-cac-concert-quy-mo-lon-5156866.html",
+      "published_at": "2026-12-17T03:00:00+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 18
+    },
+    {
+      "domain": "Việt Nam",
+      "category": "vietnam",
+      "title": "Thành lập Hội đồng điều phối vùng Thủ đô",
+      "summary": "Hội đồng điều phối vùng Thủ đô do Phó thủ tướng Nguyễn Văn Thắng làm Chủ tịch, có nhiệm vụ thúc đẩy liên kết phát triển, giải quyết các vấn đề liên tỉnh giữa Hà Nội và 5 địa phương giáp ranh.",
+      "source": "VnExpress Thời sự",
+      "url": "https://vnexpress.net/thanh-lap-hoi-dong-dieu-phoi-vung-thu-do-5156928.html",
+      "published_at": "2026-12-16T12:55:19+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 18
+    },
+    {
+      "domain": "Arsenal & Premier League",
+      "category": "football",
+      "title": "O'Neill cited by SFA over criticism of referee in Hearts defeat",
+      "summary": "Celtic manager Martin O'Neill faces a potential touchline ban after being cited by the Scottish FA for comments he made following his side's Scottish Premiership defeat at Hearts last month.",
+      "source": "BBC Sport Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq39g887xeedo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T16:05:17+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 18
     },
     {
       "domain": "Sách",
@@ -159,26 +189,11 @@
     {
       "domain": "Việt Nam",
       "category": "vietnam",
-      "title": "Phó thủ tướng yêu cầu giảm tối đa khâu trung gian kinh doanh xăng dầu",
-      "summary": "Phó thủ tướng Phạm Gia Túc yêu cầu cắt giảm các khâu trung gian không cần thiết, khắc phục mua bán lòng vòng, song không để quá trình tổ chức lại thị trường gây đứt gãy nguồn cung.",
+      "title": "Tỷ giá trung tâm lên cao kỷ lục",
+      "summary": "Ngân hàng Nhà nước sáng nay nâng tỷ giá trung tâm thêm 10 đồng, lên 25.717 đồng, mức cao nhất từ trước tới nay, kéo theo giá USD ngân hàng và \"chợ đen\" tăng mạnh.",
       "source": "VnExpress Kinh doanh",
-      "url": "https://vnexpress.net/pho-thu-tuong-yeu-cau-giam-toi-da-khau-trung-gian-kinh-doanh-xang-dau-5156556.html",
-      "published_at": "2026-12-15T23:30:27+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 18
-    },
-    {
-      "domain": "Arsenal & Premier League",
-      "category": "football",
-      "title": "Cherki's perfect response serves as reminder of magical talent",
-      "summary": "After a spell on the sidelines, Rayan Cherki showcased his talent as holders Manchester City swept Bradford City aside to reach the Carabao Cup semi-finals.",
-      "source": "BBC Sport Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqdj1vzym0rpo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-15T23:20:06+00:00",
+      "url": "https://vnexpress.net/ty-gia-trung-tam-len-cao-ky-luc-5157157.html",
+      "published_at": "2026-12-17T05:17:43+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -189,11 +204,11 @@
     {
       "domain": "Arsenal & Premier League",
       "category": "football",
-      "title": "Liverpool eye Newcastle's Willock - Wednesday's gossip",
-      "summary": "Newcastle midfielder Joe Willock is on Liverpool's radar, Arsenal are told the asking price for RB Leipzig's Antonio Nusa, Spurs consider forward options, plus more.",
+      "title": "Why Arsenal & Man City enter play-offs without fear",
+      "summary": "Manchester City and Arsenal will have expected better campaigns in the Women's Champions League, but they will go into the knockout play-offs confident of progressing further.",
       "source": "BBC Sport Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmpdwgznex4lo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-15T22:28:00+00:00",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c8p3vv946kdvo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T00:20:59+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -204,11 +219,11 @@
     {
       "domain": "Arsenal & Premier League",
       "category": "football",
-      "title": "'Liability' Fernandes among those who should not be at Man Utd - Rooney",
-      "summary": "Former Manchester United forward Wayne Rooney says captain Bruno Fernandes, Marcus Rashford, Luke Shaw and Harry Maguire should not still be at the club.",
+      "title": "Man Utd target Schlotterbeck move - Thursday's gossip",
+      "summary": "Manchester United targeting move for Borussia Dortmund defender Nico Schlotterbeck, Arsenal yet to start contract talks with Kai Havertz and Martin Odegaard, plus more.",
       "source": "BBC Sport Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmn90r30nj5wo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-15T12:55:52+00:00",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cx62pyme4d35o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T23:24:15+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -230,81 +245,6 @@
       "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
       "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
       "score": 17
-    },
-    {
-      "domain": "Việt Nam",
-      "category": "vietnam",
-      "title": "Sân bay Phú Quốc đón 7,6 triệu lượt khách từ khi Sun Group vận hành",
-      "summary": "Cảng HKQT Phú Quốc phục vụ hơn 7,6 triệu lượt khách, tăng 38% so với cùng kỳ, đạt hơn 48.000 lượt cất, hạ cánh, sau gần một năm được Sun Group vận hành.",
-      "source": "VnExpress Kinh doanh",
-      "url": "https://vnexpress.net/san-bay-phu-quoc-don-7-6-trieu-luot-khach-tu-khi-sun-group-van-hanh-5156856.html",
-      "published_at": "2026-12-16T09:00:00+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 17
-    },
-    {
-      "domain": "Việt Nam",
-      "category": "vietnam",
-      "title": "Agribank hỗ trợ 30 tỷ đồng xây nhà văn hóa cho đồng bào Cơ Tu",
-      "summary": "Agribank trao 30 tỷ đồng, hỗ trợ xây dựng nhà văn hóa xã Sông Vàng (Đà Nẵng), góp phần cải thiện điều kiện sinh hoạt cộng đồng và bảo tồn bản sắc văn hóa của đồng bào Cơ Tu.",
-      "source": "VnExpress Kinh doanh",
-      "url": "https://vnexpress.net/agribank-ho-tro-30-ty-dong-xay-nha-van-hoa-cho-dong-bao-co-tu-5156825.html",
-      "published_at": "2026-12-16T08:00:00+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 17
-    },
-    {
-      "domain": "Sách",
-      "category": "books",
-      "title": "Plato’s ship of state",
-      "summary": "For Plato, the state was a ship ruled by the power of persuasion rather than the art of navigation – sound familiar? - by Aeon Video Watch on Aeon",
-      "source": "Aeon Essays",
-      "url": "https://aeon.co/videos/why-plato-believed-charisma-would-steer-democracy-into-tyranny",
-      "published_at": "2026-12-16T11:01:00+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 16
-    },
-    {
-      "domain": "Nước & năng lượng",
-      "category": "water",
-      "title": "Serving Diverse Water Needs: iSpring’s Three New Water Treatment Solutions Debut on December 15 - The Manila Times",
-      "summary": "Serving Diverse Water Needs: iSpring’s Three New Water Treatment Solutions Debut on December 15 The Manila Times",
-      "source": "Google News Water Technology",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPVUZmRDctX045LWk3bXlqb2dpdWVxT3NZSnRVVEZVRE4tUEVfUXc4SmdPdlZBaW1jMkkzV1IxRjZNVkgwSVNGRFkzSHZ5WFVJLWlIaTNWZ0Z1MXZnVDRTZm1OX0RwYmRDamJSbDBQSVg1X1VtN2wwUTNVTEk5eTJiWnlmZllmeTJiVE1tUWVqeTJWcGE1Tl80dzhDZUYyTTdIaDVzU3FjWjVzWlpuUEZCQUVIUWVmLVlZWlRObmJEN3pWSjBxNnhvM09pLWtRZVhQMUJVMXZDU2I5VjBkcWU0aEZsQjBYZ1llWmdaWU9ad214UHRUUW5B0gH8AUFVX3lxTFBlVjdJSTh1ek9VTG1Gdkt3RjU0OHg2NXVYNWV0MldtTjBybnJ0NEd1V21lbGNYd1VPUW9WMG5NYkVKbjhBaHVBb08wd2xyeW44V28ya0M5N1ktNTJySGZ2Nks0ZE41S2J2RFJQMzBMcnYwNlNUMGZITm1QbmZVUzZ1X2s0V0NxUS14bFNjTmxYYnlyQXo0QTVZWVFialNmM1dUbW8zU3R0aUFsWU5OUU9sNjV5Ri1CVC1kQ1ZpeVJ6QkxPd0hQaVp5bnhmd3VEdWNUT0FKN25PcE1hRHB1WDVKNUdJOTV3YlJRd0wwdXN5dWhiTWlVbWx3aUQ5Mw?oc=5",
-      "published_at": "2026-12-16T04:50:15+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 15
-    },
-    {
-      "domain": "Nước & năng lượng",
-      "category": "water",
-      "title": "TROY researcher aims to improve coastal water quality through sustainable filtration - Troy University",
-      "summary": "TROY researcher aims to improve coastal water quality through sustainable filtration Troy University",
-      "source": "Google News Water Technology",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSS1ZeHl2Nklndnl4eUdwN2VCRTY5QkJjWkJ4NzZCZW05UHViYXpJTVlaTG8tVHRacGdLZGJLVTlmUmlXZzFvMDBoVFRsdkJfTGN2SFVpTUlUNkJpdVRsRXlNWFIzdkw3MnpIR21vdi1qZWo5bWVsOHBGNm1IUGs3RFdQQ0hSOGRNT3JFUm1nZHNiOGhiYXVBVndWS29malNRSU5Ea3dfcUZ0ZTV4Ti1vSVhCcw?oc=5",
-      "published_at": "2026-12-15T22:52:41+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 15
     }
   ],
   "themes": [
@@ -314,23 +254,30 @@
       "status": "Mẫu hình cần kiểm chứng",
       "reading": "Nhiều tin về giá, tiền tệ hoặc nguồn cung có thể cùng phản ánh áp lực chi phí. Cần kiểm tra chỉ số gốc, mốc thời gian và xem các bài có thực sự nói về cùng một cơ chế hay không.",
       "falsifier": "Bác bỏ giả thuyết nếu dữ liệu gốc không xác nhận diễn biến giá/nguồn cung hoặc các bài nói về thị trường và thời kỳ không liên quan.",
-      "evidence_count": 3,
+      "evidence_count": 4,
       "source_count": 2,
       "source_note": "Có nhiều nguồn trong batch",
       "evidence": [
         {
-          "title": "UK inflation rate remains at 3.6% as cheaper fuel offsets higher food costs",
+          "title": "Tỷ giá trung tâm lên cao kỷ lục",
+          "source": "VnExpress Kinh doanh",
+          "url": "https://vnexpress.net/ty-gia-trung-tam-len-cao-ky-luc-5157157.html",
+          "published_at": "2026-12-17T05:17:43+00:00",
+          "summary": "Ngân hàng Nhà nước sáng nay nâng tỷ giá trung tâm thêm 10 đồng, lên 25.717 đồng, mức cao nhất từ trước tới nay, kéo theo giá USD ngân hàng và \"chợ đen\" tăng mạnh."
+        },
+        {
+          "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
           "source": "BBC Business",
           "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-16T09:11:30+00:00",
           "summary": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said."
         },
         {
-          "title": "Làn sóng tăng lãi suất trên toàn cầu",
-          "source": "VnExpress Kinh doanh",
-          "url": "https://vnexpress.net/lan-song-tang-lai-suat-tren-toan-cau-5156350.html",
-          "published_at": "2026-12-15T17:10:00+00:00",
-          "summary": "4 năm sau đợt thắt chặt hậu Covid-19, hàng loạt quốc gia năm nay lại bước vào chu kỳ nâng lãi mới để ghìm lạm phát."
+          "title": "What is happening to UK prices?",
+          "source": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-16T12:28:25+00:00",
+          "summary": "UK inflation rose in September, pushed up by higher petrol and diesel prices."
         },
         {
           "title": "Pay growth fails to outstrip price rises for first time in more than three years",
@@ -348,36 +295,36 @@
       "reading": "Các bài về mô hình, suy luận và công việc có thể cho thấy AI đang được đánh giá theo chi phí triển khai và kết quả vận hành, không chỉ theo khả năng trình diễn. Cần phân biệt nghiên cứu thử nghiệm với sản phẩm đã được triển khai.",
       "falsifier": "Bác bỏ nếu bài chỉ mô tả nghiên cứu hoặc tuyên bố của doanh nghiệp mà không có kết quả triển khai độc lập.",
       "evidence_count": 4,
-      "source_count": 2,
-      "source_note": "Có nhiều nguồn trong batch",
+      "source_count": 1,
+      "source_note": "Chỉ một nguồn xuất bản trong batch",
       "evidence": [
         {
-          "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
-          "source": "arXiv AI",
-          "url": "https://arxiv.org/abs/2612.22966",
-          "published_at": "2026-12-16T05:00:00+00:00",
-          "summary": "arXiv:2612.22966v1 Announce Type: new Abstract: To address issues in applying large language model (LLM) agents to long-cycle mechanical design, such as knowledge retrieved via retrieval-augmented generation (RAG) not being enforced as computational prerequisites, unreliable representation of engineering states through dialogue history, outdated results propagating due to lack of dependency-aware failure mechanisms for parameter changes, and process standards relying on fragile prompting rather "
-        },
-        {
-          "title": "Decoupling Sequence Reading from Target-Selective Latent Recurrence via Asymmetric Two-Sweep Modelin",
+          "title": "ISACMoE: Modality-Specific Expert Adaptation with CSI-Anchored Selective Fusion for Multimodal Wireless Inference",
           "source": "arXiv Machine Learning",
-          "url": "https://arxiv.org/abs/2612.23081",
-          "published_at": "2026-12-16T05:00:00+00:00",
-          "summary": "arXiv:2612.23081v1 Announce Type: new Abstract: Standard autoregressive models tie context reading and target computation in one uniform stack, forcing memory/compute to scale symmetrically over long histories and prediction frontiers. Homogeneous looped Transformers relax fixed depth via weight reuse but repeat full-sequence passes and overwrite shared residual workspace. We introduce Asymmetric Two-Sweep Architecture (ATSA), a backbone-agnostic paradigm separating linear-time reading and exclu"
+          "url": "https://arxiv.org/abs/2612.25446",
+          "published_at": "2026-12-17T05:00:00+00:00",
+          "summary": "arXiv:2612.25446v1 Announce Type: new Abstract: Reliable connectivity for connected vehicles and autonomous robots depends on understanding how surrounding geometry and motion affect wireless propagation. Radar and LiDAR provide complementary observations of these conditions, yet incorporating their information into wireless inference remains challenging: independently pretrained communication and sensing encoders produce representations with different physical meanings, spatial structures, and "
         },
         {
-          "title": "Large Language Models as Graph Computational Solvers via Topology-aware Residual Attention",
+          "title": "A Closed-Form Per-Frequency Variance Term for the Ancestral Sampler of Blurring Diffusion",
           "source": "arXiv Machine Learning",
-          "url": "https://arxiv.org/abs/2612.23088",
-          "published_at": "2026-12-16T05:00:00+00:00",
-          "summary": "arXiv:2612.23088v1 Announce Type: new Abstract: Large language models (LLMs) increasingly serve as general-purpose reasoning engines, yet they remain unreliable on graph computation tasks whose inputs are discrete, permutation-equivalent, and algorithmic. We propose TRACER, a post-training framework that turns LLMs into native graph computational solvers. Our central thesis is that graph computation failures arise from mismatches within the Transformer computation itself: token order obscures gr"
+          "url": "https://arxiv.org/abs/2612.25401",
+          "published_at": "2026-12-17T05:00:00+00:00",
+          "summary": "arXiv:2612.25401v1 Announce Type: new Abstract: The ancestral sampler of a diffusion model draws each reverse step from the posterior of the forward process, with the network's estimate in the place of the clean image. Even with the exact denoiser, this step has the right mean and too little variance. By the law of total variance it drops the uncertainty that remains about the clean image, and the loss adds up when the steps are few. Existing corrections obtain that uncertainty from the network "
         },
         {
-          "title": "OPTAgent: From Standalone Solvers to Deployment-Aware Solver Ecosystems",
-          "source": "arXiv AI",
-          "url": "https://arxiv.org/abs/2612.23020",
-          "published_at": "2026-12-16T05:00:00+00:00",
-          "summary": "arXiv:2612.23020v1 Announce Type: new Abstract: Much of numerical optimization research develops and evaluates individual algorithms or solver components within fixed problem settings. As a result, continued advances in numerical optimization have steadily expanded the toolbox of potential solver methods, configurations, and complementary procedures. This has made it increasingly difficult to identify which method to use on a particular problem instance. Moreover, available computational resourc"
+          "title": "Hindsight Process Reward Modeling for Reinforcement Learning of Multi-turn LLM Agents",
+          "source": "arXiv Machine Learning",
+          "url": "https://arxiv.org/abs/2612.25436",
+          "published_at": "2026-12-17T05:00:00+00:00",
+          "summary": "arXiv:2612.25436v1 Announce Type: new Abstract: Process reward models (PRMs) are commonly employed to provide step-level rewards for training multi-turn LLM agents with reinforcement learning (RL). In this work, we show that process rewards are more effective for RL when labeled in hindsight by observing the full trajectory, including how it unfolds after the current step. However, prior PRM approaches observe only part of the trajectory or read it in the reverse direction, creating a mismatch b"
+        },
+        {
+          "title": "Neural Posterior Inference by Bayesian-Informed Losses",
+          "source": "arXiv Machine Learning",
+          "url": "https://arxiv.org/abs/2612.25367",
+          "published_at": "2026-12-17T05:00:00+00:00",
+          "summary": "arXiv:2612.25367v1 Announce Type: new Abstract: Bayesian inverse problems provide principled image reconstruction together with posterior uncertainty estimates, but accurate inference often requires computationally expensive iterative solvers. We introduce a deterministic deeplearning framework that uses Bayesian-Informed losses during training and does not require precomputed reconstruction targets (ground truth). In the linear-Gaussian setting, our models learn both the Wiener posterior mean a"
         }
       ]
     },
@@ -388,36 +335,36 @@
       "reading": "Các diễn biến chính trị và thương mại có thể ảnh hưởng đến vận tải, giá đầu vào hoặc quyết định đầu tư. Chưa thể suy ra tác động tới Việt Nam nếu chưa biết tuyến hàng, mặt hàng và mức độ phơi nhiễm.",
       "falsifier": "Bác bỏ nếu chưa có thay đổi chính sách/luồng hàng thực tế hoặc mặt hàng liên quan không gắn với Việt Nam.",
       "evidence_count": 4,
-      "source_count": 3,
+      "source_count": 2,
       "source_note": "Có nhiều nguồn trong batch",
       "evidence": [
         {
-          "title": "OPTAgent: From Standalone Solvers to Deployment-Aware Solver Ecosystems",
-          "source": "arXiv AI",
-          "url": "https://arxiv.org/abs/2612.23020",
-          "published_at": "2026-12-16T05:00:00+00:00",
-          "summary": "arXiv:2612.23020v1 Announce Type: new Abstract: Much of numerical optimization research develops and evaluates individual algorithms or solver components within fixed problem settings. As a result, continued advances in numerical optimization have steadily expanded the toolbox of potential solver methods, configurations, and complementary procedures. This has made it increasingly difficult to identify which method to use on a particular problem instance. Moreover, available computational resourc"
-        },
-        {
-          "title": "Forecasting AI Adoption Across U.S. States",
-          "source": "arXiv AI",
-          "url": "https://arxiv.org/abs/2612.23309",
-          "published_at": "2026-12-16T05:00:00+00:00",
-          "summary": "arXiv:2612.23309v1 Announce Type: new Abstract: As Artificial Intelligence (AI) adoption expands across sectors, understanding where and how adoption occurs has become an important research and policy question. However, AI adoption forecasting remains largely underexplored, partly due to the limited availability of timely and geographically detailed adoption data. The United States (U.S.) Census Bureau's Business Trends and Outlook Survey (BTOS) recently began tracking AI use across businesses, "
-        },
-        {
-          "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
-          "source": "Microsoft Research Blog",
-          "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
-          "published_at": "2026-12-14T17:01:03+00:00",
-          "summary": "The ability to avoid giving actionable answers to harmful requests is important for AI safety. Microsoft researchers found that Fool’s Gold, a defense that makes harmful AI answers unreliable, remained effective against Sparbliterate, a new technique that removed refusal more effectively than the existing approaches tested. The results point to AI safeguards that can remain resilient even when refusal fails. The post Small model edits can remove AI refusal behavior, but a training-based defense "
-        },
-        {
-          "title": "Somalia’s national airline takes off again 35 years after outbreak of civil war",
+          "title": "Cyber-attack live updates: Australians urged to only ‘buy what you need’ and resist panic-buying amid ‘challenging’ shortages",
           "source": "The Guardian World",
-          "url": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
-          "published_at": "2026-12-14T09:57:54+00:00",
-          "summary": "Ceremony at Mogadishu airport and inaugural passenger flight to Nairobi mark Somali Airlines’ return to service Somali Airlines aircraft have taken to the skies for the first time in 35 years as the country officially relaunched its national carrier. After a ceremony at Aden Abdulle international airport in the capital, Mogadishu, an aircraft carrying 164 passengers flew on Sunday to Nairobi in neighbouring Kenya. Continue reading..."
+          "url": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
+          "published_at": "2026-12-17T05:38:40+00:00",
+          "summary": "Follow the latest news about data breaches today Australia cyber-attacks: what we know so far Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast Parliamentary inquiry weighing up Australia’s preparedness in face of crises Liberal senator Dave Sharma , who is the deputy chair of a parliamentary inquiry into the nation’s civil preparedness and resilience, said diversity of supply was importa"
+        },
+        {
+          "title": "In search of a definition of importance: Do attributions capture it?",
+          "source": "arXiv Machine Learning",
+          "url": "https://arxiv.org/abs/2612.25620",
+          "published_at": "2026-12-17T05:00:00+00:00",
+          "summary": "arXiv:2612.25620v1 Announce Type: new Abstract: Attribution methods are extensively used to identify which parts of the input are important for a model's decision. However, despite recent efforts there is still no consensus on what exactly they capture and how to evaluate them. We start addressing this problem by explicitly modelling the implicit assumptions that sit at the foundation of attribution methods. We define two types of importance contributions an input region can have. We then create"
+        },
+        {
+          "title": "Motor Imagery EEG Signal Classification Using Machine Learning for Brain-Computer Interfaces: A Comparative Analysis",
+          "source": "arXiv Machine Learning",
+          "url": "https://arxiv.org/abs/2612.25547",
+          "published_at": "2026-12-17T05:00:00+00:00",
+          "summary": "arXiv:2612.25547v1 Announce Type: new Abstract: This paper focuses on the classification of motor imagery for EEG-based brain-computer interface (BCI) applications using machine learning. This technology will assist patients with motor disabilities, support rehabilitation and diagnosis, and open the path to future human-computer interactions. This paper presents a comprehensive comparative analysis of six different models with the combination of deep learning and traditional machine learning mod"
+        },
+        {
+          "title": "Capturing High-Frequency Features Using HF-Boost Based Spectrally Adaptive Physics-Informed Neural Networks",
+          "source": "arXiv Machine Learning",
+          "url": "https://arxiv.org/abs/2612.25426",
+          "published_at": "2026-12-17T05:00:00+00:00",
+          "summary": "arXiv:2612.25426v1 Announce Type: new Abstract: Neural networks are known to exhibit spectral bias, often learning low-frequency components faster than high-frequency components. This limitation is especially important in scientific machine learning, where sharp gradients, boundary layers, shocks, and oscillatory solutions may carry substantial high-frequency content. We propose HF-Boost, a spectrally adaptive physics-informed neural network (PINN) training strategy that monitors the PDE residua"
         }
       ]
     },
@@ -432,32 +379,32 @@
       "source_note": "Chỉ một nguồn xuất bản trong batch",
       "evidence": [
         {
-          "title": "Phó thủ tướng yêu cầu giảm tối đa khâu trung gian kinh doanh xăng dầu",
+          "title": "Tỷ giá trung tâm lên cao kỷ lục",
           "source": "VnExpress Kinh doanh",
-          "url": "https://vnexpress.net/pho-thu-tuong-yeu-cau-giam-toi-da-khau-trung-gian-kinh-doanh-xang-dau-5156556.html",
-          "published_at": "2026-12-15T23:30:27+00:00",
-          "summary": "Phó thủ tướng Phạm Gia Túc yêu cầu cắt giảm các khâu trung gian không cần thiết, khắc phục mua bán lòng vòng, song không để quá trình tổ chức lại thị trường gây đứt gãy nguồn cung."
+          "url": "https://vnexpress.net/ty-gia-trung-tam-len-cao-ky-luc-5157157.html",
+          "published_at": "2026-12-17T05:17:43+00:00",
+          "summary": "Ngân hàng Nhà nước sáng nay nâng tỷ giá trung tâm thêm 10 đồng, lên 25.717 đồng, mức cao nhất từ trước tới nay, kéo theo giá USD ngân hàng và \"chợ đen\" tăng mạnh."
         },
         {
-          "title": "Brazil, Canada, Mexico bắt tay trước sức ép thuế quan Mỹ",
+          "title": "Bitcoin giảm mạnh hơn tiền số khác",
           "source": "VnExpress Kinh doanh",
-          "url": "https://vnexpress.net/brazil-canada-mexico-bat-tay-truoc-suc-ep-thue-quan-my-5156617.html",
-          "published_at": "2026-12-16T07:17:44+00:00",
-          "summary": "Brazil, Canada và Mexico công bố khuôn khổ hợp tác mới về thương mại, đầu tư, nhưng khẳng định \"không nhằm chống lại\" Mỹ."
+          "url": "https://vnexpress.net/bitcoin-giam-manh-hon-tien-so-khac-5157078.html",
+          "published_at": "2026-12-17T04:07:33+00:00",
+          "summary": "Bitcoin mất 26% giá trị từ đầu tháng 12, lần đầu sau 3 năm giảm mạnh hơn Ether, Cardano và nhiều tiền số thường biến động lớn hơn trong các đợt thị trường đi xuống."
         },
         {
-          "title": "Huế hỗ trợ tối đa 30 tỷ đồng xây dựng hạ tầng cụm công nghiệp",
+          "title": "Thị trường trái phiếu doanh nghiệp vẫn sôi động dù lãi suất cao",
           "source": "VnExpress Kinh doanh",
-          "url": "https://vnexpress.net/hue-ho-tro-toi-da-30-ty-dong-xay-dung-ha-tang-cum-cong-nghiep-5156405.html",
-          "published_at": "2026-12-16T04:34:37+00:00",
-          "summary": "TP Huế hỗ trợ tối đa 30 tỷ đồng cho mỗi dự án hạ tầng cụm công nghiệp và giảm 50% tiền thuê đất trong 5 năm cho cơ sở sản xuất di dời."
+          "url": "https://vnexpress.net/thi-truong-trai-phieu-doanh-nghiep-van-soi-dong-du-lai-suat-cao-5155711.html",
+          "published_at": "2026-12-17T00:00:00+00:00",
+          "summary": "Các doanh nghiệp, chủ yếu là các ngân hàng và công ty bất động sản, vẫn ồ ạt phát hành trái phiếu trong bối cảnh lãi suất cao."
         },
         {
-          "title": "Các nước làm gì để gỡ khó cho bất động sản?",
+          "title": "Quýt Trung Quốc về Việt Nam, rẻ chưa từng có",
           "source": "VnExpress Kinh doanh",
-          "url": "https://vnexpress.net/cac-nuoc-lam-gi-de-go-kho-cho-bat-dong-san-5153936.html",
-          "published_at": "2026-12-16T01:05:00+00:00",
-          "summary": "Pháp, Mỹ tăng nguồn cung nhà giá phải chăng, Anh giảm thuế trước bạ, còn Hàn Quốc hỗ trợ tài chính cho cả người mua và dự án nhằm vực dậy thị trường."
+          "url": "https://vnexpress.net/quyt-trung-quoc-ve-viet-nam-re-chua-tung-co-5156428.html",
+          "published_at": "2026-12-16T17:04:00+00:00",
+          "summary": "Quýt Trung Quốc bán tại Việt Nam chỉ 25.000-30.000 đồng một kg, thấp hơn năm ngoái và rẻ nhất trong các dòng quýt trên thị trường."
         }
       ]
     }
@@ -468,49 +415,49 @@
       "domain": "AI & công nghệ",
       "items": 40,
       "usable": 40,
-      "sources": 10
+      "sources": 9
     },
     {
       "category": "world",
       "domain": "Thế giới",
       "items": 65,
       "usable": 65,
-      "sources": 13
+      "sources": 8
     },
     {
       "category": "vietnam",
       "domain": "Việt Nam",
-      "items": 13,
-      "usable": 13,
-      "sources": 3
+      "items": 26,
+      "usable": 26,
+      "sources": 2
     },
     {
       "category": "water",
       "domain": "Nước & năng lượng",
-      "items": 2,
-      "usable": 2,
-      "sources": 1
+      "items": 0,
+      "usable": 0,
+      "sources": 0
     },
     {
       "category": "football",
       "domain": "Arsenal & Premier League",
-      "items": 18,
-      "usable": 18,
-      "sources": 3
+      "items": 12,
+      "usable": 12,
+      "sources": 1
     },
     {
       "category": "books",
       "domain": "Sách",
-      "items": 5,
-      "usable": 5,
-      "sources": 3
+      "items": 6,
+      "usable": 6,
+      "sources": 4
     },
     {
       "category": "creator",
       "domain": "Sáng tạo nội dung",
-      "items": 7,
-      "usable": 7,
-      "sources": 4
+      "items": 1,
+      "usable": 1,
+      "sources": 1
     },
     {
       "category": "trends",
@@ -522,81 +469,92 @@
   ],
   "links": [
     {
-      "a": "Woolworths says online shopping won’t return until 2027 after cyber-attacks",
-      "b": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
+      "a": "Cyber-attack live updates: Australians urged to only ‘buy what you need’ and resist panic-buying amid ‘challenging’ shortages",
+      "b": "ISACMoE: Modality-Specific Expert Adaptation with CSI-Anchored Selective Fusion for Multimodal Wireless Inference",
       "terms": [
-        "data",
-        "tool"
+        "challenging",
+        "different"
       ],
       "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
     },
     {
-      "a": "Woolworths says online shopping won’t return until 2027 after cyber-attacks",
+      "a": "Australians should ‘only buy what they require’ to avoid shortages after cyber-attacks, Tony Burke says",
+      "b": "A Laboratory Model for Studying a Simplified Transformer",
+      "terms": [
+        "more",
+        "than"
+      ],
+      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
+    },
+    {
+      "a": "Australians should ‘only buy what they require’ to avoid shortages after cyber-attacks, Tony Burke says",
       "b": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
       "terms": [
         "continue",
+        "government",
         "online",
-        "reading",
-        "services"
-      ],
-      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
-    },
-    {
-      "a": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
-      "b": "Food, toilet paper and cash: New Zealanders advised to stockpile essentials amid wave of cyber-attacks",
-      "terms": [
-        "paper",
-        "three"
-      ],
-      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
-    },
-    {
-      "a": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
-      "b": "How to become dirtbag rich",
-      "terms": [
-        "rather",
-        "than"
-      ],
-      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
-    },
-    {
-      "a": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
-      "b": "Plato’s ship of state",
-      "terms": [
-        "rather",
-        "than"
-      ],
-      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
-    },
-    {
-      "a": "Decoupling Sequence Reading from Target-Selective Latent Recurrence via Asymmetric Two-Sweep Modelin",
-      "b": "Food, toilet paper and cash: New Zealanders advised to stockpile essentials amid wave of cyber-attacks",
-      "terms": [
-        "bank",
         "reading"
       ],
       "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
     },
     {
-      "a": "Decoupling Sequence Reading from Target-Selective Latent Recurrence via Asymmetric Two-Sweep Modelin",
-      "b": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
+      "a": "Australians should ‘only buy what they require’ to avoid shortages after cyber-attacks, Tony Burke says",
+      "b": "Man Utd target Schlotterbeck move - Thursday's gossip",
       "terms": [
-        "reading",
-        "study"
+        "more",
+        "thursday"
       ],
       "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
     },
     {
-      "a": "Can a weight editor still identify its target after quantization?",
-      "b": "Food, toilet paper and cash: New Zealanders advised to stockpile essentials amid wave of cyber-attacks",
+      "a": "ISACMoE: Modality-Specific Expert Adaptation with CSI-Anchored Selective Fusion for Multimodal Wireless Inference",
+      "b": "Queensland health service apologises after wrong body buried due to hospital mix-up",
       "terms": [
-        "also",
-        "case"
+        "expert",
+        "state"
+      ],
+      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
+    },
+    {
+      "a": "ISACMoE: Modality-Specific Expert Adaptation with CSI-Anchored Selective Fusion for Multimodal Wireless Inference",
+      "b": "These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They?",
+      "terms": [
+        "challenging",
+        "these"
+      ],
+      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
+    },
+    {
+      "a": "A Laboratory Model for Studying a Simplified Transformer",
+      "b": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
+      "terms": [
+        "study",
+        "work"
+      ],
+      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
+    },
+    {
+      "a": "Queensland health service apologises after wrong body buried due to hospital mix-up",
+      "b": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
+      "terms": [
+        "continue",
+        "government",
+        "reading"
       ],
       "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
     }
   ],
   "domain_notes": [
+    {
+      "domain": "Nước & năng lượng",
+      "status": "Thiếu dữ liệu",
+      "note": "Chỉ 0 mục có tóm tắt dùng được; không tạo kết luận mạnh."
+    },
+    {
+      "domain": "Sáng tạo nội dung",
+      "status": "Thiếu dữ liệu",
+      "note": "Chỉ 1 mục có tóm tắt dùng được; không tạo kết luận mạnh."
+    },
     {
       "domain": "Google Trends",
       "status": "Thiếu dữ liệu",

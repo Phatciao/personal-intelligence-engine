@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T05:57:14.730541+00:00",
-  "input_generated_at": "2026-12-17T05:57:14.688613+00:00",
+  "generated_at": "2026-12-18T05:25:14.345039+00:00",
+  "input_generated_at": "2026-12-18T05:25:14.282220+00:00",
   "method": "Quy tắc miễn phí: loại trùng URL/tiêu đề, ưu tiên mục có tóm tắt và link nguồn. Không dùng LLM; diễn giải chỉ là khung kiểm chứng, không phải phân tích chuyên gia.",
   "items_in": 150,
   "items_after_dedup": 150,
@@ -9,11 +9,11 @@
     {
       "domain": "Thế giới",
       "category": "world",
-      "title": "Cyber-attack live updates: Australians urged to only ‘buy what you need’ and resist panic-buying amid ‘challenging’ shortages",
-      "summary": "Follow the latest news about data breaches today Australia cyber-attacks: what we know so far Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast Parliamentary inquiry weighing up Australia’s preparedness in face of crises Liberal senator Dave Sharma , who is the deputy chair of a parliamentary inquiry into the nation’s civil preparedness and resilience, said diversity of supply was important. In Australia, we do have a relatively concentrated market structure, particularly in areas like supermarkets, telecommunications and banking, for instance. But those are some of the issues we will be looking at. How do you improve whole of nation preparedness and resilience for something that’s either conflict driven or it’s crisis driven, like what we’re seeing with cyber-attacks. The advice is actually what I call ‘enduring advice’ because New Zealand is quite different from Australia in terms of the hazards we have, which is earthquakes, volcano, tsunamis and so on. And we have always had this enduring advice to have at least three days of supplies, a plan in terms of where you are go",
+      "title": "Coles urges Christmas grocery shopping be done by Monday amid fears over already stretched supply lines",
+      "summary": "Supermarket says ‘Christmas shopping experience may look different’ after Woolworths hack, as NAB says online banking issue unrelated to cyber-attacks on Australian businesses Australia cyber-attacks: what we know so far Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast Coles has urged customers to get their Christmas grocery shopping done this weekend, as supply lines are stretched even further while Woolworths struggles to recover from cyber-attacks . About 30% more milk, bread and fresh produce was being pushed into Coles stores ahead of the pre-Christmas weekend, which the company said was traditionally one of the busiest shopping weekends of the year. Continue reading...",
       "source": "The Guardian World",
-      "url": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
-      "published_at": "2026-12-17T05:38:40+00:00",
+      "url": "https://www.theguardian.com/business/2026/dec/18/coles-urges-christmas-grocery-shopping-by-monday-stretched-supply-lines-woolworths-cyber-attacks",
+      "published_at": "2026-12-18T04:02:24+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -24,11 +24,11 @@
     {
       "domain": "Thế giới",
       "category": "world",
-      "title": "Australians should ‘only buy what they require’ to avoid shortages after cyber-attacks, Tony Burke says",
-      "summary": "Woolworths sheds more than $7bn after cyber security breaches as government warns ‘supply lines are stretched’ LIVE: Australia cyber-attack –latest news and updates Australia cyber-attacks: what we know so far Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast Australians should “only buy what they require” to avoid shortages in the lead-up to Christmas, the cyber security minister, Tony Burke, has warned the nation. Addressing reporters in Canberra on Thursday afternoon, Burke said he had been speaking with the Woolworths CEO, Amanda Bardwell, at least once a day about the impacts of the ongoing cyber security breach on the supermarket giant. Continue reading...",
+      "title": "‘Demonic activity is alive and well’: the exorcists of the Caribbean",
+      "summary": "Traditional beliefs sit alongside Christianity and other faiths, with widespread idea of deliverance from spiritual oppression and possession Perched above Castries, St Lucia’s capital, and wrapped in lush green foliage, Fr Lambert St Rose’s rectory could easily be mistaken for a tranquil holiday retreat. Yet for the desperate people who arrive here, hoping to be delivered from what they believe to be demonic possession, it is a battleground. Sitting on his yellow-painted veranda, a brown cross hanging above his head, St Rose explains why he believes there is a mounting war between a divine God and satanic forces intent on destroying human beings. “I have seen a woman transform into a pig, right before my eyes,” he says. Satan, he adds, has the ability to “incarnate himself” in a human being. Continue reading...",
       "source": "The Guardian World",
-      "url": "https://www.theguardian.com/business/2026/dec/17/woolworths-cyber-attacks-7bn-loss-market-value-ceo-amanda-bardwell-easter-online-services",
-      "published_at": "2026-12-17T05:32:49+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/17/exorcists-caribbean-christianity-demonic-activity-possession",
+      "published_at": "2026-12-17T11:00:40+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -39,116 +39,116 @@
     {
       "domain": "AI & công nghệ",
       "category": "ai",
-      "title": "ISACMoE: Modality-Specific Expert Adaptation with CSI-Anchored Selective Fusion for Multimodal Wireless Inference",
-      "summary": "arXiv:2612.25446v1 Announce Type: new Abstract: Reliable connectivity for connected vehicles and autonomous robots depends on understanding how surrounding geometry and motion affect wireless propagation. Radar and LiDAR provide complementary observations of these conditions, yet incorporating their information into wireless inference remains challenging: independently pretrained communication and sensing encoders produce representations with different physical meanings, spatial structures, and feature statistics. We propose ISACMoE, a multimodal architecture that integrates these heterogeneous pretrained models through a compact trainable interface while keeping their backbones frozen. The central contribution is to separate modality-specific adaptation from communication- directed fusion. Dedicated residual experts adapt each modality before interaction, while channel state information (CSI) serves as the reference for selectively retrieving and incorporating sensing evidence. This design preserves modality-specific processing and produces a common communication representation for channel estimation, direction-sector prediction, and angular inference. We evaluate ISACMoE on Multi",
-      "source": "arXiv Machine Learning",
-      "url": "https://arxiv.org/abs/2612.25446",
-      "published_at": "2026-12-17T05:00:00+00:00",
+      "title": "Show HN: AI Code Review – open-source PR reviewer where a verifier argues back",
+      "summary": "A self-hosted PR reviewer for GitHub and Bitbucket. You comment /ai-review on a pull request; four agents (security, correctness, reliability, bloat) review it, then a separate model tries to prove each finding wrong before anything is posted. It also learns from your replies: answer a finding with \"by design\" or \"won't fix\" and it isn't raised again, on that pull request or (with a database) on later ones. Repeated findings from different agents are merged into one comment. Works with Claude, GPT, Gemini or a local model via Ollama. MIT. Early release, so feedback is very welcome. Github: https://github.com/hemanth1999k/ai-code-review Comments URL: https://news.ycombinator.com/item?id=50946214 Points: 1 # Comments: 0",
+      "source": "Hacker News AI Discussions",
+      "url": "https://hemanth1999k.github.io/ai-code-review/",
+      "published_at": "2026-12-18T02:37:38+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
       "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
       "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 37
-    },
-    {
-      "domain": "AI & công nghệ",
-      "category": "ai",
-      "title": "A Closed-Form Per-Frequency Variance Term for the Ancestral Sampler of Blurring Diffusion",
-      "summary": "arXiv:2612.25401v1 Announce Type: new Abstract: The ancestral sampler of a diffusion model draws each reverse step from the posterior of the forward process, with the network's estimate in the place of the clean image. Even with the exact denoiser, this step has the right mean and too little variance. By the law of total variance it drops the uncertainty that remains about the clean image, and the loss adds up when the steps are few. Existing corrections obtain that uncertainty from the network with extra training or extra evaluations. They do not cover blurring diffusion, whose forward process treats each frequency differently. We show that for blurring diffusion the dropped variance has a closed form per frequency when the data are modelled as independent Gaussian frequencies with the measured spectrum. Adding this term makes every step draw from the exact reverse transition of that model with the exact denoiser. A chain that starts from the forward marginal then keeps it for any number of steps and any time grid. The term costs no extra network evaluation, no training and no tuned parameter. For any data, the term is an upper bound of the average dropped variance of each frequen",
-      "source": "arXiv Machine Learning",
-      "url": "https://arxiv.org/abs/2612.25401",
-      "published_at": "2026-12-17T05:00:00+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 37
-    },
-    {
-      "domain": "AI & công nghệ",
-      "category": "ai",
-      "title": "A Laboratory Model for Studying a Simplified Transformer",
-      "summary": "arXiv:2612.25429v1 Announce Type: new Abstract: A Transformer used in practice is a complex model with many interacting components. This makes it difficult to understand what each component does and how the model learns to solve a task. To study these questions, we propose a laboratory model: a simplified Transformer applied to a test problem that is simple enough to examine in detail. The simplified Transformer used here has neither softmax in the attention mechanism nor normalization layers. The problem is to find a prescribed motif in a cyclic binary text and mark all positions at which it occurs. In this setting, we construct an explicit solution and show how positional attention and a feed-forward network work together. We also study conditions on the positional coefficients, extend the construction to several motifs, and examine what can happen during learning. The extension of this construction to texts over a finite alphabet with more than two letters will be presented in a subsequent paper.",
-      "source": "arXiv Machine Learning",
-      "url": "https://arxiv.org/abs/2612.25429",
-      "published_at": "2026-12-17T05:00:00+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 37
+      "score": 36
     },
     {
       "domain": "Thế giới",
       "category": "world",
-      "title": "Queensland health service apologises after wrong body buried due to hospital mix-up",
-      "summary": "Urgent review into how Logan hospital incorrectly identified deceased patient ordered by health minister Get our breaking news email , free app or daily news podcast A Queensland health service has apologised and the state government has ordered an urgent investigation after it was discovered the wrong body had been buried in a Brisbane cemetery after a mix-up in a south-east Queensland hospital. Metro South hospital and health service chief executive, Noelle Cridland, said Queensland Health had commissioned “a comprehensive external review by an independent clinical expert” after a “deceased patient was incorrectly identified” at the Logan hospital and “released for burial”. Continue reading...",
+      "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
+      "summary": "The new civilian police force is a step towards security arrangements to replace Hamas rule in the territory Donald Trump’s Board of Peace and a US-backed Palestinian administration have signed an agreement with ⁠Egypt to train a new ⁠civilian police force ​for Gaza, the board said on Thursday, a step toward establishing security arrangements to replace Hamas rule of the war-ravaged territory. The US-backed National Committee for the Administration of Gaza (NCAG), established ⁠to take over the territory’s administration from Hamas, opened recruitment for the new police force in February, drawing about 2,000 applications within hours. Continue reading...",
       "source": "The Guardian World",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/17/queensland-health-service-apologises-after-wrong-body-buried-due-to-hospital-mix-up",
-      "published_at": "2026-12-17T04:35:14+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
+      "published_at": "2026-12-17T21:58:47+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
       "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
       "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 35
+      "score": 34
+    },
+    {
+      "domain": "AI & công nghệ",
+      "category": "ai",
+      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's […]",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "published_at": "2026-12-18T02:01:55+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 24
+    },
+    {
+      "domain": "AI & công nghệ",
+      "category": "ai",
+      "title": "Small pipes could be a big business—if Autofac can automate it",
+      "summary": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries […]",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+      "published_at": "2026-12-17T19:30:32+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 24
+    },
+    {
+      "domain": "Arsenal & Premier League",
+      "category": "football",
+      "title": "Man City put three past Austria Vienna but miss out on top four",
+      "summary": "Manchester City beat Austria Vienna 3-0 in their final fixture of the league phase, but results elsewhere mean they fail to reach the Champions League quarter-finals automatically, instead now facing a two-legged play-off to reach the last eight.",
+      "source": "BBC Sport Football",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c6pqrrevpzw1o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T10:02:11+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 20
     },
     {
       "domain": "Sáng tạo nội dung",
       "category": "creator",
-      "title": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
-      "summary": "Organised groups known as ‘goons’ – recruited by politicians to intimidate rivals – are moving online, research finds Kenyan gangs recruited by politicians to intimidate rivals and disrupt events are using TikTok to advertise their work, according to a study published by a Nairobi-based research organisation. Organised groups known locally as “goons” have unleashed chaos at political rallies and anti-government protests across the country in recent years. Disruption is expected to increase in the run-up to elections in August. Continue reading...",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services",
-      "published_at": "2026-12-14T13:33:39+00:00",
+      "title": "Europe Tonight: Kyiv clears crucial EU accession hurdle as Brussels hits TikTok with record €1.91bn fine",
+      "summary": "Zelenskyy is in Brussels for talks on €45bn in EU aid and air defences as Hungary and Slovakia lift their vetoes on Ukraine's accession talks. Plus, Maria Tadeo grills India's trade minister on Russia ties, and the EU hits TikTok with a record €1.91bn fine.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/17/europe-tonight-kyiv-clears-crucial-eu-accession-hurdle-as-brussels-hits-tiktok-with-record",
+      "published_at": "2026-12-17T17:01:31+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
       "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
       "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 27
+      "score": 20
     },
     {
-      "domain": "Sách",
-      "category": "books",
-      "title": "These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They?",
-      "summary": "Newly discovered ‘superfast rotators’ are challenging what scientists assumed about the makeup of asteroids. The post These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They? first appeared on Quanta Magazine",
-      "source": "Quanta Magazine",
-      "url": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/",
-      "published_at": "2026-12-16T14:55:43+00:00",
+      "domain": "Sáng tạo nội dung",
+      "category": "creator",
+      "title": "In this guest thread, @ethbeat_org offers an overview of privacy on Ethereum: ,\"Curves are breaking!! …or at least weakening. Our encryption math is losing parts of its magic, chipped away slowly, then rapidly, by the alien intelligence emerging from our silico - X",
+      "summary": "In this guest thread, @ethbeat_org offers an overview of privacy on Ethereum: ,\"Curves are breaking!! …or at least weakening. Our encryption math is losing parts of its magic, chipped away slowly, then rapidly, by the alien intelligence emerging from our silico X",
+      "source": "Google News X Threads & Creator Discussions",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9GU1RjU1Y2YkRyWGtPWWVFX252ZGdvckxYRzFqcVVaY1hKTE9lSnh4TVZvQzVDclFqQkRWU3pjZ3MzeDFlcHg5VHVjQXA4VEtrMzhsbTZPTmlUY3hkMEE?oc=5",
+      "published_at": "2026-12-17T16:14:15+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
       "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
       "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 19
+      "score": 20
     },
     {
-      "domain": "Việt Nam",
-      "category": "vietnam",
-      "title": "Vì sao VEC được lựa chọn cho các concert quy mô lớn?",
-      "summary": "Trung tâm Triển lãm Việt Nam (VEC) là địa điểm tổ chức 5 concert âm nhạc với 6 đêm diễn thuộc nhiều thể loại trong hơn một tháng nhờ không gian ngoài trời, trong nhà rộng, hạ tầng đồng bộ.",
-      "source": "VnExpress Kinh doanh",
-      "url": "https://vnexpress.net/vi-sao-vec-duoc-lua-chon-cho-cac-concert-quy-mo-lon-5156866.html",
-      "published_at": "2026-12-17T03:00:00+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 18
-    },
-    {
-      "domain": "Việt Nam",
-      "category": "vietnam",
-      "title": "Thành lập Hội đồng điều phối vùng Thủ đô",
-      "summary": "Hội đồng điều phối vùng Thủ đô do Phó thủ tướng Nguyễn Văn Thắng làm Chủ tịch, có nhiệm vụ thúc đẩy liên kết phát triển, giải quyết các vấn đề liên tỉnh giữa Hà Nội và 5 địa phương giáp ranh.",
-      "source": "VnExpress Thời sự",
-      "url": "https://vnexpress.net/thanh-lap-hoi-dong-dieu-phoi-vung-thu-do-5156928.html",
-      "published_at": "2026-12-16T12:55:19+00:00",
+      "domain": "Arsenal & Premier League",
+      "category": "football",
+      "title": "Man Utd target defender Simakan - Friday's gossip",
+      "summary": "Manchester United target defender Mohamed Simakan, but are likely to miss out on Jean-Philippe Mateta, while Juventus are also keen on Mateta, and Mateo Kovacic is on AC Milan's radar.",
+      "source": "BBC Sport Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm9d77xzz644o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T21:24:52+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -159,11 +159,26 @@
     {
       "domain": "Arsenal & Premier League",
       "category": "football",
-      "title": "O'Neill cited by SFA over criticism of referee in Hearts defeat",
-      "summary": "Celtic manager Martin O'Neill faces a potential touchline ban after being cited by the Scottish FA for comments he made following his side's Scottish Premiership defeat at Hearts last month.",
+      "title": "Sutton's predictions v Mr Blobby & The Wild Things",
+      "summary": "BBC Sport football expert Chris Sutton takes on Mr Blobby and rock band The Wild Things, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures.",
       "source": "BBC Sport Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cq39g887xeedo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T16:05:17+00:00",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck9870ey46d1o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T17:35:39+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 18
+    },
+    {
+      "domain": "Sáng tạo nội dung",
+      "category": "creator",
+      "title": "LIVE THREAD: Follow along on Inside The Double T for live updates as Thomas Castellanos' legal team seeks a 3 p.m. CT emergency TRO hearing in Lubbock County #WreckEm 🔗 https://t.co/SWec2TIBOW [On3+] - X",
+      "summary": "LIVE THREAD: Follow along on Inside The Double T for live updates as Thomas Castellanos' legal team seeks a 3 p.m. CT emergency TRO hearing in Lubbock County #WreckEm 🔗 https://t.co/SWec2TIBOW [On3+] X",
+      "source": "Google News X Threads & Creator Discussions",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5XRmpZM1hEVnlqV2xiSUx3aC1URGg0cU5KSy1fX0JxTll1d1FxMFJZZGQyQjNKZGdTbUhjLW5reXJ5cEw4NDVIaVVFMDFGeWNUSlJFOWRrd29CbzdLMDhHSjhTQnhRNkE?oc=5",
+      "published_at": "2026-12-17T20:44:01+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -189,11 +204,11 @@
     {
       "domain": "Việt Nam",
       "category": "vietnam",
-      "title": "Tỷ giá trung tâm lên cao kỷ lục",
-      "summary": "Ngân hàng Nhà nước sáng nay nâng tỷ giá trung tâm thêm 10 đồng, lên 25.717 đồng, mức cao nhất từ trước tới nay, kéo theo giá USD ngân hàng và \"chợ đen\" tăng mạnh.",
+      "title": "Vietravel Airlines đổi tên",
+      "summary": "Vietravel Airlines do ông Đỗ Vinh Quang, con trai bầu Hiển, làm Chủ tịch HĐQT vừa đổi tên thành Viet Phoenix Air, sau hai năm về tay hệ sinh thái T&T.",
       "source": "VnExpress Kinh doanh",
-      "url": "https://vnexpress.net/ty-gia-trung-tam-len-cao-ky-luc-5157157.html",
-      "published_at": "2026-12-17T05:17:43+00:00",
+      "url": "https://vnexpress.net/vietravel-airlines-doi-ten-5157503.html",
+      "published_at": "2026-12-18T03:29:39+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -202,13 +217,13 @@
       "score": 17
     },
     {
-      "domain": "Arsenal & Premier League",
-      "category": "football",
-      "title": "Why Arsenal & Man City enter play-offs without fear",
-      "summary": "Manchester City and Arsenal will have expected better campaigns in the Women's Champions League, but they will go into the knockout play-offs confident of progressing further.",
-      "source": "BBC Sport Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c8p3vv946kdvo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T00:20:59+00:00",
+      "domain": "Việt Nam",
+      "category": "vietnam",
+      "title": "VinFast ký hợp tác với 41 đối tác quốc tế",
+      "summary": "VinFast ký biên bản ghi nhớ với 41 đối tác từ 15 quốc gia, nhằm mở rộng mạng lưới kinh doanh, nâng cao năng lực và chất lượng dịch vụ hậu mãi trên toàn cầu.",
+      "source": "VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/vinfast-ky-hop-tac-voi-41-doi-tac-quoc-te-5157124.html",
+      "published_at": "2026-12-18T03:00:00+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -217,34 +232,79 @@
       "score": 17
     },
     {
-      "domain": "Arsenal & Premier League",
-      "category": "football",
-      "title": "Man Utd target Schlotterbeck move - Thursday's gossip",
-      "summary": "Manchester United targeting move for Borussia Dortmund defender Nico Schlotterbeck, Arsenal yet to start contract talks with Kai Havertz and Martin Odegaard, plus more.",
-      "source": "BBC Sport Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cx62pyme4d35o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T23:24:15+00:00",
+      "domain": "Việt Nam",
+      "category": "vietnam",
+      "title": "Người dân có thể được vay tối đa 400 triệu từ công ty tài chính",
+      "summary": "Ngân hàng Nhà nước đề xuất nâng trần cho vay tiêu dùng đối với một khách hàng tại tổ chức tín dụng phi ngân hàng lên 400 triệu đồng, gấp 4 lần hiện tại.",
+      "source": "VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/nguoi-dan-co-the-duoc-vay-toi-da-400-trieu-tu-cong-ty-tai-chinh-5157484.html",
+      "published_at": "2026-12-18T02:54:18+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
       "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
       "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
       "score": 17
+    },
+    {
+      "domain": "Nước & năng lượng",
+      "category": "water",
+      "title": "Three Distinct Water Needs, Three New Solutions: iSpring Water Systems Unveils Its Latest Water Treatment Systems - The Manila Times",
+      "summary": "Three Distinct Water Needs, Three New Solutions: iSpring Water Systems Unveils Its Latest Water Treatment Systems The Manila Times",
+      "source": "Google News Water Technology",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxObXhhYjVpc0FXb0lWVGRkN1FOc2hXa2RzZ0lZZ2RtZHEzdFM0bE14VHpjYm5OU0ZUcld2RVllMDdMbExXYk5ORHhYZ1lBb2taVWc3ZFZJWkNmYVQ4QjNWY0QxYlpNVUczQ0lLcG9zZUtacjdZRVBRX0ZFYlpHQUNWXzZQWHlYY2pFOXZqYmlYTkN2aGwzbFIzbHlDSS15S1ludDZJOTZXdkVfblhtc2J4R0NnSVUzZWdtLXZDY01EX19iaUhoRGZ0OXhnUEpfVmtRc0ZyUHl2M1lQYXhCVHprMWFQVm5yWE1lOFZadHJfVFhxN3htclhkdmxzZ0pPSU8yeGdscTEteGR0YXpEZ25XYkljVdIBmAJBVV95cUxPczBLWUtSZk5aamNGRG9UYmc2UEtqYzMycGwwT3dzNVRqaXpCU29VcHQ2bjl0bWFFYThOa09OZUIxdi1xMTcxbWRaWHNteXdBVnBBZTgzYTJRZktpWmRfSVNXcGFkenBycFh5U1FBX1hwazlFcDhTY25nWkJPV0p6T2Vuc2NRaU5PWXN3QWRHTlRxVGdhYUlwQkxsdnlXRWpqbXB1T1ZRTTBCNVpOdkJQNEFMUGJmNWFNcldSOTUwdU5CYkNlLTdoUTlrTzRnVHZlMHJOTHZ1QXJWV3lrNEp2NExDeU5JdVQzbWJ6ZlRMV2gtbURBWTd3ejdxNmZELVpsMWZRVTNFSlNEbmNFNmVHRHhCdjhXY2Ja?oc=5",
+      "published_at": "2026-12-17T12:50:12+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 16
     },
     {
       "domain": "Sách",
       "category": "books",
-      "title": "How to become dirtbag rich",
-      "summary": "Want to wake up excited for what you get to do, rather than have to do? You can, by pursuing a different kind of wealth - by Blake Boles Read on Psyche",
-      "source": "Psyche",
-      "url": "https://psyche.co/guides/how-to-become-dirtbag-rich",
-      "published_at": "2026-12-16T11:00:00+00:00",
+      "title": "The search for dark matter",
+      "summary": "Something is holding galaxies together, and we know an awful lot about it, but we still don’t know what it actually is - by Aeon Video Watch on Aeon",
+      "source": "Aeon Essays",
+      "url": "https://aeon.co/videos/a-mystery-particle-hidden-black-holes-five-theories-of-dark-matter",
+      "published_at": "2026-12-17T11:01:00+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
       "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
       "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 17
+      "score": 16
+    },
+    {
+      "domain": "Nước & năng lượng",
+      "category": "water",
+      "title": "Washington State passes heat pump-forward commercial energy code - Facilities Dive",
+      "summary": "Washington State passes heat pump-forward commercial energy code Facilities Dive",
+      "source": "Google News Energy",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVEdOV1pKdDJhNXVuM29IeGlEX0xnZUI3TzV5V3BRbklEYTFHZ3Q0MnZGN1NKQS1Od1lVYUVwMnpVd2s1NGZIQlFUTEZFdW56UXNuWFpxOU5Hazg5ODFoZ0tiMUozSGVTVWlBYTRtbENkTjBXdGxYaXEtaXIzYnNpSU5ZM2hGQks0SGxfd2c0MTlmZGpaSURqUWRHdlp2cVotRnkxeHB2TUpNeEVH?oc=5",
+      "published_at": "2026-12-17T18:52:56+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 14
+    },
+    {
+      "domain": "Sách",
+      "category": "books",
+      "title": "Liberal absolutism",
+      "summary": "The great and misunderstood Louis Hartz warned that American liberalism, held as a national faith, leaves no room for dissent - by Harvey Neptune Read on Aeon",
+      "source": "Aeon Essays",
+      "url": "https://aeon.co/essays/louis-hartzs-critique-of-the-liberal-tradition-in-america",
+      "published_at": "2026-12-14T11:00:00+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 12
     }
   ],
   "themes": [
@@ -254,16 +314,23 @@
       "status": "Mẫu hình cần kiểm chứng",
       "reading": "Nhiều tin về giá, tiền tệ hoặc nguồn cung có thể cùng phản ánh áp lực chi phí. Cần kiểm tra chỉ số gốc, mốc thời gian và xem các bài có thực sự nói về cùng một cơ chế hay không.",
       "falsifier": "Bác bỏ giả thuyết nếu dữ liệu gốc không xác nhận diễn biến giá/nguồn cung hoặc các bài nói về thị trường và thời kỳ không liên quan.",
-      "evidence_count": 4,
-      "source_count": 2,
+      "evidence_count": 3,
+      "source_count": 3,
       "source_note": "Có nhiều nguồn trong batch",
       "evidence": [
         {
-          "title": "Tỷ giá trung tâm lên cao kỷ lục",
+          "title": "ECB raises interest rates again amid Iran war energy inflation",
+          "source": "Deutsche Welle World",
+          "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-all-1573-xml-mrss",
+          "published_at": "2026-12-17T14:54:00+00:00",
+          "summary": "The European Central Bank has raised its benchmark interest rates for the eurozone for the third time in 2026. It cited the \"energy shock that started in March\" amid the outbreak of conflict between Iran and the US."
+        },
+        {
+          "title": "Giá dầu, chứng khoán Mỹ cùng tăng mạnh",
           "source": "VnExpress Kinh doanh",
-          "url": "https://vnexpress.net/ty-gia-trung-tam-len-cao-ky-luc-5157157.html",
-          "published_at": "2026-12-17T05:17:43+00:00",
-          "summary": "Ngân hàng Nhà nước sáng nay nâng tỷ giá trung tâm thêm 10 đồng, lên 25.717 đồng, mức cao nhất từ trước tới nay, kéo theo giá USD ngân hàng và \"chợ đen\" tăng mạnh."
+          "url": "https://vnexpress.net/gia-dau-chung-khoan-my-cung-tang-manh-5157425.html",
+          "published_at": "2026-12-18T01:01:14+00:00",
+          "summary": "Mỗi thùng dầu thô tăng hơn 4% do Iran tấn công tàu dầu trong khu vực, trong khi cổ phiếu công nghệ giúp vực dậy Wall Street."
         },
         {
           "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
@@ -271,20 +338,6 @@
           "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-16T09:11:30+00:00",
           "summary": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said."
-        },
-        {
-          "title": "What is happening to UK prices?",
-          "source": "BBC Business",
-          "url": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-16T12:28:25+00:00",
-          "summary": "UK inflation rose in September, pushed up by higher petrol and diesel prices."
-        },
-        {
-          "title": "Pay growth fails to outstrip price rises for first time in more than three years",
-          "source": "BBC Business",
-          "url": "https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-15T08:44:20+00:00",
-          "summary": "Growth in regular earnings slowed to 3.4% in the three months to October and was unchanged once the impact of inflation is taken into account."
         }
       ]
     },
@@ -295,36 +348,36 @@
       "reading": "Các bài về mô hình, suy luận và công việc có thể cho thấy AI đang được đánh giá theo chi phí triển khai và kết quả vận hành, không chỉ theo khả năng trình diễn. Cần phân biệt nghiên cứu thử nghiệm với sản phẩm đã được triển khai.",
       "falsifier": "Bác bỏ nếu bài chỉ mô tả nghiên cứu hoặc tuyên bố của doanh nghiệp mà không có kết quả triển khai độc lập.",
       "evidence_count": 4,
-      "source_count": 1,
-      "source_note": "Chỉ một nguồn xuất bản trong batch",
+      "source_count": 3,
+      "source_note": "Có nhiều nguồn trong batch",
       "evidence": [
         {
-          "title": "ISACMoE: Modality-Specific Expert Adaptation with CSI-Anchored Selective Fusion for Multimodal Wireless Inference",
-          "source": "arXiv Machine Learning",
-          "url": "https://arxiv.org/abs/2612.25446",
-          "published_at": "2026-12-17T05:00:00+00:00",
-          "summary": "arXiv:2612.25446v1 Announce Type: new Abstract: Reliable connectivity for connected vehicles and autonomous robots depends on understanding how surrounding geometry and motion affect wireless propagation. Radar and LiDAR provide complementary observations of these conditions, yet incorporating their information into wireless inference remains challenging: independently pretrained communication and sensing encoders produce representations with different physical meanings, spatial structures, and "
+          "title": "Small pipes could be a big business—if Autofac can automate it",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+          "published_at": "2026-12-17T19:30:32+00:00",
+          "summary": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries […]"
         },
         {
-          "title": "A Closed-Form Per-Frequency Variance Term for the Ancestral Sampler of Blurring Diffusion",
-          "source": "arXiv Machine Learning",
-          "url": "https://arxiv.org/abs/2612.25401",
-          "published_at": "2026-12-17T05:00:00+00:00",
-          "summary": "arXiv:2612.25401v1 Announce Type: new Abstract: The ancestral sampler of a diffusion model draws each reverse step from the posterior of the forward process, with the network's estimate in the place of the clean image. Even with the exact denoiser, this step has the right mean and too little variance. By the law of total variance it drops the uncertainty that remains about the clean image, and the loss adds up when the steps are few. Existing corrections obtain that uncertainty from the network "
+          "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+          "source": "The Verge AI",
+          "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+          "published_at": "2026-12-16T22:15:17+00:00",
+          "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives, institutions are adding sections to policies specifically […]"
         },
         {
-          "title": "Hindsight Process Reward Modeling for Reinforcement Learning of Multi-turn LLM Agents",
-          "source": "arXiv Machine Learning",
-          "url": "https://arxiv.org/abs/2612.25436",
-          "published_at": "2026-12-17T05:00:00+00:00",
-          "summary": "arXiv:2612.25436v1 Announce Type: new Abstract: Process reward models (PRMs) are commonly employed to provide step-level rewards for training multi-turn LLM agents with reinforcement learning (RL). In this work, we show that process rewards are more effective for RL when labeled in hindsight by observing the full trajectory, including how it unfolds after the current step. However, prior PRM approaches observe only part of the trajectory or read it in the reverse direction, creating a mismatch b"
+          "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+          "published_at": "2026-12-17T17:00:00+00:00",
+          "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue."
         },
         {
-          "title": "Neural Posterior Inference by Bayesian-Informed Losses",
-          "source": "arXiv Machine Learning",
-          "url": "https://arxiv.org/abs/2612.25367",
-          "published_at": "2026-12-17T05:00:00+00:00",
-          "summary": "arXiv:2612.25367v1 Announce Type: new Abstract: Bayesian inverse problems provide principled image reconstruction together with posterior uncertainty estimates, but accurate inference often requires computationally expensive iterative solvers. We introduce a deterministic deeplearning framework that uses Bayesian-Informed losses during training and does not require precomputed reconstruction targets (ground truth). In the linear-Gaussian setting, our models learn both the Wiener posterior mean a"
+          "title": "AI Sandboxes: 120 sandboxing tools for AI agents",
+          "source": "Hacker News AI Discussions",
+          "url": "https://github.com/jamesmurdza/awesome-ai-sandboxes/",
+          "published_at": "2026-12-18T01:17:10+00:00",
+          "summary": "Article URL: https://github.com/jamesmurdza/awesome-ai-sandboxes/ Comments URL: https://news.ycombinator.com/item?id=50945634 Points: 2 # Comments: 0"
         }
       ]
     },
@@ -339,32 +392,32 @@
       "source_note": "Có nhiều nguồn trong batch",
       "evidence": [
         {
-          "title": "Cyber-attack live updates: Australians urged to only ‘buy what you need’ and resist panic-buying amid ‘challenging’ shortages",
+          "title": "‘Demonic activity is alive and well’: the exorcists of the Caribbean",
           "source": "The Guardian World",
-          "url": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
-          "published_at": "2026-12-17T05:38:40+00:00",
-          "summary": "Follow the latest news about data breaches today Australia cyber-attacks: what we know so far Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast Parliamentary inquiry weighing up Australia’s preparedness in face of crises Liberal senator Dave Sharma , who is the deputy chair of a parliamentary inquiry into the nation’s civil preparedness and resilience, said diversity of supply was importa"
+          "url": "https://www.theguardian.com/world/2026/dec/17/exorcists-caribbean-christianity-demonic-activity-possession",
+          "published_at": "2026-12-17T11:00:40+00:00",
+          "summary": "Traditional beliefs sit alongside Christianity and other faiths, with widespread idea of deliverance from spiritual oppression and possession Perched above Castries, St Lucia’s capital, and wrapped in lush green foliage, Fr Lambert St Rose’s rectory could easily be mistaken for a tranquil holiday retreat. Yet for the desperate people who arrive here, hoping to be delivered from what they believe to be demonic possession, it is a battleground. Sitting on his yellow-painted veranda, a brown cross "
         },
         {
-          "title": "In search of a definition of importance: Do attributions capture it?",
-          "source": "arXiv Machine Learning",
-          "url": "https://arxiv.org/abs/2612.25620",
-          "published_at": "2026-12-17T05:00:00+00:00",
-          "summary": "arXiv:2612.25620v1 Announce Type: new Abstract: Attribution methods are extensively used to identify which parts of the input are important for a model's decision. However, despite recent efforts there is still no consensus on what exactly they capture and how to evaluate them. We start addressing this problem by explicitly modelling the implicit assumptions that sit at the foundation of attribution methods. We define two types of importance contributions an input region can have. We then create"
+          "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
+          "published_at": "2026-12-17T21:58:47+00:00",
+          "summary": "The new civilian police force is a step towards security arrangements to replace Hamas rule in the territory Donald Trump’s Board of Peace and a US-backed Palestinian administration have signed an agreement with ⁠Egypt to train a new ⁠civilian police force ​for Gaza, the board said on Thursday, a step toward establishing security arrangements to replace Hamas rule of the war-ravaged territory. The US-backed National Committee for the Administration of Gaza (NCAG), established ⁠to take over the t"
         },
         {
-          "title": "Motor Imagery EEG Signal Classification Using Machine Learning for Brain-Computer Interfaces: A Comparative Analysis",
-          "source": "arXiv Machine Learning",
-          "url": "https://arxiv.org/abs/2612.25547",
-          "published_at": "2026-12-17T05:00:00+00:00",
-          "summary": "arXiv:2612.25547v1 Announce Type: new Abstract: This paper focuses on the classification of motor imagery for EEG-based brain-computer interface (BCI) applications using machine learning. This technology will assist patients with motor disabilities, support rehabilitation and diagnosis, and open the path to future human-computer interactions. This paper presents a comprehensive comparative analysis of six different models with the combination of deep learning and traditional machine learning mod"
+          "title": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
+          "published_at": "2026-12-16T16:31:39+00:00",
+          "summary": "Delayed report claims United Arab Emirates armed factions and mercenaries in defiance of UN arms embargo The UK mission at the United Nations in New York is pressing for the urgent publication of a report prepared by UN weapons experts asserting that the United Arab Emirates has been arming factions and mercenaries in the Sudan civil war in defiance of a UN arms embargo. The report was completed in August and contains authoritative accounts of the brutality shown by the UAE-backed Rapid Support "
         },
         {
-          "title": "Capturing High-Frequency Features Using HF-Boost Based Spectrally Adaptive Physics-Informed Neural Networks",
-          "source": "arXiv Machine Learning",
-          "url": "https://arxiv.org/abs/2612.25426",
-          "published_at": "2026-12-17T05:00:00+00:00",
-          "summary": "arXiv:2612.25426v1 Announce Type: new Abstract: Neural networks are known to exhibit spectral bias, often learning low-frequency components faster than high-frequency components. This limitation is especially important in scientific machine learning, where sharp gradients, boundary layers, shocks, and oscillatory solutions may carry substantial high-frequency content. We propose HF-Boost, a spectrally adaptive physics-informed neural network (PINN) training strategy that monitors the PDE residua"
+          "title": "Why is the world so worried about China’s control of rare earths?",
+          "source": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
+          "published_at": "2026-12-17T11:00:00+00:00",
+          "summary": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right, the international political order hinges in part on lanthanide metals—did you have that on your 2026 bingo card? (Lanthanides…"
         }
       ]
     },
@@ -379,32 +432,32 @@
       "source_note": "Chỉ một nguồn xuất bản trong batch",
       "evidence": [
         {
-          "title": "Tỷ giá trung tâm lên cao kỷ lục",
+          "title": "VinFast ký hợp tác với 41 đối tác quốc tế",
           "source": "VnExpress Kinh doanh",
-          "url": "https://vnexpress.net/ty-gia-trung-tam-len-cao-ky-luc-5157157.html",
-          "published_at": "2026-12-17T05:17:43+00:00",
-          "summary": "Ngân hàng Nhà nước sáng nay nâng tỷ giá trung tâm thêm 10 đồng, lên 25.717 đồng, mức cao nhất từ trước tới nay, kéo theo giá USD ngân hàng và \"chợ đen\" tăng mạnh."
+          "url": "https://vnexpress.net/vinfast-ky-hop-tac-voi-41-doi-tac-quoc-te-5157124.html",
+          "published_at": "2026-12-18T03:00:00+00:00",
+          "summary": "VinFast ký biên bản ghi nhớ với 41 đối tác từ 15 quốc gia, nhằm mở rộng mạng lưới kinh doanh, nâng cao năng lực và chất lượng dịch vụ hậu mãi trên toàn cầu."
         },
         {
-          "title": "Bitcoin giảm mạnh hơn tiền số khác",
+          "title": "Mắc kẹt vì trung bình giá cổ phiếu",
           "source": "VnExpress Kinh doanh",
-          "url": "https://vnexpress.net/bitcoin-giam-manh-hon-tien-so-khac-5157078.html",
-          "published_at": "2026-12-17T04:07:33+00:00",
-          "summary": "Bitcoin mất 26% giá trị từ đầu tháng 12, lần đầu sau 3 năm giảm mạnh hơn Ether, Cardano và nhiều tiền số thường biến động lớn hơn trong các đợt thị trường đi xuống."
+          "url": "https://vnexpress.net/mac-ket-vi-trung-binh-gia-co-phieu-5157395.html",
+          "published_at": "2026-12-17T23:00:00+00:00",
+          "summary": "Cổ phiếu càng giảm, nhiều nhà đầu tư càng muốn mua thêm để sớm \"về bờ\", nhưng kết quả thực tế không phải lúc nào cũng như dự tính."
         },
         {
-          "title": "Thị trường trái phiếu doanh nghiệp vẫn sôi động dù lãi suất cao",
+          "title": "Lãi suất tại Nhật Bản lên cao nhất 31 năm",
           "source": "VnExpress Kinh doanh",
-          "url": "https://vnexpress.net/thi-truong-trai-phieu-doanh-nghiep-van-soi-dong-du-lai-suat-cao-5155711.html",
-          "published_at": "2026-12-17T00:00:00+00:00",
-          "summary": "Các doanh nghiệp, chủ yếu là các ngân hàng và công ty bất động sản, vẫn ồ ạt phát hành trái phiếu trong bối cảnh lãi suất cao."
+          "url": "https://vnexpress.net/lai-suat-tai-nhat-ban-len-cao-nhat-31-nam-5157521.html",
+          "published_at": "2026-12-18T04:21:23+00:00",
+          "summary": "Ngày 18/12, Ngân hàng Trung ương Nhật Bản (BOJ) nâng lãi suất tham chiếu từ 1,25% lên 1,5%."
         },
         {
-          "title": "Quýt Trung Quốc về Việt Nam, rẻ chưa từng có",
+          "title": "Ông Trump có thể hoãn áp thuế 50% với ôtô Canada",
           "source": "VnExpress Kinh doanh",
-          "url": "https://vnexpress.net/quyt-trung-quoc-ve-viet-nam-re-chua-tung-co-5156428.html",
-          "published_at": "2026-12-16T17:04:00+00:00",
-          "summary": "Quýt Trung Quốc bán tại Việt Nam chỉ 25.000-30.000 đồng một kg, thấp hơn năm ngoái và rẻ nhất trong các dòng quýt trên thị trường."
+          "url": "https://vnexpress.net/ong-trump-co-the-hoan-ap-thue-50-voi-oto-canada-5157461.html",
+          "published_at": "2026-12-18T03:46:08+00:00",
+          "summary": "Mỹ có thể lùi thời hạn nâng thuế với ôtô Canada lên 50%, dự kiến áp dụng vào ngày 1/1, nếu đàm phán có tiến triển."
         }
       ]
     }
@@ -414,50 +467,50 @@
       "category": "ai",
       "domain": "AI & công nghệ",
       "items": 40,
-      "usable": 40,
-      "sources": 9
+      "usable": 39,
+      "sources": 8
     },
     {
       "category": "world",
       "domain": "Thế giới",
       "items": 65,
       "usable": 65,
-      "sources": 8
+      "sources": 10
     },
     {
       "category": "vietnam",
       "domain": "Việt Nam",
-      "items": 26,
-      "usable": 26,
-      "sources": 2
+      "items": 10,
+      "usable": 10,
+      "sources": 1
     },
     {
       "category": "water",
       "domain": "Nước & năng lượng",
-      "items": 0,
-      "usable": 0,
-      "sources": 0
+      "items": 2,
+      "usable": 2,
+      "sources": 2
     },
     {
       "category": "football",
       "domain": "Arsenal & Premier League",
-      "items": 12,
-      "usable": 12,
-      "sources": 1
+      "items": 19,
+      "usable": 19,
+      "sources": 3
     },
     {
       "category": "books",
       "domain": "Sách",
-      "items": 6,
-      "usable": 6,
-      "sources": 4
+      "items": 3,
+      "usable": 3,
+      "sources": 2
     },
     {
       "category": "creator",
       "domain": "Sáng tạo nội dung",
-      "items": 1,
-      "usable": 1,
-      "sources": 1
+      "items": 11,
+      "usable": 11,
+      "sources": 6
     },
     {
       "category": "trends",
@@ -469,92 +522,26 @@
   ],
   "links": [
     {
-      "a": "Cyber-attack live updates: Australians urged to only ‘buy what you need’ and resist panic-buying amid ‘challenging’ shortages",
-      "b": "ISACMoE: Modality-Specific Expert Adaptation with CSI-Anchored Selective Fusion for Multimodal Wireless Inference",
+      "a": "Coles urges Christmas grocery shopping be done by Monday amid fears over already stretched supply lines",
+      "b": "Show HN: AI Code Review – open-source PR reviewer where a verifier argues back",
       "terms": [
-        "challenging",
-        "different"
+        "different",
+        "news",
+        "your"
       ],
       "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
     },
     {
-      "a": "Australians should ‘only buy what they require’ to avoid shortages after cyber-attacks, Tony Burke says",
-      "b": "A Laboratory Model for Studying a Simplified Transformer",
+      "a": "‘Demonic activity is alive and well’: the exorcists of the Caribbean",
+      "b": "Small pipes could be a big business—if Autofac can automate it",
       "terms": [
-        "more",
-        "than"
-      ],
-      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
-    },
-    {
-      "a": "Australians should ‘only buy what they require’ to avoid shortages after cyber-attacks, Tony Burke says",
-      "b": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
-      "terms": [
-        "continue",
-        "government",
-        "online",
-        "reading"
-      ],
-      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
-    },
-    {
-      "a": "Australians should ‘only buy what they require’ to avoid shortages after cyber-attacks, Tony Burke says",
-      "b": "Man Utd target Schlotterbeck move - Thursday's gossip",
-      "terms": [
-        "more",
-        "thursday"
-      ],
-      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
-    },
-    {
-      "a": "ISACMoE: Modality-Specific Expert Adaptation with CSI-Anchored Selective Fusion for Multimodal Wireless Inference",
-      "b": "Queensland health service apologises after wrong body buried due to hospital mix-up",
-      "terms": [
-        "expert",
-        "state"
-      ],
-      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
-    },
-    {
-      "a": "ISACMoE: Modality-Specific Expert Adaptation with CSI-Anchored Selective Fusion for Multimodal Wireless Inference",
-      "b": "These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They?",
-      "terms": [
-        "challenging",
-        "these"
-      ],
-      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
-    },
-    {
-      "a": "A Laboratory Model for Studying a Simplified Transformer",
-      "b": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
-      "terms": [
-        "study",
-        "work"
-      ],
-      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
-    },
-    {
-      "a": "Queensland health service apologises after wrong body buried due to hospital mix-up",
-      "b": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
-      "terms": [
-        "continue",
-        "government",
-        "reading"
+        "capital",
+        "could"
       ],
       "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
     }
   ],
   "domain_notes": [
-    {
-      "domain": "Nước & năng lượng",
-      "status": "Thiếu dữ liệu",
-      "note": "Chỉ 0 mục có tóm tắt dùng được; không tạo kết luận mạnh."
-    },
-    {
-      "domain": "Sáng tạo nội dung",
-      "status": "Thiếu dữ liệu",
-      "note": "Chỉ 1 mục có tóm tắt dùng được; không tạo kết luận mạnh."
-    },
     {
       "domain": "Google Trends",
       "status": "Thiếu dữ liệu",

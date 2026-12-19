@@ -1,154 +1,154 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T05:25:14.345039+00:00",
-  "input_generated_at": "2026-12-18T05:25:14.282220+00:00",
+  "generated_at": "2026-12-19T05:13:00.671153+00:00",
+  "input_generated_at": "2026-12-19T05:13:00.613709+00:00",
   "method": "Quy tắc miễn phí: loại trùng URL/tiêu đề, ưu tiên mục có tóm tắt và link nguồn. Không dùng LLM; diễn giải chỉ là khung kiểm chứng, không phải phân tích chuyên gia.",
   "items_in": 150,
-  "items_after_dedup": 150,
+  "items_after_dedup": 148,
   "signals": [
     {
-      "domain": "Thế giới",
-      "category": "world",
-      "title": "Coles urges Christmas grocery shopping be done by Monday amid fears over already stretched supply lines",
-      "summary": "Supermarket says ‘Christmas shopping experience may look different’ after Woolworths hack, as NAB says online banking issue unrelated to cyber-attacks on Australian businesses Australia cyber-attacks: what we know so far Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast Coles has urged customers to get their Christmas grocery shopping done this weekend, as supply lines are stretched even further while Woolworths struggles to recover from cyber-attacks . About 30% more milk, bread and fresh produce was being pushed into Coles stores ahead of the pre-Christmas weekend, which the company said was traditionally one of the busiest shopping weekends of the year. Continue reading...",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/business/2026/dec/18/coles-urges-christmas-grocery-shopping-by-monday-stretched-supply-lines-woolworths-cyber-attacks",
-      "published_at": "2026-12-18T04:02:24+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 37
-    },
-    {
-      "domain": "Thế giới",
-      "category": "world",
-      "title": "‘Demonic activity is alive and well’: the exorcists of the Caribbean",
-      "summary": "Traditional beliefs sit alongside Christianity and other faiths, with widespread idea of deliverance from spiritual oppression and possession Perched above Castries, St Lucia’s capital, and wrapped in lush green foliage, Fr Lambert St Rose’s rectory could easily be mistaken for a tranquil holiday retreat. Yet for the desperate people who arrive here, hoping to be delivered from what they believe to be demonic possession, it is a battleground. Sitting on his yellow-painted veranda, a brown cross hanging above his head, St Rose explains why he believes there is a mounting war between a divine God and satanic forces intent on destroying human beings. “I have seen a woman transform into a pig, right before my eyes,” he says. Satan, he adds, has the ability to “incarnate himself” in a human being. Continue reading...",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/world/2026/dec/17/exorcists-caribbean-christianity-demonic-activity-possession",
-      "published_at": "2026-12-17T11:00:40+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 37
-    },
-    {
       "domain": "AI & công nghệ",
       "category": "ai",
-      "title": "Show HN: AI Code Review – open-source PR reviewer where a verifier argues back",
-      "summary": "A self-hosted PR reviewer for GitHub and Bitbucket. You comment /ai-review on a pull request; four agents (security, correctness, reliability, bloat) review it, then a separate model tries to prove each finding wrong before anything is posted. It also learns from your replies: answer a finding with \"by design\" or \"won't fix\" and it isn't raised again, on that pull request or (with a database) on later ones. Repeated findings from different agents are merged into one comment. Works with Claude, GPT, Gemini or a local model via Ollama. MIT. Early release, so feedback is very welcome. Github: https://github.com/hemanth1999k/ai-code-review Comments URL: https://news.ycombinator.com/item?id=50946214 Points: 1 # Comments: 0",
+      "title": "Ask HN: Do frontier labs make their AI more stupid before relaeses? If yes how?",
+      "summary": "I am a masters student in Data Science currently working on my thesis. I use LLMs during the whole process. Meaning I plan experiments to evaluate my methods and also let the AI write analysis tools in order to analyze it. The model I mostly used in the last 6 weeks was Opis 5.5. From my perspective it was really on point in the first weeks of usage while it recently dropped significantly in ability (understanding tasks, understand research direction, setup of experiments). Further it was misunderstanding certain results of my experiments which never happened before. I have experienced similar behavior with other models, did you experience as well and if yes do you know how labs would typically enforce such behavior? Meaning getting a model that still kinda feel like the old one but subliminally being worse? Comments URL: https://news.ycombinator.com/item?id=50958895 Points: 2 # Comments: 3",
       "source": "Hacker News AI Discussions",
-      "url": "https://hemanth1999k.github.io/ai-code-review/",
-      "published_at": "2026-12-18T02:37:38+00:00",
+      "url": "https://news.ycombinator.com/item?id=50958895",
+      "published_at": "2026-12-18T23:23:35+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
       "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
       "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 36
+      "score": 37
     },
     {
       "domain": "Thế giới",
       "category": "world",
-      "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
-      "summary": "The new civilian police force is a step towards security arrangements to replace Hamas rule in the territory Donald Trump’s Board of Peace and a US-backed Palestinian administration have signed an agreement with ⁠Egypt to train a new ⁠civilian police force ​for Gaza, the board said on Thursday, a step toward establishing security arrangements to replace Hamas rule of the war-ravaged territory. The US-backed National Committee for the Administration of Gaza (NCAG), established ⁠to take over the territory’s administration from Hamas, opened recruitment for the new police force in February, drawing about 2,000 applications within hours. Continue reading...",
+      "title": "Guardian publishes US government records on RFK Jr’s trip to Samoa",
+      "summary": "Kennedy said his 2019 Samoa trip ‘had nothing to do with vaccines’. Now his testimony is subject of Senate inquiry RFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit it Robert F Kennedy Jr traveled to Samoa in May and June 2019, when he was chair and chief legal counsel of one of the world’s leading anti-vaccine groups, Children’s Health Defense. Months later, a measles outbreak killed 83 people in the Pacific island country, mostly children under the age of five who had not received a vaccine. Years later, after Donald Trump picked Kennedy to lead the US Department of Health and Human Services, US senators grilled Kennedy about the visit during his confirmation hearing. The senators presented concerns first raised by public health experts and government officials who said Kennedy poured fuel on the fire of an anti-vaccination crisis. January Foia production February Foia production April Foia production May Foia production June Foia production July Foia production August Foia production September Foia production October Foia production November Foia production Complaint filed by Reporters Committee on behalf of the AP and Smith Foia request and co",
       "source": "The Guardian World",
-      "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
-      "published_at": "2026-12-17T21:58:47+00:00",
+      "url": "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip",
+      "published_at": "2026-12-18T17:58:54+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
       "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
       "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 34
+      "score": 37
+    },
+    {
+      "domain": "Thế giới",
+      "category": "world",
+      "title": "Record rainfall in Florida and snowfall in China after earthquake cause chaos",
+      "summary": "Tornadoes swept across eastern US, while blizzards in Gansu province added to challenges for displaced people A big storm system swept across the eastern US on Monday and Tuesday, bringing heavy rainfall, strong winds and some tornadoes, with Florida among the hardest hit. The National Weather Service issued 10 severe thunderstorm warnings and 11 tornado warnings across Florida on Monday, mainly affecting central and northern parts of the state, although three warnings were also issued for south Florida. An EF0 tornado (one measuring 0 on the Enhanced Fujita scale) touched down in Port Orange, causing minor damage to several homes. Heavy rainfall also triggered flood warnings along several rivers, with some areas north of Tampa receiving up to 25cm (10in) of rain. Vehicles were left stranded in flood water along US Route 19 in Holiday. Continue reading...",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake",
+      "published_at": "2026-12-18T11:17:06+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 37
+    },
+    {
+      "domain": "Thế giới",
+      "category": "world",
+      "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+      "summary": "In his Mar-a-Lago meeting with Lee Jae Myung, the US president also said he planned to meet with North Korea’s Kim Jong-un ‘sometime next year’ Donald Trump warned South Korea’s president that he would pull American troops out of the country unless Seoul reduces the US trade deficit and takes more of the financial burden, as he also teased a future meeting with North Korean leader Kim Jong-un. During a meeting at his Mar-a-Lago estate with president Lee Jae Myung, Trump repeated a threat he has made since his first term , but was more explicit – offering public comments that appeared to use removing US troops as a negotiating tactic with South Korea in hopes of reducing a trade deficit. Continue reading...",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+      "published_at": "2026-12-19T01:17:07+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 35
     },
     {
       "domain": "AI & công nghệ",
       "category": "ai",
-      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-      "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's […]",
+      "title": "Nvidia will charge $5 per GPU-hour to rent AI servers",
+      "summary": "Article URL: https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-will-charge-usd5-per-gpu-hour-to-rent-ai-servers-to-its-customers-instead-of-selling-them-to-curb-smuggling-to-china-cloud-providers-will-get-a-cut-of-usd3-per-hour-and-profit-sharing-above-usd8-but-nvidia-reportedly-retains-hardware-ownership Comments URL: https://news.ycombinator.com/item?id=50961631 Points: 1 # Comments: 0",
+      "source": "Hacker News AI Discussions",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-will-charge-usd5-per-gpu-hour-to-rent-ai-servers-to-its-customers-instead-of-selling-them-to-curb-smuggling-to-china-cloud-providers-will-get-a-cut-of-usd3-per-hour-and-profit-sharing-above-usd8-but-nvidia-reportedly-retains-hardware-ownership",
+      "published_at": "2026-12-19T05:02:02+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 25
+    },
+    {
+      "domain": "AI & công nghệ",
+      "category": "ai",
+      "title": "ChatGPT’s Skydive voice control is now on Windows",
+      "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at […]",
       "source": "The Verge AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-      "published_at": "2026-12-18T02:01:55+00:00",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "published_at": "2026-12-18T23:04:08+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
       "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
       "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 24
-    },
-    {
-      "domain": "AI & công nghệ",
-      "category": "ai",
-      "title": "Small pipes could be a big business—if Autofac can automate it",
-      "summary": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries […]",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
-      "published_at": "2026-12-17T19:30:32+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 24
-    },
-    {
-      "domain": "Arsenal & Premier League",
-      "category": "football",
-      "title": "Man City put three past Austria Vienna but miss out on top four",
-      "summary": "Manchester City beat Austria Vienna 3-0 in their final fixture of the league phase, but results elsewhere mean they fail to reach the Champions League quarter-finals automatically, instead now facing a two-legged play-off to reach the last eight.",
-      "source": "BBC Sport Football",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c6pqrrevpzw1o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T10:02:11+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 20
+      "score": 23
     },
     {
       "domain": "Sáng tạo nội dung",
       "category": "creator",
-      "title": "Europe Tonight: Kyiv clears crucial EU accession hurdle as Brussels hits TikTok with record €1.91bn fine",
-      "summary": "Zelenskyy is in Brussels for talks on €45bn in EU aid and air defences as Hungary and Slovakia lift their vetoes on Ukraine's accession talks. Plus, Maria Tadeo grills India's trade minister on Russia ties, and the EU hits TikTok with a record €1.91bn fine.",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/17/europe-tonight-kyiv-clears-crucial-eu-accession-hurdle-as-brussels-hits-tiktok-with-record",
-      "published_at": "2026-12-17T17:01:31+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 20
-    },
-    {
-      "domain": "Sáng tạo nội dung",
-      "category": "creator",
-      "title": "In this guest thread, @ethbeat_org offers an overview of privacy on Ethereum: ,\"Curves are breaking!! …or at least weakening. Our encryption math is losing parts of its magic, chipped away slowly, then rapidly, by the alien intelligence emerging from our silico - X",
-      "summary": "In this guest thread, @ethbeat_org offers an overview of privacy on Ethereum: ,\"Curves are breaking!! …or at least weakening. Our encryption math is losing parts of its magic, chipped away slowly, then rapidly, by the alien intelligence emerging from our silico X",
+      "title": "This whole thread is a must read from a world-leading interpretability expert, on why he is quitting Google. In brief, the AI industry’s safety efforts are in a shambles and lagging far behind capabilities. What’s jarring is the limp policy recommendation to “slow the - X",
+      "summary": "This whole thread is a must read from a world-leading interpretability expert, on why he is quitting Google. In brief, the AI industry’s safety efforts are in a shambles and lagging far behind capabilities. What’s jarring is the limp policy recommendation to “slow the X",
       "source": "Google News X Threads & Creator Discussions",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9GU1RjU1Y2YkRyWGtPWWVFX252ZGdvckxYRzFqcVVaY1hKTE9lSnh4TVZvQzVDclFqQkRWU3pjZ3MzeDFlcHg5VHVjQXA4VEtrMzhsbTZPTmlUY3hkMEE?oc=5",
-      "published_at": "2026-12-17T16:14:15+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1xVmtYSDEyQ3hXOExIaVN6MTNmeFl1NFQtUlVFRGZvdUZmZ1lTRVpCNklYUTc4dkhnWFEzdFRJZkNpUFhZNWpNd3RrclFwaHlZeE5rWlpMUm1BaFNlVmc?oc=5",
+      "published_at": "2026-12-18T20:57:04+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
       "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
       "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 20
+      "score": 21
     },
     {
       "domain": "Arsenal & Premier League",
       "category": "football",
-      "title": "Man Utd target defender Simakan - Friday's gossip",
-      "summary": "Manchester United target defender Mohamed Simakan, but are likely to miss out on Jean-Philippe Mateta, while Juventus are also keen on Mateta, and Mateo Kovacic is on AC Milan's radar.",
+      "title": "'Irritated and angry' - Frank's notes reveal player welfare worries",
+      "summary": "Crystal Palace manager Thomas Frank says he got \"irritated and angry\" when seeing his side's fixture schedule after they reached the semi-finals of the EFL Cup, bringing notes to highlight the issue of player welfare.",
       "source": "BBC Sport Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm9d77xzz644o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T21:24:52+00:00",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmlydy6k1512o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-18T16:35:49+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 19
+    },
+    {
+      "domain": "Việt Nam",
+      "category": "vietnam",
+      "title": "316 vị trí việc làm viên chức dự kiến áp dụng từ 1/1/2027",
+      "summary": "Bộ Nội vụ đề xuất áp dụng thống nhất 316 vị trí việc làm viên chức trong các đơn vị sự nghiệp công lập từ trung ương đến địa phương, gồm 39 vị trí quản lý, 212 chuyên môn, nghiệp vụ và 65 hỗ trợ.",
+      "source": "VnExpress Thời sự",
+      "url": "https://vnexpress.net/316-vi-tri-viec-lam-vien-chuc-du-kien-ap-dung-tu-1-1-2027-5157684.html",
+      "published_at": "2026-12-18T17:00:00+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 18
+    },
+    {
+      "domain": "Việt Nam",
+      "category": "vietnam",
+      "title": "Sẽ ban hành quy định giảm phạt tiền lỗi giao thông nhẹ trong quý I/2027",
+      "summary": "Phó thủ tướng Thường trực Phạm Gia Túc giao Bộ Công an nghiên cứu sửa đổi Nghị định 168 theo hướng giảm áp dụng phạt tiền với lỗi giao thông nhẹ, trình Chính phủ ban hành trong quý I/2027.",
+      "source": "VnExpress Thời sự",
+      "url": "https://vnexpress.net/se-ban-hanh-quy-dinh-giam-phat-tien-loi-giao-thong-nhe-trong-quy-i-2027-5157757.html",
+      "published_at": "2026-12-18T12:39:10+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -159,26 +159,11 @@
     {
       "domain": "Arsenal & Premier League",
       "category": "football",
-      "title": "Sutton's predictions v Mr Blobby & The Wild Things",
-      "summary": "BBC Sport football expert Chris Sutton takes on Mr Blobby and rock band The Wild Things, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures.",
+      "title": "Frank 'irritated and angry' as Palace face 14 matches in 45 days",
+      "summary": "Thomas Frank says he is \"irritated and angry\" about Crystal Palace's upcoming schedule as the manager arrives at Friday's news conference armed with sheets of A4 paper to highlight player welfare issues.",
       "source": "BBC Sport Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ck9870ey46d1o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T17:35:39+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 18
-    },
-    {
-      "domain": "Sáng tạo nội dung",
-      "category": "creator",
-      "title": "LIVE THREAD: Follow along on Inside The Double T for live updates as Thomas Castellanos' legal team seeks a 3 p.m. CT emergency TRO hearing in Lubbock County #WreckEm 🔗 https://t.co/SWec2TIBOW [On3+] - X",
-      "summary": "LIVE THREAD: Follow along on Inside The Double T for live updates as Thomas Castellanos' legal team seeks a 3 p.m. CT emergency TRO hearing in Lubbock County #WreckEm 🔗 https://t.co/SWec2TIBOW [On3+] X",
-      "source": "Google News X Threads & Creator Discussions",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5XRmpZM1hEVnlqV2xiSUx3aC1URGg0cU5KSy1fX0JxTll1d1FxMFJZZGQyQjNKZGdTbUhjLW5reXJ5cEw4NDVIaVVFMDFGeWNUSlJFOWRrd29CbzdLMDhHSjhTQnhRNkE?oc=5",
-      "published_at": "2026-12-17T20:44:01+00:00",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cjkgkgwvv9yko?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-18T16:30:08+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -204,11 +189,11 @@
     {
       "domain": "Việt Nam",
       "category": "vietnam",
-      "title": "Vietravel Airlines đổi tên",
-      "summary": "Vietravel Airlines do ông Đỗ Vinh Quang, con trai bầu Hiển, làm Chủ tịch HĐQT vừa đổi tên thành Viet Phoenix Air, sau hai năm về tay hệ sinh thái T&T.",
-      "source": "VnExpress Kinh doanh",
-      "url": "https://vnexpress.net/vietravel-airlines-doi-ten-5157503.html",
-      "published_at": "2026-12-18T03:29:39+00:00",
+      "title": "Dãy nhà đổ sập, trơ khung sau vụ cháy ở Cần Thơ",
+      "summary": "6 căn nhà gồm cửa hàng điện thoại, tiệm thuốc tây, tạp hóa và cửa hàng phụ tùng xe máy ở khu vực chợ Trung An đổ sập, trơ khung sắt sau vụ cháy, sáng 19/12.",
+      "source": "VnExpress Thời sự",
+      "url": "https://vnexpress.net/day-nha-do-sap-tro-khung-sau-vu-chay-o-can-tho-5157838.html",
+      "published_at": "2026-12-19T04:45:40+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -217,13 +202,13 @@
       "score": 17
     },
     {
-      "domain": "Việt Nam",
-      "category": "vietnam",
-      "title": "VinFast ký hợp tác với 41 đối tác quốc tế",
-      "summary": "VinFast ký biên bản ghi nhớ với 41 đối tác từ 15 quốc gia, nhằm mở rộng mạng lưới kinh doanh, nâng cao năng lực và chất lượng dịch vụ hậu mãi trên toàn cầu.",
-      "source": "VnExpress Kinh doanh",
-      "url": "https://vnexpress.net/vinfast-ky-hop-tac-voi-41-doi-tac-quoc-te-5157124.html",
-      "published_at": "2026-12-18T03:00:00+00:00",
+      "domain": "Arsenal & Premier League",
+      "category": "football",
+      "title": "Nyoni - the teenage midfielder who saved Liverpool a fortune",
+      "summary": "Liverpool's teenage midfielder Trey Nyoni discusses how he has exceeded his own expectations this season, scoring the \"perfect goal\" and working under Andoni Iraola.",
+      "source": "BBC Sport Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm70221j90ypo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-18T17:19:03+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -232,13 +217,13 @@
       "score": 17
     },
     {
-      "domain": "Việt Nam",
-      "category": "vietnam",
-      "title": "Người dân có thể được vay tối đa 400 triệu từ công ty tài chính",
-      "summary": "Ngân hàng Nhà nước đề xuất nâng trần cho vay tiêu dùng đối với một khách hàng tại tổ chức tín dụng phi ngân hàng lên 400 triệu đồng, gấp 4 lần hiện tại.",
-      "source": "VnExpress Kinh doanh",
-      "url": "https://vnexpress.net/nguoi-dan-co-the-duoc-vay-toi-da-400-trieu-tu-cong-ty-tai-chinh-5157484.html",
-      "published_at": "2026-12-18T02:54:18+00:00",
+      "domain": "Sáng tạo nội dung",
+      "category": "creator",
+      "title": "‘Star Wars: Ahsoka’ creator Dave Filoni goes deep on exploring the impact of Anakin Skywalker on season 2 and how much we will see the fallen Jedi. https://t.co/mB5Qom20q7 - X",
+      "summary": "‘Star Wars: Ahsoka’ creator Dave Filoni goes deep on exploring the impact of Anakin Skywalker on season 2 and how much we will see the fallen Jedi. https://t.co/mB5Qom20q7 X",
+      "source": "Google News X Threads & Creator Discussions",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE12M1VST1FvTWlKdEdGd1FvTWNRZU1YYnhlUmVrcE9nOW1CbnJyT3BNaERMV1ZpNi1YWFljWGRBV0JiQUNQRXM2ZWdWd0NGMjloZmhaQUl3?oc=5",
+      "published_at": "2026-12-18T18:03:43+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -247,34 +232,49 @@
       "score": 17
     },
     {
-      "domain": "Nước & năng lượng",
-      "category": "water",
-      "title": "Three Distinct Water Needs, Three New Solutions: iSpring Water Systems Unveils Its Latest Water Treatment Systems - The Manila Times",
-      "summary": "Three Distinct Water Needs, Three New Solutions: iSpring Water Systems Unveils Its Latest Water Treatment Systems The Manila Times",
-      "source": "Google News Water Technology",
-      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxObXhhYjVpc0FXb0lWVGRkN1FOc2hXa2RzZ0lZZ2RtZHEzdFM0bE14VHpjYm5OU0ZUcld2RVllMDdMbExXYk5ORHhYZ1lBb2taVWc3ZFZJWkNmYVQ4QjNWY0QxYlpNVUczQ0lLcG9zZUtacjdZRVBRX0ZFYlpHQUNWXzZQWHlYY2pFOXZqYmlYTkN2aGwzbFIzbHlDSS15S1ludDZJOTZXdkVfblhtc2J4R0NnSVUzZWdtLXZDY01EX19iaUhoRGZ0OXhnUEpfVmtRc0ZyUHl2M1lQYXhCVHprMWFQVm5yWE1lOFZadHJfVFhxN3htclhkdmxzZ0pPSU8yeGdscTEteGR0YXpEZ25XYkljVdIBmAJBVV95cUxPczBLWUtSZk5aamNGRG9UYmc2UEtqYzMycGwwT3dzNVRqaXpCU29VcHQ2bjl0bWFFYThOa09OZUIxdi1xMTcxbWRaWHNteXdBVnBBZTgzYTJRZktpWmRfSVNXcGFkenBycFh5U1FBX1hwazlFcDhTY25nWkJPV0p6T2Vuc2NRaU5PWXN3QWRHTlRxVGdhYUlwQkxsdnlXRWpqbXB1T1ZRTTBCNVpOdkJQNEFMUGJmNWFNcldSOTUwdU5CYkNlLTdoUTlrTzRnVHZlMHJOTHZ1QXJWV3lrNEp2NExDeU5JdVQzbWJ6ZlRMV2gtbURBWTd3ejdxNmZELVpsMWZRVTNFSlNEbmNFNmVHRHhCdjhXY2Ja?oc=5",
-      "published_at": "2026-12-17T12:50:12+00:00",
+      "domain": "Sáng tạo nội dung",
+      "category": "creator",
+      "title": "#StarWars: Ahsoka creator Dave Filoni goes deep on exploring the impact of Anakin Skywalker on season 2 and how much we will see the fallen Jedi. https://t.co/BgGjmMHgTw - X",
+      "summary": "#StarWars: Ahsoka creator Dave Filoni goes deep on exploring the impact of Anakin Skywalker on season 2 and how much we will see the fallen Jedi. https://t.co/BgGjmMHgTw X",
+      "source": "Google News X Threads & Creator Discussions",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBrUUpzVzJDSmhjNnVzdXp6UDZuVzd0dVlvejZ1bnFIMGVHZl9rSTIxTkYzRUNNU2VLU2g1UEgyM0hzaVQ1YzR6V3hjU015eXJDLVVKUUtTUjRVcktmZGUtNw?oc=5",
+      "published_at": "2026-12-18T18:01:33+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
       "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
       "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 16
+      "score": 17
     },
     {
       "domain": "Sách",
       "category": "books",
-      "title": "The search for dark matter",
-      "summary": "Something is holding galaxies together, and we know an awful lot about it, but we still don’t know what it actually is - by Aeon Video Watch on Aeon",
+      "title": "Doulas at the threshold",
+      "summary": "The war over childbirth pits safety against sovereignty. I’m a doula, and I’ve learned that each side sees only half the risk - by Sunni Hart Read on Aeon",
       "source": "Aeon Essays",
-      "url": "https://aeon.co/videos/a-mystery-particle-hidden-black-holes-five-theories-of-dark-matter",
-      "published_at": "2026-12-17T11:01:00+00:00",
+      "url": "https://aeon.co/essays/the-work-of-a-doula-is-not-as-midwife-or-doctor-but-witness",
+      "published_at": "2026-12-18T11:00:00+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
       "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
       "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 16
+      "score": 17
+    },
+    {
+      "domain": "Sách",
+      "category": "books",
+      "title": "The Award-Winning Novels of 2026 - Literary Hub",
+      "summary": "The Award-Winning Novels of 2026 Literary Hub",
+      "source": "Google News International Book Awards",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA4OU5qYVhXYngzMDVId0xnX3FaVUdjUXpUa0VfYzBuQ0Y5MUhLZVJLTTVtMGdrVUVBWGRGLVBqT1Q0UEtNZFVrcjZSY1E1ZWtxMi1ETXBPQVdrRmtXMHJQeU9B?oc=5",
+      "published_at": "2026-12-18T09:18:20+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 13
     },
     {
       "domain": "Nước & năng lượng",
@@ -289,58 +289,10 @@
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
       "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
       "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 14
-    },
-    {
-      "domain": "Sách",
-      "category": "books",
-      "title": "Liberal absolutism",
-      "summary": "The great and misunderstood Louis Hartz warned that American liberalism, held as a national faith, leaves no room for dissent - by Harvey Neptune Read on Aeon",
-      "source": "Aeon Essays",
-      "url": "https://aeon.co/essays/louis-hartzs-critique-of-the-liberal-tradition-in-america",
-      "published_at": "2026-12-14T11:00:00+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 12
+      "score": 11
     }
   ],
   "themes": [
-    {
-      "id": "prices_energy",
-      "title": "Giá cả, lạm phát và năng lượng",
-      "status": "Mẫu hình cần kiểm chứng",
-      "reading": "Nhiều tin về giá, tiền tệ hoặc nguồn cung có thể cùng phản ánh áp lực chi phí. Cần kiểm tra chỉ số gốc, mốc thời gian và xem các bài có thực sự nói về cùng một cơ chế hay không.",
-      "falsifier": "Bác bỏ giả thuyết nếu dữ liệu gốc không xác nhận diễn biến giá/nguồn cung hoặc các bài nói về thị trường và thời kỳ không liên quan.",
-      "evidence_count": 3,
-      "source_count": 3,
-      "source_note": "Có nhiều nguồn trong batch",
-      "evidence": [
-        {
-          "title": "ECB raises interest rates again amid Iran war energy inflation",
-          "source": "Deutsche Welle World",
-          "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-all-1573-xml-mrss",
-          "published_at": "2026-12-17T14:54:00+00:00",
-          "summary": "The European Central Bank has raised its benchmark interest rates for the eurozone for the third time in 2026. It cited the \"energy shock that started in March\" amid the outbreak of conflict between Iran and the US."
-        },
-        {
-          "title": "Giá dầu, chứng khoán Mỹ cùng tăng mạnh",
-          "source": "VnExpress Kinh doanh",
-          "url": "https://vnexpress.net/gia-dau-chung-khoan-my-cung-tang-manh-5157425.html",
-          "published_at": "2026-12-18T01:01:14+00:00",
-          "summary": "Mỗi thùng dầu thô tăng hơn 4% do Iran tấn công tàu dầu trong khu vực, trong khi cổ phiếu công nghệ giúp vực dậy Wall Street."
-        },
-        {
-          "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
-          "source": "BBC Business",
-          "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-16T09:11:30+00:00",
-          "summary": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said."
-        }
-      ]
-    },
     {
       "id": "ai_work",
       "title": "AI đi từ năng lực mô hình sang vận hành và công việc",
@@ -352,11 +304,18 @@
       "source_note": "Có nhiều nguồn trong batch",
       "evidence": [
         {
-          "title": "Small pipes could be a big business—if Autofac can automate it",
+          "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+          "source": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+          "published_at": "2026-12-18T13:00:03+00:00",
+          "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI […]"
+        },
+        {
+          "title": "Small pipes could be a big business — if Autofac can automate it",
           "source": "TechCrunch AI",
           "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
           "published_at": "2026-12-17T19:30:32+00:00",
-          "summary": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries […]"
+          "summary": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visibility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty-gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries critical […]"
         },
         {
           "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
@@ -366,18 +325,11 @@
           "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives, institutions are adding sections to policies specifically […]"
         },
         {
-          "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
-          "published_at": "2026-12-17T17:00:00+00:00",
-          "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue."
-        },
-        {
-          "title": "AI Sandboxes: 120 sandboxing tools for AI agents",
-          "source": "Hacker News AI Discussions",
-          "url": "https://github.com/jamesmurdza/awesome-ai-sandboxes/",
-          "published_at": "2026-12-18T01:17:10+00:00",
-          "summary": "Article URL: https://github.com/jamesmurdza/awesome-ai-sandboxes/ Comments URL: https://news.ycombinator.com/item?id=50945634 Points: 2 # Comments: 0"
+          "title": "316 vị trí việc làm viên chức dự kiến áp dụng từ 1/1/2027",
+          "source": "VnExpress Thời sự",
+          "url": "https://vnexpress.net/316-vi-tri-viec-lam-vien-chuc-du-kien-ap-dung-tu-1-1-2027-5157684.html",
+          "published_at": "2026-12-18T17:00:00+00:00",
+          "summary": "Bộ Nội vụ đề xuất áp dụng thống nhất 316 vị trí việc làm viên chức trong các đơn vị sự nghiệp công lập từ trung ương đến địa phương, gồm 39 vị trí quản lý, 212 chuyên môn, nghiệp vụ và 65 hỗ trợ."
         }
       ]
     },
@@ -388,16 +340,9 @@
       "reading": "Các diễn biến chính trị và thương mại có thể ảnh hưởng đến vận tải, giá đầu vào hoặc quyết định đầu tư. Chưa thể suy ra tác động tới Việt Nam nếu chưa biết tuyến hàng, mặt hàng và mức độ phơi nhiễm.",
       "falsifier": "Bác bỏ nếu chưa có thay đổi chính sách/luồng hàng thực tế hoặc mặt hàng liên quan không gắn với Việt Nam.",
       "evidence_count": 4,
-      "source_count": 2,
+      "source_count": 3,
       "source_note": "Có nhiều nguồn trong batch",
       "evidence": [
-        {
-          "title": "‘Demonic activity is alive and well’: the exorcists of the Caribbean",
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/world/2026/dec/17/exorcists-caribbean-christianity-demonic-activity-possession",
-          "published_at": "2026-12-17T11:00:40+00:00",
-          "summary": "Traditional beliefs sit alongside Christianity and other faiths, with widespread idea of deliverance from spiritual oppression and possession Perched above Castries, St Lucia’s capital, and wrapped in lush green foliage, Fr Lambert St Rose’s rectory could easily be mistaken for a tranquil holiday retreat. Yet for the desperate people who arrive here, hoping to be delivered from what they believe to be demonic possession, it is a battleground. Sitting on his yellow-painted veranda, a brown cross "
-        },
         {
           "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
           "source": "The Guardian World",
@@ -411,6 +356,13 @@
           "url": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
           "published_at": "2026-12-16T16:31:39+00:00",
           "summary": "Delayed report claims United Arab Emirates armed factions and mercenaries in defiance of UN arms embargo The UK mission at the United Nations in New York is pressing for the urgent publication of a report prepared by UN weapons experts asserting that the United Arab Emirates has been arming factions and mercenaries in the Sudan civil war in defiance of a UN arms embargo. The report was completed in August and contains authoritative accounts of the brutality shown by the UAE-backed Rapid Support "
+        },
+        {
+          "title": "'I remember all of them': A Ukrainian photographer on five years of war",
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/18/i-remember-all-of-them-a-ukrainian-photographer-on-five-years-of-war",
+          "published_at": "2026-12-18T13:48:54+00:00",
+          "summary": "Once a wedding photographer, Ukraine's Vlada Liberova has spent nearly five years documenting the horrors of Russia's invasion while refusing to let the war dictate her own life. She tells Euronews how she remembers everyone she has photographed and lost during the war."
         },
         {
           "title": "Why is the world so worried about China’s control of rare earths?",
@@ -428,22 +380,29 @@
       "reading": "Chỉ đáng nâng thành tín hiệu khi có văn bản hoặc số liệu gốc, phạm vi áp dụng và nhóm chịu tác động xác định được. Tin kinh doanh đơn lẻ chưa đủ để kết luận xu hướng kinh tế Việt Nam.",
       "falsifier": "Bác bỏ nếu không có văn bản/số liệu gốc hoặc nội dung không tạo thay đổi đáng kể với doanh nghiệp.",
       "evidence_count": 4,
-      "source_count": 1,
-      "source_note": "Chỉ một nguồn xuất bản trong batch",
+      "source_count": 2,
+      "source_note": "Có nhiều nguồn trong batch",
       "evidence": [
         {
-          "title": "VinFast ký hợp tác với 41 đối tác quốc tế",
-          "source": "VnExpress Kinh doanh",
-          "url": "https://vnexpress.net/vinfast-ky-hop-tac-voi-41-doi-tac-quoc-te-5157124.html",
-          "published_at": "2026-12-18T03:00:00+00:00",
-          "summary": "VinFast ký biên bản ghi nhớ với 41 đối tác từ 15 quốc gia, nhằm mở rộng mạng lưới kinh doanh, nâng cao năng lực và chất lượng dịch vụ hậu mãi trên toàn cầu."
+          "title": "Sẽ ban hành quy định giảm phạt tiền lỗi giao thông nhẹ trong quý I/2027",
+          "source": "VnExpress Thời sự",
+          "url": "https://vnexpress.net/se-ban-hanh-quy-dinh-giam-phat-tien-loi-giao-thong-nhe-trong-quy-i-2027-5157757.html",
+          "published_at": "2026-12-18T12:39:10+00:00",
+          "summary": "Phó thủ tướng Thường trực Phạm Gia Túc giao Bộ Công an nghiên cứu sửa đổi Nghị định 168 theo hướng giảm áp dụng phạt tiền với lỗi giao thông nhẹ, trình Chính phủ ban hành trong quý I/2027."
         },
         {
-          "title": "Mắc kẹt vì trung bình giá cổ phiếu",
+          "title": "Nhà máy thu hẹp sản xuất, bỏ đơn hàng vì thiếu lao động",
+          "source": "VnExpress Thời sự",
+          "url": "https://vnexpress.net/nha-may-thu-hep-san-xuat-bo-don-hang-vi-thieu-lao-dong-5157403.html",
+          "published_at": "2026-12-18T23:00:00+00:00",
+          "summary": "Thiếu lao động triền miên, xoay đủ cách vẫn không đủ người, Công ty Nam Thái Sơn phải từ chối hai đơn hàng bao bì xuất sang Mỹ, công suất nhà máy giảm một phần ba."
+        },
+        {
+          "title": "Điện gió tại Việt Nam hút dòng vốn tỷ USD",
           "source": "VnExpress Kinh doanh",
-          "url": "https://vnexpress.net/mac-ket-vi-trung-binh-gia-co-phieu-5157395.html",
-          "published_at": "2026-12-17T23:00:00+00:00",
-          "summary": "Cổ phiếu càng giảm, nhiều nhà đầu tư càng muốn mua thêm để sớm \"về bờ\", nhưng kết quả thực tế không phải lúc nào cũng như dự tính."
+          "url": "https://vnexpress.net/dien-gio-tai-viet-nam-hut-dong-von-ty-usd-5156260.html",
+          "published_at": "2026-12-19T03:00:00+00:00",
+          "summary": "Hàng loạt dự án điện gió với tổng vốn đầu tư hàng tỷ USD đang được các doanh nghiệp trong và ngoài nước xúc tiến, triển khai tại Việt Nam."
         },
         {
           "title": "Lãi suất tại Nhật Bản lên cao nhất 31 năm",
@@ -451,13 +410,6 @@
           "url": "https://vnexpress.net/lai-suat-tai-nhat-ban-len-cao-nhat-31-nam-5157521.html",
           "published_at": "2026-12-18T04:21:23+00:00",
           "summary": "Ngày 18/12, Ngân hàng Trung ương Nhật Bản (BOJ) nâng lãi suất tham chiếu từ 1,25% lên 1,5%."
-        },
-        {
-          "title": "Ông Trump có thể hoãn áp thuế 50% với ôtô Canada",
-          "source": "VnExpress Kinh doanh",
-          "url": "https://vnexpress.net/ong-trump-co-the-hoan-ap-thue-50-voi-oto-canada-5157461.html",
-          "published_at": "2026-12-18T03:46:08+00:00",
-          "summary": "Mỹ có thể lùi thời hạn nâng thuế với ôtô Canada lên 50%, dự kiến áp dụng vào ngày 1/1, nếu đàm phán có tiến triển."
         }
       ]
     }
@@ -466,51 +418,51 @@
     {
       "category": "ai",
       "domain": "AI & công nghệ",
-      "items": 40,
-      "usable": 39,
-      "sources": 8
+      "items": 38,
+      "usable": 37,
+      "sources": 9
     },
     {
       "category": "world",
       "domain": "Thế giới",
       "items": 65,
       "usable": 65,
-      "sources": 10
+      "sources": 12
     },
     {
       "category": "vietnam",
       "domain": "Việt Nam",
-      "items": 10,
-      "usable": 10,
-      "sources": 1
+      "items": 14,
+      "usable": 14,
+      "sources": 2
     },
     {
       "category": "water",
       "domain": "Nước & năng lượng",
-      "items": 2,
-      "usable": 2,
-      "sources": 2
+      "items": 1,
+      "usable": 1,
+      "sources": 1
     },
     {
       "category": "football",
       "domain": "Arsenal & Premier League",
-      "items": 19,
-      "usable": 19,
+      "items": 21,
+      "usable": 21,
       "sources": 3
     },
     {
       "category": "books",
       "domain": "Sách",
-      "items": 3,
-      "usable": 3,
-      "sources": 2
+      "items": 4,
+      "usable": 4,
+      "sources": 3
     },
     {
       "category": "creator",
       "domain": "Sáng tạo nội dung",
-      "items": 11,
-      "usable": 11,
-      "sources": 6
+      "items": 5,
+      "usable": 5,
+      "sources": 3
     },
     {
       "category": "trends",
@@ -522,26 +474,71 @@
   ],
   "links": [
     {
-      "a": "Coles urges Christmas grocery shopping be done by Monday amid fears over already stretched supply lines",
-      "b": "Show HN: AI Code Review – open-source PR reviewer where a verifier argues back",
+      "a": "Ask HN: Do frontier labs make their AI more stupid before relaeses? If yes how?",
+      "b": "Guardian publishes US government records on RFK Jr’s trip to Samoa",
       "terms": [
-        "different",
-        "news",
-        "your"
+        "during",
+        "first",
+        "mostly"
       ],
       "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
     },
     {
-      "a": "‘Demonic activity is alive and well’: the exorcists of the Caribbean",
-      "b": "Small pipes could be a big business—if Autofac can automate it",
+      "a": "Ask HN: Do frontier labs make their AI more stupid before relaeses? If yes how?",
+      "b": "Record rainfall in Florida and snowfall in China after earthquake cause chaos",
       "terms": [
-        "capital",
-        "could"
+        "also",
+        "while"
+      ],
+      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
+    },
+    {
+      "a": "Ask HN: Do frontier labs make their AI more stupid before relaeses? If yes how?",
+      "b": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+      "terms": [
+        "also",
+        "comments",
+        "during",
+        "first",
+        "more",
+        "would"
+      ],
+      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
+    },
+    {
+      "a": "Guardian publishes US government records on RFK Jr’s trip to Samoa",
+      "b": "This whole thread is a must read from a world-leading interpretability expert, on why he is quitting Google. In brief, the AI industry’s safety efforts are in a shambles and lagging far behind capabilities. What’s jarring is the limp policy recommendation to “slow the - X",
+      "terms": [
+        "leading",
+        "world"
+      ],
+      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
+    },
+    {
+      "a": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+      "b": "ChatGPT’s Skydive voice control is now on Windows",
+      "terms": [
+        "also",
+        "more"
+      ],
+      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
+    },
+    {
+      "a": "This whole thread is a must read from a world-leading interpretability expert, on why he is quitting Google. In brief, the AI industry’s safety efforts are in a shambles and lagging far behind capabilities. What’s jarring is the limp policy recommendation to “slow the - X",
+      "b": "Doulas at the threshold",
+      "terms": [
+        "read",
+        "safety"
       ],
       "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
     }
   ],
   "domain_notes": [
+    {
+      "domain": "Nước & năng lượng",
+      "status": "Thiếu dữ liệu",
+      "note": "Chỉ 1 mục có tóm tắt dùng được; không tạo kết luận mạnh."
+    },
     {
       "domain": "Google Trends",
       "status": "Thiếu dữ liệu",

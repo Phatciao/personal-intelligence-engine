@@ -1,19 +1,34 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T05:13:00.671153+00:00",
-  "input_generated_at": "2026-12-19T05:13:00.613709+00:00",
+  "generated_at": "2026-12-20T05:00:55.745270+00:00",
+  "input_generated_at": "2026-12-20T05:00:55.687699+00:00",
   "method": "Quy tắc miễn phí: loại trùng URL/tiêu đề, ưu tiên mục có tóm tắt và link nguồn. Không dùng LLM; diễn giải chỉ là khung kiểm chứng, không phải phân tích chuyên gia.",
   "items_in": 150,
-  "items_after_dedup": 148,
+  "items_after_dedup": 149,
   "signals": [
+    {
+      "domain": "Thế giới",
+      "category": "world",
+      "title": "How far back in time do you have to go to find an Australia as hot as 2026? Ancient trees offer clues",
+      "summary": "Scientists use Tasmanian pines to reveal 2,000 years of temperatures, but say it could be more than 100,000 years since the country was this warm Get our breaking news email , free app or daily news podcast Some of the trees were long dead, lying where they fell hundreds or even thousands of years ago. But as Dr Kathryn Allen tramped through the Tasmanian wilderness, she knew they still held secrets. “It’s logical. They’re out there growing and they care about the rainfall and the temperatures,” says Allen, a scientist at the University of Tasmania interested in the climates of the past. Since the 1970s, a handful of scientists including Allen have been collecting samples of Tasmania’s ancient trees like the Huon and King Billy pines – some while they were still alive and some that dropped their last leaves tens of thousands of years ago. Continue reading...",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
+      "published_at": "2026-12-19T23:43:01+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 37
+    },
     {
       "domain": "AI & công nghệ",
       "category": "ai",
-      "title": "Ask HN: Do frontier labs make their AI more stupid before relaeses? If yes how?",
-      "summary": "I am a masters student in Data Science currently working on my thesis. I use LLMs during the whole process. Meaning I plan experiments to evaluate my methods and also let the AI write analysis tools in order to analyze it. The model I mostly used in the last 6 weeks was Opis 5.5. From my perspective it was really on point in the first weeks of usage while it recently dropped significantly in ability (understanding tasks, understand research direction, setup of experiments). Further it was misunderstanding certain results of my experiments which never happened before. I have experienced similar behavior with other models, did you experience as well and if yes do you know how labs would typically enforce such behavior? Meaning getting a model that still kinda feel like the old one but subliminally being worse? Comments URL: https://news.ycombinator.com/item?id=50958895 Points: 2 # Comments: 3",
+      "title": "Ask HN: If AI alignment is solved, how does it prevent anyone from tampering it",
+      "summary": "I was thinking about all the focus on AI alignment, but even if we were to solve alignment perfectly, how does that stop a nation state (with access to model weights through however means) from patching the model weights to unalign it. I've been thinking that we've been thinking of misalignment as an emergent phenomenon, when the easier explanation might be that it'll be the humans in control that will induce such behavior (most likely directly). As long as humans are in the loop, how would a perfectly aligned model be ever safe from tampering? Or am I missing something here? I'd love to learn from other folks. (Sorry for the stifled title, had to edit it to fit the given character length) Comments URL: https://news.ycombinator.com/item?id=50971763 Points: 1 # Comments: 1",
       "source": "Hacker News AI Discussions",
-      "url": "https://news.ycombinator.com/item?id=50958895",
-      "published_at": "2026-12-18T23:23:35+00:00",
+      "url": "https://news.ycombinator.com/item?id=50971763",
+      "published_at": "2026-12-20T00:00:38+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -34,7 +49,7 @@
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
       "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
       "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 37
+      "score": 34
     },
     {
       "domain": "Thế giới",
@@ -49,46 +64,16 @@
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
       "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
       "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 37
-    },
-    {
-      "domain": "Thế giới",
-      "category": "world",
-      "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
-      "summary": "In his Mar-a-Lago meeting with Lee Jae Myung, the US president also said he planned to meet with North Korea’s Kim Jong-un ‘sometime next year’ Donald Trump warned South Korea’s president that he would pull American troops out of the country unless Seoul reduces the US trade deficit and takes more of the financial burden, as he also teased a future meeting with North Korean leader Kim Jong-un. During a meeting at his Mar-a-Lago estate with president Lee Jae Myung, Trump repeated a threat he has made since his first term , but was more explicit – offering public comments that appeared to use removing US troops as a negotiating tactic with South Korea in hopes of reducing a trade deficit. Continue reading...",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
-      "published_at": "2026-12-19T01:17:07+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 35
+      "score": 34
     },
     {
       "domain": "AI & công nghệ",
       "category": "ai",
-      "title": "Nvidia will charge $5 per GPU-hour to rent AI servers",
-      "summary": "Article URL: https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-will-charge-usd5-per-gpu-hour-to-rent-ai-servers-to-its-customers-instead-of-selling-them-to-curb-smuggling-to-china-cloud-providers-will-get-a-cut-of-usd3-per-hour-and-profit-sharing-above-usd8-but-nvidia-reportedly-retains-hardware-ownership Comments URL: https://news.ycombinator.com/item?id=50961631 Points: 1 # Comments: 0",
+      "title": "Firm plans to turn 347 self-storage sites to tiny AI data centers with Microsoft",
+      "summary": "Article URL: https://www.tomshardware.com/tech-industry/data-centers/firm-plans-to-turn-self-storage-sites-into-tiny-ai-data-centers-with-microsoft-partnership-residents-protest-proposed-sites-as-developer-says-projects-are-solely-for-that-local-community Comments URL: https://news.ycombinator.com/item?id=50972232 Points: 5 # Comments: 0",
       "source": "Hacker News AI Discussions",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-will-charge-usd5-per-gpu-hour-to-rent-ai-servers-to-its-customers-instead-of-selling-them-to-curb-smuggling-to-china-cloud-providers-will-get-a-cut-of-usd3-per-hour-and-profit-sharing-above-usd8-but-nvidia-reportedly-retains-hardware-ownership",
-      "published_at": "2026-12-19T05:02:02+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 25
-    },
-    {
-      "domain": "AI & công nghệ",
-      "category": "ai",
-      "title": "ChatGPT’s Skydive voice control is now on Windows",
-      "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at […]",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-      "published_at": "2026-12-18T23:04:08+00:00",
+      "url": "https://www.tomshardware.com/tech-industry/data-centers/firm-plans-to-turn-self-storage-sites-into-tiny-ai-data-centers-with-microsoft-partnership-residents-protest-proposed-sites-as-developer-says-projects-are-solely-for-that-local-community",
+      "published_at": "2026-12-20T01:03:22+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -97,28 +82,43 @@
       "score": 23
     },
     {
-      "domain": "Sáng tạo nội dung",
-      "category": "creator",
-      "title": "This whole thread is a must read from a world-leading interpretability expert, on why he is quitting Google. In brief, the AI industry’s safety efforts are in a shambles and lagging far behind capabilities. What’s jarring is the limp policy recommendation to “slow the - X",
-      "summary": "This whole thread is a must read from a world-leading interpretability expert, on why he is quitting Google. In brief, the AI industry’s safety efforts are in a shambles and lagging far behind capabilities. What’s jarring is the limp policy recommendation to “slow the X",
-      "source": "Google News X Threads & Creator Discussions",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1xVmtYSDEyQ3hXOExIaVN6MTNmeFl1NFQtUlVFRGZvdUZmZ1lTRVpCNklYUTc4dkhnWFEzdFRJZkNpUFhZNWpNd3RrclFwaHlZeE5rWlpMUm1BaFNlVmc?oc=5",
-      "published_at": "2026-12-18T20:57:04+00:00",
+      "domain": "AI & công nghệ",
+      "category": "ai",
+      "title": "Our favorite Installer things of 2026",
+      "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers, watching Gary […]",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+      "published_at": "2026-12-19T18:42:05+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
       "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
       "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 21
+      "score": 22
     },
     {
       "domain": "Arsenal & Premier League",
       "category": "football",
-      "title": "'Irritated and angry' - Frank's notes reveal player welfare worries",
-      "summary": "Crystal Palace manager Thomas Frank says he got \"irritated and angry\" when seeing his side's fixture schedule after they reached the semi-finals of the EFL Cup, bringing notes to highlight the issue of player welfare.",
+      "title": "Haaland scores twice as Man City beat Hull to keep pressure on Arsenal",
+      "summary": "Erling Haaland scores either side of half-time to give Manchester City just their second win in the Premier League in two months, with a 2-1 victory over Hull City at the Etihad to move to within three points of champions Arsenal at the top of the table.",
       "source": "BBC Sport Football",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cmlydy6k1512o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-18T16:35:49+00:00",
+      "url": "https://www.bbc.co.uk/sport/football/videos/ck868ee7wx5no?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-19T20:00:18+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 20
+    },
+    {
+      "domain": "Arsenal & Premier League",
+      "category": "football",
+      "title": "Liverpool 2-1 Tottenham: Cody Gakpo scores twice to haunt Spurs as Reds go third in Premier League - Sky Sports",
+      "summary": "Liverpool 2-1 Tottenham: Cody Gakpo scores twice to haunt Spurs as Reds go third in Premier League Sky Sports Liverpool 2-1 Tottenham: Premier League – as it happened The Guardian Gakpo double helps Liverpool beat Spurs BBC",
+      "source": "Google News Premier League",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPVFJ2SWd3eXRKaUdRN0g3OVhkZ3NUbEhIYjFqNXJEb3RmblBzSnBuNExLZmVSQ3VBXzJnVUlQUmRCb2ZwejhZd2M5ZFBQSllnNjV4V0x6dDF6aFk1eXlqNmpXcUV4U1NiSTBtbEJ0MmR0UHBVTExEMURoNXVOQjFuSEtHdzMySVR6bFRvRW9xM0tlb0lIcEI4RmlmcGpUd0ZEbDZISExDNXJQeTB4b05raENmbjd0R1pDTndFT3l4T3B3UGdKRGd6UHRwRUZDQ2g3UFZaRERsZWl2aDZZd1RR?oc=5",
+      "published_at": "2026-12-20T04:37:55+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -127,43 +127,13 @@
       "score": 19
     },
     {
-      "domain": "Việt Nam",
-      "category": "vietnam",
-      "title": "316 vị trí việc làm viên chức dự kiến áp dụng từ 1/1/2027",
-      "summary": "Bộ Nội vụ đề xuất áp dụng thống nhất 316 vị trí việc làm viên chức trong các đơn vị sự nghiệp công lập từ trung ương đến địa phương, gồm 39 vị trí quản lý, 212 chuyên môn, nghiệp vụ và 65 hỗ trợ.",
-      "source": "VnExpress Thời sự",
-      "url": "https://vnexpress.net/316-vi-tri-viec-lam-vien-chuc-du-kien-ap-dung-tu-1-1-2027-5157684.html",
-      "published_at": "2026-12-18T17:00:00+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 18
-    },
-    {
-      "domain": "Việt Nam",
-      "category": "vietnam",
-      "title": "Sẽ ban hành quy định giảm phạt tiền lỗi giao thông nhẹ trong quý I/2027",
-      "summary": "Phó thủ tướng Thường trực Phạm Gia Túc giao Bộ Công an nghiên cứu sửa đổi Nghị định 168 theo hướng giảm áp dụng phạt tiền với lỗi giao thông nhẹ, trình Chính phủ ban hành trong quý I/2027.",
-      "source": "VnExpress Thời sự",
-      "url": "https://vnexpress.net/se-ban-hanh-quy-dinh-giam-phat-tien-loi-giao-thong-nhe-trong-quy-i-2027-5157757.html",
-      "published_at": "2026-12-18T12:39:10+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 18
-    },
-    {
       "domain": "Arsenal & Premier League",
       "category": "football",
-      "title": "Frank 'irritated and angry' as Palace face 14 matches in 45 days",
-      "summary": "Thomas Frank says he is \"irritated and angry\" about Crystal Palace's upcoming schedule as the manager arrives at Friday's news conference armed with sheets of A4 paper to highlight player welfare issues.",
+      "title": "'He's forcing it' - What went wrong with Donnarumma blunder?",
+      "summary": "Match of the Day pundits Dion Dublin and Joe Hart look at what led to the Manchester City goalkeeper Gianluigi Donnarumma gifting Hull City a goal in his side's 2-1 win in the Premier League.",
       "source": "BBC Sport Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cjkgkgwvv9yko?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-18T16:30:08+00:00",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cq3dgd7x4epno?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-20T00:01:47+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -189,11 +159,26 @@
     {
       "domain": "Việt Nam",
       "category": "vietnam",
-      "title": "Dãy nhà đổ sập, trơ khung sau vụ cháy ở Cần Thơ",
-      "summary": "6 căn nhà gồm cửa hàng điện thoại, tiệm thuốc tây, tạp hóa và cửa hàng phụ tùng xe máy ở khu vực chợ Trung An đổ sập, trơ khung sắt sau vụ cháy, sáng 19/12.",
+      "title": "Pomina bị chủ nợ nộp đơn yêu cầu mở thủ tục phá sản",
+      "summary": "Tòa án đã thụ lý đơn yêu cầu mở thủ tục phá sản Thép Pomina từ một chủ nợ do quá hạn thanh toán, song doanh nghiệp cho biết vẫn duy trì sản xuất để trả.",
+      "source": "VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/pomina-bi-chu-no-nop-don-yeu-cau-mo-thu-tuc-pha-san-5158107.html",
+      "published_at": "2026-12-20T03:40:28+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 17
+    },
+    {
+      "domain": "Việt Nam",
+      "category": "vietnam",
+      "title": "Cháy tầng hầm chung cư ở TP HCM, hàng trăm cư dân sơ tán",
+      "summary": "Lửa bùng lên tại buồng kỹ thuật ở tầng hầm chung cư Samsora Riverside, phường Đông Hòa, khói đen tỏa mù mịt khiến hàng trăm cư dân phải sơ tán, sáng 20/12.",
       "source": "VnExpress Thời sự",
-      "url": "https://vnexpress.net/day-nha-do-sap-tro-khung-sau-vu-chay-o-can-tho-5157838.html",
-      "published_at": "2026-12-19T04:45:40+00:00",
+      "url": "https://vnexpress.net/chay-tang-ham-chung-cu-o-tp-hcm-hang-tram-cu-dan-so-tan-5158103.html",
+      "published_at": "2026-12-20T03:17:58+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -202,13 +187,13 @@
       "score": 17
     },
     {
-      "domain": "Arsenal & Premier League",
-      "category": "football",
-      "title": "Nyoni - the teenage midfielder who saved Liverpool a fortune",
-      "summary": "Liverpool's teenage midfielder Trey Nyoni discusses how he has exceeded his own expectations this season, scoring the \"perfect goal\" and working under Andoni Iraola.",
-      "source": "BBC Sport Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm70221j90ypo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-18T17:19:03+00:00",
+      "domain": "Việt Nam",
+      "category": "vietnam",
+      "title": "Nhà máy muốn tuyển lao động nước ngoài để giải cơn khát nhân công",
+      "summary": "Doanh nghiệp muốn thuê lao động phổ thông nước ngoài để vượt qua giai đoạn khó khăn, song chuyên gia cảnh báo giải pháp này có thể \"mất nhiều hơn được\".",
+      "source": "VnExpress Thời sự",
+      "url": "https://vnexpress.net/nha-may-muon-tuyen-lao-dong-nuoc-ngoai-de-giai-con-khat-nhan-cong-5157405.html",
+      "published_at": "2026-12-19T23:00:00+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -217,13 +202,13 @@
       "score": 17
     },
     {
-      "domain": "Sáng tạo nội dung",
-      "category": "creator",
-      "title": "‘Star Wars: Ahsoka’ creator Dave Filoni goes deep on exploring the impact of Anakin Skywalker on season 2 and how much we will see the fallen Jedi. https://t.co/mB5Qom20q7 - X",
-      "summary": "‘Star Wars: Ahsoka’ creator Dave Filoni goes deep on exploring the impact of Anakin Skywalker on season 2 and how much we will see the fallen Jedi. https://t.co/mB5Qom20q7 X",
-      "source": "Google News X Threads & Creator Discussions",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE12M1VST1FvTWlKdEdGd1FvTWNRZU1YYnhlUmVrcE9nOW1CbnJyT3BNaERMV1ZpNi1YWFljWGRBV0JiQUNQRXM2ZWdWd0NGMjloZmhaQUl3?oc=5",
-      "published_at": "2026-12-18T18:03:43+00:00",
+      "domain": "Sách",
+      "category": "books",
+      "title": "The Literary Industry Is Destroying Its Own Credibility on AI detection",
+      "summary": "Article URL: https://www.theatlantic.com/ideas/2026/12/pangram-ai-literature-denial/689790/ Comments URL: https://news.ycombinator.com/item?id=50971609 Points: 2 # Comments: 0",
+      "source": "Hacker News AI Discussions",
+      "url": "https://www.theatlantic.com/ideas/2026/12/pangram-ai-literature-denial/689790/",
+      "published_at": "2026-12-19T23:43:11+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -232,19 +217,19 @@
       "score": 17
     },
     {
-      "domain": "Sáng tạo nội dung",
-      "category": "creator",
-      "title": "#StarWars: Ahsoka creator Dave Filoni goes deep on exploring the impact of Anakin Skywalker on season 2 and how much we will see the fallen Jedi. https://t.co/BgGjmMHgTw - X",
-      "summary": "#StarWars: Ahsoka creator Dave Filoni goes deep on exploring the impact of Anakin Skywalker on season 2 and how much we will see the fallen Jedi. https://t.co/BgGjmMHgTw X",
-      "source": "Google News X Threads & Creator Discussions",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBrUUpzVzJDSmhjNnVzdXp6UDZuVzd0dVlvejZ1bnFIMGVHZl9rSTIxTkYzRUNNU2VLU2g1UEgyM0hzaVQ1YzR6V3hjU015eXJDLVVKUUtTUjRVcktmZGUtNw?oc=5",
-      "published_at": "2026-12-18T18:01:33+00:00",
+      "domain": "Nước & năng lượng",
+      "category": "water",
+      "title": "ClearCoast Water Filtration Announces Referral Partner Program for Palm Beach County Businesses - Digital Journal",
+      "summary": "ClearCoast Water Filtration Announces Referral Partner Program for Palm Beach County Businesses Digital Journal",
+      "source": "Google News Water Technology",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObUhJSTUtREk3LTBJVjdZa3hfMXg5UEpReDgzaXRRY3dySENrYVVYZ2ZsN1JRQktCWm1ha3kyWGlhSWVwSTBGbDBmY0k5cEdselR2Ym9DVGppdG03NjFLUEdlSHVFZWZIcl8zczBuREhTREFoejFOZjlheC1CSW42M2JZTDFBTExuQmhYRjZXcktjQVNQa1g3cVVITVVQdzJKMGpTRHVaZEJfM1hVVExiTVdQWHBnVEdU?oc=5",
+      "published_at": "2026-12-19T20:10:16+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
       "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
       "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 17
+      "score": 15
     },
     {
       "domain": "Sách",
@@ -259,22 +244,7 @@
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
       "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
       "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 17
-    },
-    {
-      "domain": "Sách",
-      "category": "books",
-      "title": "The Award-Winning Novels of 2026 - Literary Hub",
-      "summary": "The Award-Winning Novels of 2026 Literary Hub",
-      "source": "Google News International Book Awards",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA4OU5qYVhXYngzMDVId0xnX3FaVUdjUXpUa0VfYzBuQ0Y5MUhLZVJLTTVtMGdrVUVBWGRGLVBqT1Q0UEtNZFVrcjZSY1E1ZWtxMi1ETXBPQVdrRmtXMHJQeU9B?oc=5",
-      "published_at": "2026-12-18T09:18:20+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 13
+      "score": 14
     },
     {
       "domain": "Nước & năng lượng",
@@ -304,11 +274,18 @@
       "source_note": "Có nhiều nguồn trong batch",
       "evidence": [
         {
-          "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+          "title": "Europe Tonigth: Europe’s defining 2026 in review: expanding East, shifting Right, and glancing back at Britain",
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/19/europe-tonigth-europes-defining-2026-in-review-expanding-east-shifting-right-and-glancing-",
+          "published_at": "2026-12-19T12:13:27+00:00",
+          "summary": "A look back at Europe’s defining 2026: final EU accession talks with Ukraine, a new asylum framework amid deadlier sea crossings, elections in Spain, the AfD’s rise, Italy’s Olympics, and UK PM Andy Burnham’s EU flirtation. Wishing you a Merry Christmas from Brussels—see you back on 11 January 2027."
+        },
+        {
+          "title": "The year AI got better, and the backlash got worse",
           "source": "The Verge AI",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-          "published_at": "2026-12-18T13:00:03+00:00",
-          "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI […]"
+          "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+          "published_at": "2026-12-20T00:06:08+00:00",
+          "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]"
         },
         {
           "title": "Small pipes could be a big business — if Autofac can automate it",
@@ -318,18 +295,11 @@
           "summary": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visibility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty-gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries critical […]"
         },
         {
-          "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+          "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
           "source": "The Verge AI",
-          "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-          "published_at": "2026-12-16T22:15:17+00:00",
-          "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives, institutions are adding sections to policies specifically […]"
-        },
-        {
-          "title": "316 vị trí việc làm viên chức dự kiến áp dụng từ 1/1/2027",
-          "source": "VnExpress Thời sự",
-          "url": "https://vnexpress.net/316-vi-tri-viec-lam-vien-chuc-du-kien-ap-dung-tu-1-1-2027-5157684.html",
-          "published_at": "2026-12-18T17:00:00+00:00",
-          "summary": "Bộ Nội vụ đề xuất áp dụng thống nhất 316 vị trí việc làm viên chức trong các đơn vị sự nghiệp công lập từ trung ương đến địa phương, gồm 39 vị trí quản lý, 212 chuyên môn, nghiệp vụ và 65 hỗ trợ."
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+          "published_at": "2026-12-18T13:00:03+00:00",
+          "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI […]"
         }
       ]
     },
@@ -358,18 +328,18 @@
           "summary": "Delayed report claims United Arab Emirates armed factions and mercenaries in defiance of UN arms embargo The UK mission at the United Nations in New York is pressing for the urgent publication of a report prepared by UN weapons experts asserting that the United Arab Emirates has been arming factions and mercenaries in the Sudan civil war in defiance of a UN arms embargo. The report was completed in August and contains authoritative accounts of the brutality shown by the UAE-backed Rapid Support "
         },
         {
-          "title": "'I remember all of them': A Ukrainian photographer on five years of war",
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/18/i-remember-all-of-them-a-ukrainian-photographer-on-five-years-of-war",
-          "published_at": "2026-12-18T13:48:54+00:00",
-          "summary": "Once a wedding photographer, Ukraine's Vlada Liberova has spent nearly five years documenting the horrors of Russia's invasion while refusing to let the war dictate her own life. She tells Euronews how she remembers everyone she has photographed and lost during the war."
-        },
-        {
           "title": "Why is the world so worried about China’s control of rare earths?",
           "source": "MIT Technology Review",
           "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
           "published_at": "2026-12-17T11:00:00+00:00",
           "summary": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right, the international political order hinges in part on lanthanide metals—did you have that on your 2026 bingo card? (Lanthanides…"
+        },
+        {
+          "title": "Sudan war still world's largest humanitarian crisis",
+          "source": "Deutsche Welle World",
+          "url": "https://www.dw.com/en/sudan-war-still-world-s-largest-humanitarian-crisis/a-80263413?maca=en-rss-en-all-1573-xml-mrss",
+          "published_at": "2026-12-19T16:49:00+00:00",
+          "summary": "The war in Sudan looks to be no closer to any sort of peace deal. The humanitarian situation continues to devolve as foreign actors extend their damaging roles, backing one side or the other, in the conflict."
         }
       ]
     },
@@ -384,32 +354,32 @@
       "source_note": "Có nhiều nguồn trong batch",
       "evidence": [
         {
-          "title": "Sẽ ban hành quy định giảm phạt tiền lỗi giao thông nhẹ trong quý I/2027",
-          "source": "VnExpress Thời sự",
-          "url": "https://vnexpress.net/se-ban-hanh-quy-dinh-giam-phat-tien-loi-giao-thong-nhe-trong-quy-i-2027-5157757.html",
-          "published_at": "2026-12-18T12:39:10+00:00",
-          "summary": "Phó thủ tướng Thường trực Phạm Gia Túc giao Bộ Công an nghiên cứu sửa đổi Nghị định 168 theo hướng giảm áp dụng phạt tiền với lỗi giao thông nhẹ, trình Chính phủ ban hành trong quý I/2027."
-        },
-        {
-          "title": "Nhà máy thu hẹp sản xuất, bỏ đơn hàng vì thiếu lao động",
-          "source": "VnExpress Thời sự",
-          "url": "https://vnexpress.net/nha-may-thu-hep-san-xuat-bo-don-hang-vi-thieu-lao-dong-5157403.html",
-          "published_at": "2026-12-18T23:00:00+00:00",
-          "summary": "Thiếu lao động triền miên, xoay đủ cách vẫn không đủ người, Công ty Nam Thái Sơn phải từ chối hai đơn hàng bao bì xuất sang Mỹ, công suất nhà máy giảm một phần ba."
-        },
-        {
-          "title": "Điện gió tại Việt Nam hút dòng vốn tỷ USD",
+          "title": "Pomina bị chủ nợ nộp đơn yêu cầu mở thủ tục phá sản",
           "source": "VnExpress Kinh doanh",
-          "url": "https://vnexpress.net/dien-gio-tai-viet-nam-hut-dong-von-ty-usd-5156260.html",
-          "published_at": "2026-12-19T03:00:00+00:00",
-          "summary": "Hàng loạt dự án điện gió với tổng vốn đầu tư hàng tỷ USD đang được các doanh nghiệp trong và ngoài nước xúc tiến, triển khai tại Việt Nam."
+          "url": "https://vnexpress.net/pomina-bi-chu-no-nop-don-yeu-cau-mo-thu-tuc-pha-san-5158107.html",
+          "published_at": "2026-12-20T03:40:28+00:00",
+          "summary": "Tòa án đã thụ lý đơn yêu cầu mở thủ tục phá sản Thép Pomina từ một chủ nợ do quá hạn thanh toán, song doanh nghiệp cho biết vẫn duy trì sản xuất để trả."
         },
         {
-          "title": "Lãi suất tại Nhật Bản lên cao nhất 31 năm",
+          "title": "Nhà máy muốn tuyển lao động nước ngoài để giải cơn khát nhân công",
+          "source": "VnExpress Thời sự",
+          "url": "https://vnexpress.net/nha-may-muon-tuyen-lao-dong-nuoc-ngoai-de-giai-con-khat-nhan-cong-5157405.html",
+          "published_at": "2026-12-19T23:00:00+00:00",
+          "summary": "Doanh nghiệp muốn thuê lao động phổ thông nước ngoài để vượt qua giai đoạn khó khăn, song chuyên gia cảnh báo giải pháp này có thể \"mất nhiều hơn được\"."
+        },
+        {
+          "title": "Trung tâm hội nghị kiến trúc 'bó tre' bên biển Quy Nhơn",
+          "source": "VnExpress Thời sự",
+          "url": "https://vnexpress.net/trung-tam-hoi-nghi-kien-truc-bo-tre-ben-bien-quy-nhon-5156840.html",
+          "published_at": "2026-12-20T03:00:00+00:00",
+          "summary": "Trung tâm hội nghị Anya Center có tổng đầu tư gần 300 tỷ đồng, với kiến trúc lấy cảm hứng từ hình tượng bó tre và hàng nghìn cây xanh."
+        },
+        {
+          "title": "Lần đầu xuất khẩu thủy tinh thu gần 1,5 tỷ USD",
           "source": "VnExpress Kinh doanh",
-          "url": "https://vnexpress.net/lai-suat-tai-nhat-ban-len-cao-nhat-31-nam-5157521.html",
-          "published_at": "2026-12-18T04:21:23+00:00",
-          "summary": "Ngày 18/12, Ngân hàng Trung ương Nhật Bản (BOJ) nâng lãi suất tham chiếu từ 1,25% lên 1,5%."
+          "url": "https://vnexpress.net/lan-dau-xuat-khau-thuy-tinh-thu-gan-1-5-ty-usd-5158070.html",
+          "published_at": "2026-12-20T01:38:44+00:00",
+          "summary": "Thủy tinh và các sản phẩm từ thủy tinh xuất khẩu gần 1,5 tỷ USD trong 11 tháng, vượt kim ngạch cả năm ngoái và cao nhất từ trước đến nay."
         }
       ]
     }
@@ -418,51 +388,51 @@
     {
       "category": "ai",
       "domain": "AI & công nghệ",
-      "items": 38,
-      "usable": 37,
+      "items": 40,
+      "usable": 40,
       "sources": 9
     },
     {
       "category": "world",
       "domain": "Thế giới",
-      "items": 65,
-      "usable": 65,
-      "sources": 12
+      "items": 64,
+      "usable": 64,
+      "sources": 14
     },
     {
       "category": "vietnam",
       "domain": "Việt Nam",
-      "items": 14,
-      "usable": 14,
-      "sources": 2
+      "items": 13,
+      "usable": 13,
+      "sources": 3
     },
     {
       "category": "water",
       "domain": "Nước & năng lượng",
-      "items": 1,
-      "usable": 1,
-      "sources": 1
+      "items": 2,
+      "usable": 2,
+      "sources": 2
     },
     {
       "category": "football",
       "domain": "Arsenal & Premier League",
-      "items": 21,
-      "usable": 21,
-      "sources": 3
+      "items": 25,
+      "usable": 25,
+      "sources": 4
     },
     {
       "category": "books",
       "domain": "Sách",
-      "items": 4,
-      "usable": 4,
-      "sources": 3
+      "items": 5,
+      "usable": 5,
+      "sources": 4
     },
     {
       "category": "creator",
       "domain": "Sáng tạo nội dung",
-      "items": 5,
-      "usable": 5,
-      "sources": 3
+      "items": 0,
+      "usable": 0,
+      "sources": 0
     },
     {
       "category": "trends",
@@ -474,70 +444,96 @@
   ],
   "links": [
     {
-      "a": "Ask HN: Do frontier labs make their AI more stupid before relaeses? If yes how?",
-      "b": "Guardian publishes US government records on RFK Jr’s trip to Samoa",
+      "a": "How far back in time do you have to go to find an Australia as hot as 2026? Ancient trees offer clues",
+      "b": "Ask HN: If AI alignment is solved, how does it prevent anyone from tampering it",
       "terms": [
-        "during",
-        "first",
-        "mostly"
+        "been",
+        "even",
+        "long",
+        "news",
+        "through"
       ],
       "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
     },
     {
-      "a": "Ask HN: Do frontier labs make their AI more stupid before relaeses? If yes how?",
-      "b": "Record rainfall in Florida and snowfall in China after earthquake cause chaos",
+      "a": "How far back in time do you have to go to find an Australia as hot as 2026? Ancient trees offer clues",
+      "b": "Our favorite Installer things of 2026",
       "terms": [
-        "also",
-        "while"
+        "2026",
+        "been",
+        "reading",
+        "warm"
       ],
       "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
     },
     {
-      "a": "Ask HN: Do frontier labs make their AI more stupid before relaeses? If yes how?",
-      "b": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+      "a": "How far back in time do you have to go to find an Australia as hot as 2026? Ancient trees offer clues",
+      "b": "Thomas Nagel",
       "terms": [
-        "also",
+        "2026",
+        "been"
+      ],
+      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
+    },
+    {
+      "a": "How far back in time do you have to go to find an Australia as hot as 2026? Ancient trees offer clues",
+      "b": "The Literary Industry Is Destroying Its Own Credibility on AI detection",
+      "terms": [
+        "2026",
+        "news"
+      ],
+      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
+    },
+    {
+      "a": "Ask HN: If AI alignment is solved, how does it prevent anyone from tampering it",
+      "b": "Thomas Nagel",
+      "terms": [
+        "been",
+        "most"
+      ],
+      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
+    },
+    {
+      "a": "Ask HN: If AI alignment is solved, how does it prevent anyone from tampering it",
+      "b": "The Literary Industry Is Destroying Its Own Credibility on AI detection",
+      "terms": [
         "comments",
-        "during",
-        "first",
-        "more",
-        "would"
+        "https",
+        "item",
+        "news",
+        "points",
+        "ycombinator"
       ],
       "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
     },
     {
-      "a": "Guardian publishes US government records on RFK Jr’s trip to Samoa",
-      "b": "This whole thread is a must read from a world-leading interpretability expert, on why he is quitting Google. In brief, the AI industry’s safety efforts are in a shambles and lagging far behind capabilities. What’s jarring is the limp policy recommendation to “slow the - X",
-      "terms": [
-        "leading",
-        "world"
-      ],
-      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
-    },
-    {
-      "a": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
-      "b": "ChatGPT’s Skydive voice control is now on Windows",
+      "a": "Record rainfall in Florida and snowfall in China after earthquake cause chaos",
+      "b": "Our favorite Installer things of 2026",
       "terms": [
         "also",
-        "more"
+        "reading"
       ],
       "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
     },
     {
-      "a": "This whole thread is a must read from a world-leading interpretability expert, on why he is quitting Google. In brief, the AI industry’s safety efforts are in a shambles and lagging far behind capabilities. What’s jarring is the limp policy recommendation to “slow the - X",
-      "b": "Doulas at the threshold",
+      "a": "Firm plans to turn 347 self-storage sites to tiny AI data centers with Microsoft",
+      "b": "The Literary Industry Is Destroying Its Own Credibility on AI detection",
       "terms": [
-        "read",
-        "safety"
+        "article",
+        "comments",
+        "https",
+        "industry",
+        "item",
+        "news"
       ],
       "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
     }
   ],
   "domain_notes": [
     {
-      "domain": "Nước & năng lượng",
+      "domain": "Sáng tạo nội dung",
       "status": "Thiếu dữ liệu",
-      "note": "Chỉ 1 mục có tóm tắt dùng được; không tạo kết luận mạnh."
+      "note": "Chỉ 0 mục có tóm tắt dùng được; không tạo kết luận mạnh."
     },
     {
       "domain": "Google Trends",

@@ -1,34 +1,19 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T05:00:55.745270+00:00",
-  "input_generated_at": "2026-12-20T05:00:55.687699+00:00",
+  "generated_at": "2026-12-21T05:42:05.458388+00:00",
+  "input_generated_at": "2026-12-21T05:42:05.409242+00:00",
   "method": "Quy tắc miễn phí: loại trùng URL/tiêu đề, ưu tiên mục có tóm tắt và link nguồn. Không dùng LLM; diễn giải chỉ là khung kiểm chứng, không phải phân tích chuyên gia.",
   "items_in": 150,
-  "items_after_dedup": 149,
+  "items_after_dedup": 150,
   "signals": [
     {
       "domain": "Thế giới",
       "category": "world",
-      "title": "How far back in time do you have to go to find an Australia as hot as 2026? Ancient trees offer clues",
-      "summary": "Scientists use Tasmanian pines to reveal 2,000 years of temperatures, but say it could be more than 100,000 years since the country was this warm Get our breaking news email , free app or daily news podcast Some of the trees were long dead, lying where they fell hundreds or even thousands of years ago. But as Dr Kathryn Allen tramped through the Tasmanian wilderness, she knew they still held secrets. “It’s logical. They’re out there growing and they care about the rainfall and the temperatures,” says Allen, a scientist at the University of Tasmania interested in the climates of the past. Since the 1970s, a handful of scientists including Allen have been collecting samples of Tasmania’s ancient trees like the Huon and King Billy pines – some while they were still alive and some that dropped their last leaves tens of thousands of years ago. Continue reading...",
+      "title": "How did a doctor banned from practicing medicine in Canada get licensed in Florida?",
+      "summary": "And why does he recommend industrial bleach and antiparasitics to treat Covid, flu and cancer? Viliam “William” Makis lost his medical license in Canada in 2019 and was forbidden this year from referring to himself as a doctor in Alberta. Makis, whose research has been publicly supported by Florida’s surgeon general, Joseph Ladapo, now has an active medical license in Florida and is recommending antiparasitics and industrial bleach for illnesses on social media. He made a name for himself online by recommending unproven treatments, like the antiparasitic drug ivermectin, for treating Covid and cancer, and he also blamed Covid vaccines for cancer rates that began rising before the pandemic. Makis recently recommended that the more than 700,000 people who follow him on X turn to chlorine dioxide, a harmful industrial disinfectant, to help with flu and Covid, and he previously suggested it as a potential treatment for cancer. Continue reading...",
       "source": "The Guardian World",
-      "url": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
-      "published_at": "2026-12-19T23:43:01+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 37
-    },
-    {
-      "domain": "AI & công nghệ",
-      "category": "ai",
-      "title": "Ask HN: If AI alignment is solved, how does it prevent anyone from tampering it",
-      "summary": "I was thinking about all the focus on AI alignment, but even if we were to solve alignment perfectly, how does that stop a nation state (with access to model weights through however means) from patching the model weights to unalign it. I've been thinking that we've been thinking of misalignment as an emergent phenomenon, when the easier explanation might be that it'll be the humans in control that will induce such behavior (most likely directly). As long as humans are in the loop, how would a perfectly aligned model be ever safe from tampering? Or am I missing something here? I'd love to learn from other folks. (Sorry for the stifled title, had to edit it to fit the given character length) Comments URL: https://news.ycombinator.com/item?id=50971763 Points: 1 # Comments: 1",
-      "source": "Hacker News AI Discussions",
-      "url": "https://news.ycombinator.com/item?id=50971763",
-      "published_at": "2026-12-20T00:00:38+00:00",
+      "url": "https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida",
+      "published_at": "2026-12-20T14:09:17+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -39,26 +24,86 @@
     {
       "domain": "Thế giới",
       "category": "world",
-      "title": "Guardian publishes US government records on RFK Jr’s trip to Samoa",
-      "summary": "Kennedy said his 2019 Samoa trip ‘had nothing to do with vaccines’. Now his testimony is subject of Senate inquiry RFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit it Robert F Kennedy Jr traveled to Samoa in May and June 2019, when he was chair and chief legal counsel of one of the world’s leading anti-vaccine groups, Children’s Health Defense. Months later, a measles outbreak killed 83 people in the Pacific island country, mostly children under the age of five who had not received a vaccine. Years later, after Donald Trump picked Kennedy to lead the US Department of Health and Human Services, US senators grilled Kennedy about the visit during his confirmation hearing. The senators presented concerns first raised by public health experts and government officials who said Kennedy poured fuel on the fire of an anti-vaccination crisis. January Foia production February Foia production April Foia production May Foia production June Foia production July Foia production August Foia production September Foia production October Foia production November Foia production Complaint filed by Reporters Committee on behalf of the AP and Smith Foia request and co",
+      "title": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
+      "summary": "The Indigenous minority has condemned researchers for publishing traditional knowledge without consent An academic paper that drew international headlines with its accounts of elephants self-medicating has been condemned by members of Kenya’s Indigenous Ogiek minority, who say their traditional knowledge was published without their collective consent. The study, published in the journal Scientific Reports in September, documented observations of how African elephants are thought to use dozens of medicinal plants to treat their ailments. The research was conducted on the middle and upper slopes of Mount Elgon, on Kenya’s border with Uganda, an area its authors note is “sparsely populated, predominantly with people who identify as Ogiek”. Continue reading...",
       "source": "The Guardian World",
-      "url": "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip",
-      "published_at": "2026-12-18T17:58:54+00:00",
+      "url": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research",
+      "published_at": "2026-12-20T06:00:59+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
       "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
       "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 34
+      "score": 37
+    },
+    {
+      "domain": "AI & công nghệ",
+      "category": "ai",
+      "title": "DownViT: A CRPS-Based Alternative to Generative Models for Climate Precipitation Downscaling",
+      "summary": "arXiv:2612.29482v1 Announce Type: new Abstract: Generative deep learning methods have recently shown promising results in precipitation downscaling, particularly in their ability to reproduce extremes and fine-scale spatial structures. However, these methods typically require extensive hyperparameter optimization and substantial computational resources. We propose DownViT, a simple CRPS-based ensemble extension of a Vision Transformer that injects stochasticity by concatenating noise across different layers of the architecture, thereby transforming a deterministic downscaling architecture into an ensemble generator. Ensemble members are obtained from independent forward passes, avoiding the iterative inference required by methods such as diffusion models. To enhance spatial consistency, we adopt an augmented CRPS loss function combining grid-box and spectral terms through a weighting factor. Comparisons with state-of-the-art downscaling models from the CORDEX-ML-Bench show that DownViT reliably reproduces precipitation extremes, preserves spatial coherence across precipitation regimes, and achieves performance comparable to that of more complex generative approaches. Furthermore, t",
+      "source": "arXiv Machine Learning",
+      "url": "https://arxiv.org/abs/2612.29482",
+      "published_at": "2026-12-21T05:00:00+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 37
+    },
+    {
+      "domain": "AI & công nghệ",
+      "category": "ai",
+      "title": "GMAtari: An Atari Benchmark With Standardized Interface and Evaluation",
+      "summary": "arXiv:2612.29626v1 Announce Type: new Abstract: The Arcade Learning Environment (ALE) is a canonical environment for reinforcement learning research, with substantial work centered on 400k- and 200M-frame regimes. However, published results are often not directly comparable due to differences in environment configuration, training protocols, and statistical analysis. We introduce GMAtari, a benchmark designed to accelerate the development and reliable evaluation of algorithms that learn from a single stream of experience. We invert the conventional agent-environment relationship by introducing a standardized interface where the benchmark harness calls the agent and drives environment interaction. The harness is implemented in a single file with minimal software dependencies and ensures consistent environment interaction, logging, and scoring across agent implementations. We define single-game performance as the average reward per minute during learning, without separate testing phases. We aggregate performance across 32 Atari games using the geometric mean (GM), which weights proportional improvements equally across games and makes human normalization unnecessary. We compare six op",
+      "source": "arXiv Machine Learning",
+      "url": "https://arxiv.org/abs/2612.29626",
+      "published_at": "2026-12-21T05:00:00+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 37
+    },
+    {
+      "domain": "AI & công nghệ",
+      "category": "ai",
+      "title": "When Earlier Updates Change Later Ones: Interactions Among Stored Targets in Test-Time Training",
+      "summary": "arXiv:2612.29462v1 Announce Type: new Abstract: Test-Time Training (TTT) fits fast parameters to token targets. We ask when the fast state is additive in the targets and when earlier targets alter later writes. With keys, step sizes, and query held fixed, the state is additive at every step size when the fast model's output is linear in its parameters. Otherwise an earlier update can move the parameters to where the later write differs: the leading effect contracts the later output's parameter Hessian with the earlier write and the gradient of the queried output, so a nonzero Hessian permits an interaction without guaranteeing one. A nonlinear readout mixes targets even when every update is computed independently; mixed-target coefficients of the fast state exclude this readout mixing at every step size, and the forward-minus-reversed difference of the two-write mixed-target output coefficient cancels the readout term at leading order. An interaction among $r$ targets cannot appear before order $\\eta^r$, although its leading coefficient may vanish; we give that coefficient for every ordering of $r$ near-identity writes. A two-factor fast model is solved exactly: interactions generi",
+      "source": "arXiv Machine Learning",
+      "url": "https://arxiv.org/abs/2612.29462",
+      "published_at": "2026-12-21T05:00:00+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 37
     },
     {
       "domain": "Thế giới",
       "category": "world",
-      "title": "Record rainfall in Florida and snowfall in China after earthquake cause chaos",
-      "summary": "Tornadoes swept across eastern US, while blizzards in Gansu province added to challenges for displaced people A big storm system swept across the eastern US on Monday and Tuesday, bringing heavy rainfall, strong winds and some tornadoes, with Florida among the hardest hit. The National Weather Service issued 10 severe thunderstorm warnings and 11 tornado warnings across Florida on Monday, mainly affecting central and northern parts of the state, although three warnings were also issued for south Florida. An EF0 tornado (one measuring 0 on the Enhanced Fujita scale) touched down in Port Orange, causing minor damage to several homes. Heavy rainfall also triggered flood warnings along several rivers, with some areas north of Tampa receiving up to 25cm (10in) of rain. Vehicles were left stranded in flood water along US Route 19 in Holiday. Continue reading...",
+      "title": "Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people",
+      "summary": "Mass rally in Melbourne CBD on first day of new parliament over premier Jess Wilson’s pledge to repeal First Nations treaty Get our breaking news email , free app or daily news podcast In their thousands, protesters descended on Victoria’s parliament. Battling Melbourne’s sharp summer sun, holding signs and draped in Aboriginal flags, they packed Spring Street – stretching from Collins Street to La Trobe Street – their voices rising in protest. Inside, the new premier, Jess Wilson, was taking part in the formalities to mark the opening of the 61st parliament. Standing in the entrance hall – where Victoria’s treaty is displayed – she could hardly have missed the roar from outside. Continue reading...",
       "source": "The Guardian World",
-      "url": "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake",
-      "published_at": "2026-12-18T11:17:06+00:00",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/21/treaty-rally-protest-melbourne-victoria-ntwnfb",
+      "published_at": "2026-12-21T04:07:50+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 35
+    },
+    {
+      "domain": "Arsenal & Premier League",
+      "category": "football",
+      "title": "Arsenal vs Manchester United: Premier League preview, team news, stats & head-to-head - BBC",
+      "summary": "Arsenal vs Manchester United: Premier League preview, team news, stats & head-to-head BBC Arsenal vs Man Utd LIVE: Latest score and updates from Premier League London Evening Standard Arsenal 3-2 Manchester United: Premier League – as it happened The Guardian Arsenal vs Manchester United LIVE! Premier League match updates, news, score and how to watch and stream Sky Sports Arsenal vs Manchester United RECAP - Gunners win five-goal thriller to extend lead at top of table Football London Team news: Konsa and Hincapie come into defence Arsenal.com Arsenal vs Man Utd highlights and reaction as Reds go bottom of Premier League Manchester Evening News Man Utd player ratings vs Arsenal: Bruno Fernandes delivers but 3/10 flop lets side down Daily Express Line-ups confirmed: Arsenal v United Manchester United",
+      "source": "Google News Arsenal",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE14VzFEWnFXbmoyRlV0WUNlTkZwTjNsekFMZFY3anBuN01DUDBWcDdHaklucVdPdG9CdjdLazJlRWw2VGt3MVBOcmJkVkphVGQ5T1Qwc3JzMHhDR3NxUWNSMVZRdw?oc=5",
+      "published_at": "2026-12-19T17:22:08+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -67,28 +112,13 @@
       "score": 34
     },
     {
-      "domain": "AI & công nghệ",
-      "category": "ai",
-      "title": "Firm plans to turn 347 self-storage sites to tiny AI data centers with Microsoft",
-      "summary": "Article URL: https://www.tomshardware.com/tech-industry/data-centers/firm-plans-to-turn-self-storage-sites-into-tiny-ai-data-centers-with-microsoft-partnership-residents-protest-proposed-sites-as-developer-says-projects-are-solely-for-that-local-community Comments URL: https://news.ycombinator.com/item?id=50972232 Points: 5 # Comments: 0",
-      "source": "Hacker News AI Discussions",
-      "url": "https://www.tomshardware.com/tech-industry/data-centers/firm-plans-to-turn-self-storage-sites-into-tiny-ai-data-centers-with-microsoft-partnership-residents-protest-proposed-sites-as-developer-says-projects-are-solely-for-that-local-community",
-      "published_at": "2026-12-20T01:03:22+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 23
-    },
-    {
-      "domain": "AI & công nghệ",
-      "category": "ai",
-      "title": "Our favorite Installer things of 2026",
-      "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers, watching Gary […]",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-      "published_at": "2026-12-19T18:42:05+00:00",
+      "domain": "Arsenal & Premier League",
+      "category": "football",
+      "title": "Ipswich sack manager Gary O'Neil after heavy defeat at Brighton with club in Premier League relegation zone - Sky Sports",
+      "summary": "Ipswich sack manager Gary O'Neil after heavy defeat at Brighton with club in Premier League relegation zone Sky Sports Gary O’Neil sacked by Ipswich with ex-Premier League manager on list potential replacements talkSPORT Ipswich fans turn on O’Neil after Gómez double inspires Brighton thrashing The Guardian",
+      "source": "Google News Premier League",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOYldER1hwenpkMGtFeXp4VVVvVm5kLXFMbVRXMkJuYm9obHFwYm5XVUpQZHRnaVd0SXExV0h2U3ViTEpOZW5qRFVUTERydVVNSzVral8wazBRTjBVQm5La3dqUEpBRUNHUFVqazBfY2NJd1pDMjk4TnlBYmNqYW5SR1JFTjh3SnZxaVYwc1lfZnJmcVZTS1BiczhTMTJwbWsydVVLckVPSkMzQ1VneFc5aXZsR3pZQ2xXdmtBdlprcklIYlBWODB3MC1XMnB1cFNIbVJtMmxwV0syWk8xaExXRU5VOWRSUHY4TEJj?oc=5",
+      "published_at": "2026-12-20T21:53:52+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -97,13 +127,28 @@
       "score": 22
     },
     {
-      "domain": "Arsenal & Premier League",
-      "category": "football",
-      "title": "Haaland scores twice as Man City beat Hull to keep pressure on Arsenal",
-      "summary": "Erling Haaland scores either side of half-time to give Manchester City just their second win in the Premier League in two months, with a 2-1 victory over Hull City at the Etihad to move to within three points of champions Arsenal at the top of the table.",
-      "source": "BBC Sport Football",
-      "url": "https://www.bbc.co.uk/sport/football/videos/ck868ee7wx5no?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-19T20:00:18+00:00",
+      "domain": "Sáng tạo nội dung",
+      "category": "creator",
+      "title": "Hope you don't mind, but I took a peek at your profile. You should be able to keep reading @poteto on the For You tab. For my Following tab, we aren't aiming these restrictions at replying to existing posts. I'd need to see the exact methods for your hot take / lau - X",
+      "summary": "Hope you don't mind, but I took a peek at your profile. You should be able to keep reading @poteto on the For You tab. For my Following tab, we aren't aiming these restrictions at replying to existing posts. I'd need to see the exact methods for your hot take / lau X",
+      "source": "Google News X Threads & Creator Discussions",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5BUUFjVXZ1TEJnNTdOUHltX1EzWlhDSGNYTFAxRTV3UGp0Q1RNbTF3MHliMlBOaUpoVC1lSUJYUHpYd0VrRFBnTmM5ckZqV1dDVTREbXNNTkNodGM?oc=5",
+      "published_at": "2026-12-20T17:59:47+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 20
+    },
+    {
+      "domain": "Sáng tạo nội dung",
+      "category": "creator",
+      "title": "My fingernail is gone. My mouth is busted open. My neck is thrashed. My right shoulders hanging on by a thread. My left eardrum has a hole in it the size of Alaska. And yet…..I’m still better than you. And still. The One True Champion. 4x at 30. - X",
+      "summary": "My fingernail is gone. My mouth is busted open. My neck is thrashed. My right shoulders hanging on by a thread. My left eardrum has a hole in it the size of Alaska. And yet…..I’m still better than you. And still. The One True Champion. 4x at 30. X",
+      "source": "Google News X Threads & Creator Discussions",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9XYnk3ZkNSYVhqNW5DSE9KdV85UGlsQTk5ZWZjZjVxYndKd0dSb3BUbHdXamFXc0huU0tCWlVUUzBieFNXVGNOdTJjQ1JMZGlTVnJYMDVqZk9UY1hX?oc=5",
+      "published_at": "2026-12-20T14:44:13+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -114,26 +159,26 @@
     {
       "domain": "Arsenal & Premier League",
       "category": "football",
-      "title": "Liverpool 2-1 Tottenham: Cody Gakpo scores twice to haunt Spurs as Reds go third in Premier League - Sky Sports",
-      "summary": "Liverpool 2-1 Tottenham: Cody Gakpo scores twice to haunt Spurs as Reds go third in Premier League Sky Sports Liverpool 2-1 Tottenham: Premier League – as it happened The Guardian Gakpo double helps Liverpool beat Spurs BBC",
-      "source": "Google News Premier League",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPVFJ2SWd3eXRKaUdRN0g3OVhkZ3NUbEhIYjFqNXJEb3RmblBzSnBuNExLZmVSQ3VBXzJnVUlQUmRCb2ZwejhZd2M5ZFBQSllnNjV4V0x6dDF6aFk1eXlqNmpXcUV4U1NiSTBtbEJ0MmR0UHBVTExEMURoNXVOQjFuSEtHdzMySVR6bFRvRW9xM0tlb0lIcEI4RmlmcGpUd0ZEbDZISExDNXJQeTB4b05raENmbjd0R1pDTndFT3l4T3B3UGdKRGd6UHRwRUZDQ2g3UFZaRERsZWl2aDZZd1RR?oc=5",
-      "published_at": "2026-12-20T04:37:55+00:00",
+      "title": "Man Utd players need to acknowledge relegation battle - Rooney",
+      "summary": "Match of the Day pundits Alan Shearer and Wayne Rooney believe Manchester United's players need to accept they are at risk of being relegated from the Premier League before they can start to turn things around under Mauricio Pochettino at Old Trafford.",
+      "source": "BBC Sport Football",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cm4ggdll5g5do?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-20T23:17:20+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
       "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
       "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 19
+      "score": 20
     },
     {
-      "domain": "Arsenal & Premier League",
-      "category": "football",
-      "title": "'He's forcing it' - What went wrong with Donnarumma blunder?",
-      "summary": "Match of the Day pundits Dion Dublin and Joe Hart look at what led to the Manchester City goalkeeper Gianluigi Donnarumma gifting Hull City a goal in his side's 2-1 win in the Premier League.",
-      "source": "BBC Sport Football",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cq3dgd7x4epno?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-20T00:01:47+00:00",
+      "domain": "Sáng tạo nội dung",
+      "category": "creator",
+      "title": "I resigned from Google today. I ran the interpretability team for 3 years. I don’t think the field is on track to solve AI safety or interpretability in time. AI is going too fast. We urgently need to slow AI development and speed up safety. I’m shifting focus to buying us ti - X",
+      "summary": "I resigned from Google today. I ran the interpretability team for 3 years. I don’t think the field is on track to solve AI safety or interpretability in time. AI is going too fast. We urgently need to slow AI development and speed up safety. I’m shifting focus to buying us ti X",
+      "source": "Google News X Threads & Creator Discussions",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBhQ1Jocy1iaWJNR3poUFNZYzVjNXJsNFcta2lEYWo0LVRuM3NSanJvcG5rWVZ3d05ZOHRkeG9FVzhRdjVnRmJHQTdUcUNvdzNYdDRGVVY0LWs4Y0xZeWt3eg?oc=5",
+      "published_at": "2026-12-18T19:43:03+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -159,11 +204,11 @@
     {
       "domain": "Việt Nam",
       "category": "vietnam",
-      "title": "Pomina bị chủ nợ nộp đơn yêu cầu mở thủ tục phá sản",
-      "summary": "Tòa án đã thụ lý đơn yêu cầu mở thủ tục phá sản Thép Pomina từ một chủ nợ do quá hạn thanh toán, song doanh nghiệp cho biết vẫn duy trì sản xuất để trả.",
+      "title": "Kinh tế tư nhân - từ 'núp bóng' thành trụ cột tăng trưởng",
+      "summary": "Những xưởng nhỏ như gạch bông Đồng Tâm hay kem Thorakao từng phải đóng cửa, lặng lẽ làm ăn trong bóng tối, tới khi những tư duy về kinh tế tư nhân được cởi trói.",
       "source": "VnExpress Kinh doanh",
-      "url": "https://vnexpress.net/pomina-bi-chu-no-nop-don-yeu-cau-mo-thu-tuc-pha-san-5158107.html",
-      "published_at": "2026-12-20T03:40:28+00:00",
+      "url": "https://vnexpress.net/kinh-te-tu-nhan-tu-nup-bong-thanh-tru-cot-tang-truong-5158210.html",
+      "published_at": "2026-12-21T01:06:00+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -174,11 +219,11 @@
     {
       "domain": "Việt Nam",
       "category": "vietnam",
-      "title": "Cháy tầng hầm chung cư ở TP HCM, hàng trăm cư dân sơ tán",
-      "summary": "Lửa bùng lên tại buồng kỹ thuật ở tầng hầm chung cư Samsora Riverside, phường Đông Hòa, khói đen tỏa mù mịt khiến hàng trăm cư dân phải sơ tán, sáng 20/12.",
-      "source": "VnExpress Thời sự",
-      "url": "https://vnexpress.net/chay-tang-ham-chung-cu-o-tp-hcm-hang-tram-cu-dan-so-tan-5158103.html",
-      "published_at": "2026-12-20T03:17:58+00:00",
+      "title": "Xếp hạng giải ngân đầu tư công của địa phương, bộ ngành",
+      "summary": "Khối bộ, ngành mới thực hiện 76% vốn đầu tư công tính đến ngày 10/12, thấp hơn nhiều mức 94% của địa phương, và đang giữ hai phần năm lượng vốn chưa giải ngân của cả nước.",
+      "source": "VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/xep-hang-giai-ngan-dau-tu-cong-cua-dia-phuong-bo-nganh-5157608.html",
+      "published_at": "2026-12-20T22:00:00+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -189,47 +234,17 @@
     {
       "domain": "Việt Nam",
       "category": "vietnam",
-      "title": "Nhà máy muốn tuyển lao động nước ngoài để giải cơn khát nhân công",
-      "summary": "Doanh nghiệp muốn thuê lao động phổ thông nước ngoài để vượt qua giai đoạn khó khăn, song chuyên gia cảnh báo giải pháp này có thể \"mất nhiều hơn được\".",
-      "source": "VnExpress Thời sự",
-      "url": "https://vnexpress.net/nha-may-muon-tuyen-lao-dong-nuoc-ngoai-de-giai-con-khat-nhan-cong-5157405.html",
-      "published_at": "2026-12-19T23:00:00+00:00",
+      "title": "Nên đầu tư bao nhiêu vào vàng để có lãi tốt nhất?",
+      "summary": "Hội đồng Vàng Thế giới cho rằng vàng nên chiếm 6% danh mục theo dữ liệu lịch sử, có thể tăng lên 9% khi lãi suất giảm và điều kiện tài chính nới lỏng.",
+      "source": "VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/nen-dau-tu-bao-nhieu-vao-vang-de-co-lai-tot-nhat-5158155.html",
+      "published_at": "2026-12-20T17:05:00+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
       "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
       "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
       "score": 17
-    },
-    {
-      "domain": "Sách",
-      "category": "books",
-      "title": "The Literary Industry Is Destroying Its Own Credibility on AI detection",
-      "summary": "Article URL: https://www.theatlantic.com/ideas/2026/12/pangram-ai-literature-denial/689790/ Comments URL: https://news.ycombinator.com/item?id=50971609 Points: 2 # Comments: 0",
-      "source": "Hacker News AI Discussions",
-      "url": "https://www.theatlantic.com/ideas/2026/12/pangram-ai-literature-denial/689790/",
-      "published_at": "2026-12-19T23:43:11+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 17
-    },
-    {
-      "domain": "Nước & năng lượng",
-      "category": "water",
-      "title": "ClearCoast Water Filtration Announces Referral Partner Program for Palm Beach County Businesses - Digital Journal",
-      "summary": "ClearCoast Water Filtration Announces Referral Partner Program for Palm Beach County Businesses Digital Journal",
-      "source": "Google News Water Technology",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObUhJSTUtREk3LTBJVjdZa3hfMXg5UEpReDgzaXRRY3dySENrYVVYZ2ZsN1JRQktCWm1ha3kyWGlhSWVwSTBGbDBmY0k5cEdselR2Ym9DVGppdG03NjFLUEdlSHVFZWZIcl8zczBuREhTREFoejFOZjlheC1CSW42M2JZTDFBTExuQmhYRjZXcktjQVNQa1g3cVVITVVQdzJKMGpTRHVaZEJfM1hVVExiTVdQWHBnVEdU?oc=5",
-      "published_at": "2026-12-19T20:10:16+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 15
     },
     {
       "domain": "Sách",
@@ -247,22 +262,48 @@
       "score": 14
     },
     {
-      "domain": "Nước & năng lượng",
-      "category": "water",
-      "title": "Washington State passes heat pump-forward commercial energy code - Facilities Dive",
-      "summary": "Washington State passes heat pump-forward commercial energy code Facilities Dive",
-      "source": "Google News Energy",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVEdOV1pKdDJhNXVuM29IeGlEX0xnZUI3TzV5V3BRbklEYTFHZ3Q0MnZGN1NKQS1Od1lVYUVwMnpVd2s1NGZIQlFUTEZFdW56UXNuWFpxOU5Hazg5ODFoZ0tiMUozSGVTVWlBYTRtbENkTjBXdGxYaXEtaXIzYnNpSU5ZM2hGQks0SGxfd2c0MTlmZGpaSURqUWRHdlp2cVotRnkxeHB2TUpNeEVH?oc=5",
-      "published_at": "2026-12-17T18:52:56+00:00",
+      "domain": "Sách",
+      "category": "books",
+      "title": "Liberal absolutism",
+      "summary": "The great and misunderstood Louis Hartz warned that American liberalism, held as a national faith, leaves no room for dissent - by Harvey Neptune Read on Aeon",
+      "source": "Aeon Essays",
+      "url": "https://aeon.co/essays/louis-hartzs-critique-of-the-liberal-tradition-in-america",
+      "published_at": "2026-12-14T11:00:00+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
       "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
       "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 11
+      "score": 12
     }
   ],
   "themes": [
+    {
+      "id": "prices_energy",
+      "title": "Giá cả, lạm phát và năng lượng",
+      "status": "Mẫu hình cần kiểm chứng",
+      "reading": "Nhiều tin về giá, tiền tệ hoặc nguồn cung có thể cùng phản ánh áp lực chi phí. Cần kiểm tra chỉ số gốc, mốc thời gian và xem các bài có thực sự nói về cùng một cơ chế hay không.",
+      "falsifier": "Bác bỏ giả thuyết nếu dữ liệu gốc không xác nhận diễn biến giá/nguồn cung hoặc các bài nói về thị trường và thời kỳ không liên quan.",
+      "evidence_count": 2,
+      "source_count": 2,
+      "source_note": "Có nhiều nguồn trong batch",
+      "evidence": [
+        {
+          "title": "Shares climb in Asia, traders wary on Nvidia, inflation - Reuters",
+          "source": "Reuters via Google News",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5",
+          "published_at": "2026-12-21T05:14:24+00:00",
+          "summary": "Shares climb in Asia, traders wary on Nvidia, inflation Reuters"
+        },
+        {
+          "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+          "source": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-18T08:12:12+00:00",
+          "summary": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation."
+        }
+      ]
+    },
     {
       "id": "ai_work",
       "title": "AI đi từ năng lực mô hình sang vận hành và công việc",
@@ -270,36 +311,36 @@
       "reading": "Các bài về mô hình, suy luận và công việc có thể cho thấy AI đang được đánh giá theo chi phí triển khai và kết quả vận hành, không chỉ theo khả năng trình diễn. Cần phân biệt nghiên cứu thử nghiệm với sản phẩm đã được triển khai.",
       "falsifier": "Bác bỏ nếu bài chỉ mô tả nghiên cứu hoặc tuyên bố của doanh nghiệp mà không có kết quả triển khai độc lập.",
       "evidence_count": 4,
-      "source_count": 3,
-      "source_note": "Có nhiều nguồn trong batch",
+      "source_count": 1,
+      "source_note": "Chỉ một nguồn xuất bản trong batch",
       "evidence": [
         {
-          "title": "Europe Tonigth: Europe’s defining 2026 in review: expanding East, shifting Right, and glancing back at Britain",
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/19/europe-tonigth-europes-defining-2026-in-review-expanding-east-shifting-right-and-glancing-",
-          "published_at": "2026-12-19T12:13:27+00:00",
-          "summary": "A look back at Europe’s defining 2026: final EU accession talks with Ukraine, a new asylum framework amid deadlier sea crossings, elections in Spain, the AfD’s rise, Italy’s Olympics, and UK PM Andy Burnham’s EU flirtation. Wishing you a Merry Christmas from Brussels—see you back on 11 January 2027."
+          "title": "DownViT: A CRPS-Based Alternative to Generative Models for Climate Precipitation Downscaling",
+          "source": "arXiv Machine Learning",
+          "url": "https://arxiv.org/abs/2612.29482",
+          "published_at": "2026-12-21T05:00:00+00:00",
+          "summary": "arXiv:2612.29482v1 Announce Type: new Abstract: Generative deep learning methods have recently shown promising results in precipitation downscaling, particularly in their ability to reproduce extremes and fine-scale spatial structures. However, these methods typically require extensive hyperparameter optimization and substantial computational resources. We propose DownViT, a simple CRPS-based ensemble extension of a Vision Transformer that injects stochasticity by concatenating noise across diff"
         },
         {
-          "title": "The year AI got better, and the backlash got worse",
-          "source": "The Verge AI",
-          "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-          "published_at": "2026-12-20T00:06:08+00:00",
-          "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]"
+          "title": "TTS-Route: Query-Adaptive Test-Time Scaling Graphs on the Fly",
+          "source": "arXiv Machine Learning",
+          "url": "https://arxiv.org/abs/2612.29495",
+          "published_at": "2026-12-21T05:00:00+00:00",
+          "summary": "arXiv:2612.29495v1 Announce Type: new Abstract: Test-Time Scaling (TTS) improves large language models (LLMs) by allocating additional computation at inference time. However, existing work typically optimizes task-level compute allocation, such as using a single TTS graph across a task, overlooking substantial variation in per-query compute requirements. We therefore study a novel problem of query-adaptive TTS routing: given a weak-to-strong LLM pool and a target average compute budget, the goal"
         },
         {
-          "title": "Small pipes could be a big business — if Autofac can automate it",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
-          "published_at": "2026-12-17T19:30:32+00:00",
-          "summary": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visibility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty-gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries critical […]"
+          "title": "ActivationSMC: Sequential Monte Carlo for Optimizing Activation Steering",
+          "source": "arXiv Machine Learning",
+          "url": "https://arxiv.org/abs/2612.29686",
+          "published_at": "2026-12-21T05:00:00+00:00",
+          "summary": "arXiv:2612.29686v1 Announce Type: new Abstract: Activation steering controls pretrained language models and beyond at inference by modifying internal activations, but its effectiveness hinges on jointly deciding where and how strongly to intervene. This creates a hard optimization over a mixed discrete-continuous space with coupled layer choices and often non-differentiable rewards, poorly handled by fixed grids or greedy decoupled search. We introduce ActivationSMC, a derivative-free black-box "
         },
         {
-          "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-          "source": "The Verge AI",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-          "published_at": "2026-12-18T13:00:03+00:00",
-          "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI […]"
+          "title": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training",
+          "source": "arXiv Machine Learning",
+          "url": "https://arxiv.org/abs/2612.29491",
+          "published_at": "2026-12-21T05:00:00+00:00",
+          "summary": "arXiv:2612.29491v1 Announce Type: new Abstract: Long-horizon agent trajectories are expensive to obtain because most existing pipelines synthesize them in manually engineered executable environments. We present Web2LongTraj, a corpus-first pipeline that mines natural web corpora for real multi-step problem-solving records and compiles them into source-grounded agent trajectories, with actions and outcomes constrained by the source and observations audited for machine-output form. Screening 317 m"
         }
       ]
     },
@@ -310,9 +351,23 @@
       "reading": "Các diễn biến chính trị và thương mại có thể ảnh hưởng đến vận tải, giá đầu vào hoặc quyết định đầu tư. Chưa thể suy ra tác động tới Việt Nam nếu chưa biết tuyến hàng, mặt hàng và mức độ phơi nhiễm.",
       "falsifier": "Bác bỏ nếu chưa có thay đổi chính sách/luồng hàng thực tế hoặc mặt hàng liên quan không gắn với Việt Nam.",
       "evidence_count": 4,
-      "source_count": 3,
+      "source_count": 2,
       "source_note": "Có nhiều nguồn trong batch",
       "evidence": [
+        {
+          "title": "Time Series Foundation Models Can Be Effective Forecasters for Irregular Time Series",
+          "source": "arXiv Machine Learning",
+          "url": "https://arxiv.org/abs/2612.29573",
+          "published_at": "2026-12-21T05:00:00+00:00",
+          "summary": "arXiv:2612.29573v1 Announce Type: new Abstract: Time series foundation models (TSFMs) offer strong zero-shot forecasting across domains. Their ability to transfer without task-specific training makes them attractive for sparse irregular forecasting, yet they are typically applied to regularly sampled sequences. Inspired by temporal point process modeling, we study an inference-time event-sequence interface that represents each observed event by its value and inter-event interval, enabling frozen"
+        },
+        {
+          "title": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
+          "published_at": "2026-12-20T23:07:02+00:00",
+          "summary": "Upstate New York governments dispute what they call ‘petty, unlawful’ discarding of Indigenous-derived name Two local governments in upstate New York are challenging what they call the Trump administration ’s “petty and unlawful” renaming of Lake Ontario to Lake America. Amid an escalating trade war with Canada that he started, Donald Trump signed an executive order in August directing the interior department to change the name of the smallest of the five Great Lakes on the US-Canadian border “w"
+        },
         {
           "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
           "source": "The Guardian World",
@@ -326,20 +381,6 @@
           "url": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
           "published_at": "2026-12-16T16:31:39+00:00",
           "summary": "Delayed report claims United Arab Emirates armed factions and mercenaries in defiance of UN arms embargo The UK mission at the United Nations in New York is pressing for the urgent publication of a report prepared by UN weapons experts asserting that the United Arab Emirates has been arming factions and mercenaries in the Sudan civil war in defiance of a UN arms embargo. The report was completed in August and contains authoritative accounts of the brutality shown by the UAE-backed Rapid Support "
-        },
-        {
-          "title": "Why is the world so worried about China’s control of rare earths?",
-          "source": "MIT Technology Review",
-          "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
-          "published_at": "2026-12-17T11:00:00+00:00",
-          "summary": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right, the international political order hinges in part on lanthanide metals—did you have that on your 2026 bingo card? (Lanthanides…"
-        },
-        {
-          "title": "Sudan war still world's largest humanitarian crisis",
-          "source": "Deutsche Welle World",
-          "url": "https://www.dw.com/en/sudan-war-still-world-s-largest-humanitarian-crisis/a-80263413?maca=en-rss-en-all-1573-xml-mrss",
-          "published_at": "2026-12-19T16:49:00+00:00",
-          "summary": "The war in Sudan looks to be no closer to any sort of peace deal. The humanitarian situation continues to devolve as foreign actors extend their damaging roles, backing one side or the other, in the conflict."
         }
       ]
     },
@@ -350,36 +391,36 @@
       "reading": "Chỉ đáng nâng thành tín hiệu khi có văn bản hoặc số liệu gốc, phạm vi áp dụng và nhóm chịu tác động xác định được. Tin kinh doanh đơn lẻ chưa đủ để kết luận xu hướng kinh tế Việt Nam.",
       "falsifier": "Bác bỏ nếu không có văn bản/số liệu gốc hoặc nội dung không tạo thay đổi đáng kể với doanh nghiệp.",
       "evidence_count": 4,
-      "source_count": 2,
-      "source_note": "Có nhiều nguồn trong batch",
+      "source_count": 1,
+      "source_note": "Chỉ một nguồn xuất bản trong batch",
       "evidence": [
         {
-          "title": "Pomina bị chủ nợ nộp đơn yêu cầu mở thủ tục phá sản",
+          "title": "Xếp hạng giải ngân đầu tư công của địa phương, bộ ngành",
           "source": "VnExpress Kinh doanh",
-          "url": "https://vnexpress.net/pomina-bi-chu-no-nop-don-yeu-cau-mo-thu-tuc-pha-san-5158107.html",
-          "published_at": "2026-12-20T03:40:28+00:00",
-          "summary": "Tòa án đã thụ lý đơn yêu cầu mở thủ tục phá sản Thép Pomina từ một chủ nợ do quá hạn thanh toán, song doanh nghiệp cho biết vẫn duy trì sản xuất để trả."
+          "url": "https://vnexpress.net/xep-hang-giai-ngan-dau-tu-cong-cua-dia-phuong-bo-nganh-5157608.html",
+          "published_at": "2026-12-20T22:00:00+00:00",
+          "summary": "Khối bộ, ngành mới thực hiện 76% vốn đầu tư công tính đến ngày 10/12, thấp hơn nhiều mức 94% của địa phương, và đang giữ hai phần năm lượng vốn chưa giải ngân của cả nước."
         },
         {
-          "title": "Nhà máy muốn tuyển lao động nước ngoài để giải cơn khát nhân công",
-          "source": "VnExpress Thời sự",
-          "url": "https://vnexpress.net/nha-may-muon-tuyen-lao-dong-nuoc-ngoai-de-giai-con-khat-nhan-cong-5157405.html",
-          "published_at": "2026-12-19T23:00:00+00:00",
-          "summary": "Doanh nghiệp muốn thuê lao động phổ thông nước ngoài để vượt qua giai đoạn khó khăn, song chuyên gia cảnh báo giải pháp này có thể \"mất nhiều hơn được\"."
-        },
-        {
-          "title": "Trung tâm hội nghị kiến trúc 'bó tre' bên biển Quy Nhơn",
-          "source": "VnExpress Thời sự",
-          "url": "https://vnexpress.net/trung-tam-hoi-nghi-kien-truc-bo-tre-ben-bien-quy-nhon-5156840.html",
-          "published_at": "2026-12-20T03:00:00+00:00",
-          "summary": "Trung tâm hội nghị Anya Center có tổng đầu tư gần 300 tỷ đồng, với kiến trúc lấy cảm hứng từ hình tượng bó tre và hàng nghìn cây xanh."
-        },
-        {
-          "title": "Lần đầu xuất khẩu thủy tinh thu gần 1,5 tỷ USD",
+          "title": "Nên đầu tư bao nhiêu vào vàng để có lãi tốt nhất?",
           "source": "VnExpress Kinh doanh",
-          "url": "https://vnexpress.net/lan-dau-xuat-khau-thuy-tinh-thu-gan-1-5-ty-usd-5158070.html",
-          "published_at": "2026-12-20T01:38:44+00:00",
-          "summary": "Thủy tinh và các sản phẩm từ thủy tinh xuất khẩu gần 1,5 tỷ USD trong 11 tháng, vượt kim ngạch cả năm ngoái và cao nhất từ trước đến nay."
+          "url": "https://vnexpress.net/nen-dau-tu-bao-nhieu-vao-vang-de-co-lai-tot-nhat-5158155.html",
+          "published_at": "2026-12-20T17:05:00+00:00",
+          "summary": "Hội đồng Vàng Thế giới cho rằng vàng nên chiếm 6% danh mục theo dữ liệu lịch sử, có thể tăng lên 9% khi lãi suất giảm và điều kiện tài chính nới lỏng."
+        },
+        {
+          "title": "Giá vàng dự kiến khó tăng trước kỳ nghỉ lễ cuối năm",
+          "source": "VnExpress Kinh doanh",
+          "url": "https://vnexpress.net/gia-vang-du-kien-kho-tang-truoc-ky-nghi-le-cuoi-nam-5158193.html",
+          "published_at": "2026-12-20T12:38:34+00:00",
+          "summary": "Phần lớn chuyên gia Phố Wall dự báo giá vàng sụt hoặc đi ngang trong tuần tới, nhà đầu tư cá nhân chia đều giữa hai chiều tăng và giảm."
+        },
+        {
+          "title": "Thượng viện Mỹ thông qua dự luật kiểm soát xuất khẩu chip AI",
+          "source": "VnExpress Kinh doanh",
+          "url": "https://vnexpress.net/thuong-vien-my-thong-qua-du-luat-kiem-soat-xuat-khau-chip-ai-5158298.html",
+          "published_at": "2026-12-21T03:47:07+00:00",
+          "summary": "Giới chức Mỹ đang gấp rút tìm cách siết xuất khẩu chip sau bê bối ngoại tình của CEO Nvidia Jensen Huang."
         }
       ]
     }
@@ -390,49 +431,49 @@
       "domain": "AI & công nghệ",
       "items": 40,
       "usable": 40,
-      "sources": 9
+      "sources": 8
     },
     {
       "category": "world",
       "domain": "Thế giới",
-      "items": 64,
-      "usable": 64,
-      "sources": 14
+      "items": 65,
+      "usable": 65,
+      "sources": 12
     },
     {
       "category": "vietnam",
       "domain": "Việt Nam",
-      "items": 13,
-      "usable": 13,
-      "sources": 3
+      "items": 8,
+      "usable": 8,
+      "sources": 1
     },
     {
       "category": "water",
       "domain": "Nước & năng lượng",
-      "items": 2,
-      "usable": 2,
-      "sources": 2
+      "items": 0,
+      "usable": 0,
+      "sources": 0
     },
     {
       "category": "football",
       "domain": "Arsenal & Premier League",
-      "items": 25,
-      "usable": 25,
-      "sources": 4
+      "items": 27,
+      "usable": 27,
+      "sources": 3
     },
     {
       "category": "books",
       "domain": "Sách",
-      "items": 5,
-      "usable": 5,
-      "sources": 4
+      "items": 4,
+      "usable": 4,
+      "sources": 3
     },
     {
       "category": "creator",
       "domain": "Sáng tạo nội dung",
-      "items": 0,
-      "usable": 0,
-      "sources": 0
+      "items": 6,
+      "usable": 6,
+      "sources": 2
     },
     {
       "category": "trends",
@@ -444,94 +485,74 @@
   ],
   "links": [
     {
-      "a": "How far back in time do you have to go to find an Australia as hot as 2026? Ancient trees offer clues",
-      "b": "Ask HN: If AI alignment is solved, how does it prevent anyone from tampering it",
+      "a": "How did a doctor banned from practicing medicine in Canada get licensed in Florida?",
+      "b": "DownViT: A CRPS-Based Alternative to Generative Models for Climate Precipitation Downscaling",
       "terms": [
-        "been",
-        "even",
-        "long",
+        "more",
+        "recently"
+      ],
+      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
+    },
+    {
+      "a": "How did a doctor banned from practicing medicine in Canada get licensed in Florida?",
+      "b": "Ipswich sack manager Gary O'Neil after heavy defeat at Brighton with club in Premier League relegation zone - Sky Sports",
+      "terms": [
+        "potential",
+        "turn"
+      ],
+      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
+    },
+    {
+      "a": "How did a doctor banned from practicing medicine in Canada get licensed in Florida?",
+      "b": "Man Utd players need to acknowledge relegation battle - Rooney",
+      "terms": [
+        "before",
+        "turn"
+      ],
+      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
+    },
+    {
+      "a": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
+      "b": "GMAtari: An Atari Benchmark With Standardized Interface and Evaluation",
+      "terms": [
+        "published",
+        "research",
+        "without"
+      ],
+      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
+    },
+    {
+      "a": "DownViT: A CRPS-Based Alternative to Generative Models for Climate Precipitation Downscaling",
+      "b": "Hope you don't mind, but I took a peek at your profile. You should be able to keep reading @poteto on the For You tab. For my Following tab, we aren't aiming these restrictions at replying to existing posts. I'd need to see the exact methods for your hot take / lau - X",
+      "terms": [
+        "methods",
+        "these"
+      ],
+      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
+    },
+    {
+      "a": "When Earlier Updates Change Later Ones: Interactions Among Stored Targets in Test-Time Training",
+      "b": "I resigned from Google today. I ran the interpretability team for 3 years. I don’t think the field is on track to solve AI safety or interpretability in time. AI is going too fast. We urgently need to slow AI development and speed up safety. I’m shifting focus to buying us ti - X",
+      "terms": [
+        "fast",
+        "time"
+      ],
+      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
+    },
+    {
+      "a": "Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people",
+      "b": "Arsenal vs Manchester United: Premier League preview, team news, stats & head-to-head - BBC",
+      "terms": [
+        "daily",
         "news",
-        "through"
-      ],
-      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
-    },
-    {
-      "a": "How far back in time do you have to go to find an Australia as hot as 2026? Ancient trees offer clues",
-      "b": "Our favorite Installer things of 2026",
-      "terms": [
-        "2026",
-        "been",
-        "reading",
-        "warm"
-      ],
-      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
-    },
-    {
-      "a": "How far back in time do you have to go to find an Australia as hot as 2026? Ancient trees offer clues",
-      "b": "Thomas Nagel",
-      "terms": [
-        "2026",
-        "been"
-      ],
-      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
-    },
-    {
-      "a": "How far back in time do you have to go to find an Australia as hot as 2026? Ancient trees offer clues",
-      "b": "The Literary Industry Is Destroying Its Own Credibility on AI detection",
-      "terms": [
-        "2026",
-        "news"
-      ],
-      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
-    },
-    {
-      "a": "Ask HN: If AI alignment is solved, how does it prevent anyone from tampering it",
-      "b": "Thomas Nagel",
-      "terms": [
-        "been",
-        "most"
-      ],
-      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
-    },
-    {
-      "a": "Ask HN: If AI alignment is solved, how does it prevent anyone from tampering it",
-      "b": "The Literary Industry Is Destroying Its Own Credibility on AI detection",
-      "terms": [
-        "comments",
-        "https",
-        "item",
-        "news",
-        "points",
-        "ycombinator"
-      ],
-      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
-    },
-    {
-      "a": "Record rainfall in Florida and snowfall in China after earthquake cause chaos",
-      "b": "Our favorite Installer things of 2026",
-      "terms": [
-        "also",
-        "reading"
-      ],
-      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
-    },
-    {
-      "a": "Firm plans to turn 347 self-storage sites to tiny AI data centers with Microsoft",
-      "b": "The Literary Industry Is Destroying Its Own Credibility on AI detection",
-      "terms": [
-        "article",
-        "comments",
-        "https",
-        "industry",
-        "item",
-        "news"
+        "premier"
       ],
       "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
     }
   ],
   "domain_notes": [
     {
-      "domain": "Sáng tạo nội dung",
+      "domain": "Nước & năng lượng",
       "status": "Thiếu dữ liệu",
       "note": "Chỉ 0 mục có tóm tắt dùng được; không tạo kết luận mạnh."
     },

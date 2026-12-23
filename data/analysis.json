@@ -1,11 +1,71 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T06:44:46.874747+00:00",
-  "input_generated_at": "2026-12-22T06:44:46.825692+00:00",
+  "generated_at": "2026-12-23T06:01:31.213718+00:00",
+  "input_generated_at": "2026-12-23T06:01:31.156425+00:00",
   "method": "Quy tắc miễn phí: loại trùng URL/tiêu đề, ưu tiên mục có tóm tắt và link nguồn. Không dùng LLM; diễn giải chỉ là khung kiểm chứng, không phải phân tích chuyên gia.",
   "items_in": 150,
   "items_after_dedup": 150,
   "signals": [
+    {
+      "domain": "AI & công nghệ",
+      "category": "ai",
+      "title": "ParaGen-Bench: A Benchmark for Neural Network Parameter Generation",
+      "summary": "arXiv:2612.31592v1 Announce Type: new Abstract: Neural network parameter generation is a paradigm of producing the trained weights of a target network through a learned generator. It has emerged as a new direction for acquiring model parameters beyond hand-designed algorithms and backpropagation. However, the field still lacks a benchmark that enables comprehensive and standardized comparison across existing methods and provides a systematic understanding of the current state of development. To close this gap, we introduce ParaGen-Bench, the first benchmark for neural network parameter generation, covering image classification, text classification, image segmentation, reasoning, coding, multimodal understanding, and reinforcement learning. It comprises 44,000 trained checkpoints across 41 architectures and 29 datasets, each paired with 50 paraphrased prompts and structured metadata capturing training trajectories and hyperparameters. We conduct a comprehensive evaluation of ten representative methods spanning three paradigms: diffusion-based, hypernetwork-based, and large language model (LLM)-conditioned approaches. Results show that larger and more structurally complex target mode",
+      "source": "arXiv Machine Learning",
+      "url": "https://arxiv.org/abs/2612.31592",
+      "published_at": "2026-12-23T05:00:00+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 37
+    },
+    {
+      "domain": "AI & công nghệ",
+      "category": "ai",
+      "title": "UniTra: Learning Unified Transition Representations for Latent World Models",
+      "summary": "arXiv:2612.31430v1 Announce Type: new Abstract: World models commonly learn forward dynamics by predicting future states from current states and actions. Yet the same interaction can also be formulated through inverse dynamics, which infers the action from the initial and resulting states, and backward dynamics, which infers the initial state from the action and resulting state. These formulations capture different environment dynamics underlying the same interaction, raising the question of whether they reveal a shared underlying dynamical structure. To answer this question, we propose UniTra, a transition-centric representation learning framework for latent world models. UniTra represents an interaction as a state transition and learns a unified representation across different dynamical formulations. By combining masked-transition prediction with cross-formulation consistency, UniTra encourages the learned representations to capture the underlying dynamical structure shared across different formulations. The resulting representation supports multiple dynamics readouts, including forward prediction, inverse action inference, and backward state inference. Extensive experiments prov",
+      "source": "arXiv Machine Learning",
+      "url": "https://arxiv.org/abs/2612.31430",
+      "published_at": "2026-12-23T05:00:00+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 37
+    },
+    {
+      "domain": "AI & công nghệ",
+      "category": "ai",
+      "title": "Do We Need Target Networks in Deep Q-Learning? (Comparing targetless DQN with classical DDQN)",
+      "summary": "arXiv:2612.31470v1 Announce Type: new Abstract: We analyze the role of a target network in finding an optimal policy in Deep Q-Learning, an important Deep Reinforcement Learning (DeepRL) algorithm. It is generally regarded as a key component of a successful implementation. We mathematically compare the performance of the DQL with and without a target network in various learning scenarios. We do this by presenting a finite-time analysis for online DQL. We calculate the rate at which the two policies, with and without a target network, diverge. We show that the rate is governed by the average Euclidean distance between the state-actions explored by the two versions. We also found that dropping the target network after some initial training does not affect the quality of the policy found. Surprisingly, we found that dropping the target network reduces training variance, boosting numerical stability in the later training stages. A target network is used by Double Deep Q-Learning (DDQL), a popular variant of DQL, to mitigate the overestimation (of the Q-function) problem. We show that this mitigation is only transient, and they both have identical asymptotic performance. To summarize, o",
+      "source": "arXiv Machine Learning",
+      "url": "https://arxiv.org/abs/2612.31470",
+      "published_at": "2026-12-23T05:00:00+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 37
+    },
+    {
+      "domain": "Thế giới",
+      "category": "world",
+      "title": "Jess Wilson fails in bid to pass protest laws ahead of Invasion Day rally as Victorian Greens, Labor and One Nation join forces",
+      "summary": "Debate on move-on laws delayed as Coalition government’s plan to ram through six pieces of legislation before Christmas falters Get our breaking news email , free app or daily news podcast The Victorian Coalition government’s plan to introduce move-on laws for protesters ahead of the Invasion Day rally on 26 January has been derailed, after the Greens, Labor and One Nation joined forces to delay debate on the bill until February. The summary offences amendment (move-on powers and exclusion orders) bill was one of six pieces of legislation the new government introduced to parliament this week, with plans to sit through Christmas Eve to pass them. Continue reading...",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/23/jess-wilson-protest-laws-invasion-day-rally-as-greens-labor-one-nation-join-forces-ntwnfb",
+      "published_at": "2026-12-23T02:50:06+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 34
+    },
     {
       "domain": "Thế giới",
       "category": "world",
@@ -19,151 +79,46 @@
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
       "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
       "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 37
-    },
-    {
-      "domain": "AI & công nghệ",
-      "category": "ai",
-      "title": "Show HN: A token Exchange Rate board for AI models",
-      "summary": "So many models are coming out, and it's getting harder to compare them. Intelligence is jagged, so one model being better than another at everything just isn't realistic anymore. You have to pick and choose. But I do think there's something to having one simple number for how much a token of one model is worth compared to another. The closest thing I can think of is currencies. So many things make France different from America, but you can still look at the euro vs the dollar and go, \"Oh, one's doing better than the other.\" (Yes, simplified. The dollar is a reserve currency, blah blah blah.) So I was like, what if we built a currency exchange for tokens? It was also a good excuse to see how Opus 5.6 does on UI, so I had it build the whole thing. The rate comes from two public things: what a model's tokens cost, and how much people use it on OpenRouter. Price counts more, so a cheap model can't win on volume alone. It updates daily. I feel like this could be valuable but needs more polish. Any feedback appreciated! Comments URL: https://news.ycombinator.com/item?id=51001064 Points: 1 # Comments: 0",
-      "source": "Hacker News AI Discussions",
-      "url": "https://tokenrate.shiptiffin.app/",
-      "published_at": "2026-12-22T02:46:55+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 37
-    },
-    {
-      "domain": "Thế giới",
-      "category": "world",
-      "title": "Man who died after being tasered and shot with ‘less-lethal’ rounds was subject to ‘excessive’ force by Victoria police, coroner finds",
-      "summary": "The weapons, which police describe as less harmful than firearms, were used on Mark Jason Smith after he barricaded himself inside his home Get our breaking news email , free app or daily news podcast A man who was Tasered more than a dozen times and shot five times with “less-lethal” rounds before he died was subject to excessive force by police, a Victorian coroner has found. Mark Jason Smith’s death was one of at least three that occurred after people were shot by police with controversial weapons – said to be “less lethal” than traditional firearms – like projectiles and stun guns at their homes, Guardian Australia reported in March , sparking a series of inquests and civil cases. Continue reading...",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/22/mark-jason-smith-coroner-inquest-finding-victoria-police-excessive-force-ntwnfb",
-      "published_at": "2026-12-22T04:02:50+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 35
-    },
-    {
-      "domain": "Thế giới",
-      "category": "world",
-      "title": "How did a doctor banned from practicing medicine in Canada get licensed in Florida?",
-      "summary": "And why does he recommend industrial bleach and antiparasitics to treat Covid, flu and cancer? Viliam “William” Makis lost his medical license in Canada in 2019 and was forbidden this year from referring to himself as a doctor in Alberta. Makis, whose research has been publicly supported by Florida’s surgeon general, Joseph Ladapo, now has an active medical license in Florida and is recommending antiparasitics and industrial bleach for illnesses on social media. He made a name for himself online by recommending unproven treatments, like the antiparasitic drug ivermectin, for treating Covid and cancer, and he also blamed Covid vaccines for cancer rates that began rising before the pandemic. Makis recently recommended that the more than 700,000 people who follow him on X turn to chlorine dioxide, a harmful industrial disinfectant, to help with flu and Covid, and he previously suggested it as a potential treatment for cancer. Continue reading...",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida",
-      "published_at": "2026-12-20T14:09:17+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
       "score": 34
     },
     {
-      "domain": "AI & công nghệ",
-      "category": "ai",
-      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-      "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward […]",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-      "published_at": "2026-12-21T13:39:36+00:00",
+      "domain": "Thế giới",
+      "category": "world",
+      "title": "Emergency bushfire warning near Ballarat as bushwalkers rescued from Tasman national park",
+      "summary": "Operation under way to relocate more than 170 hikers and staff from fire-threatened park, while Launceston sresidents told to take shelter Get our breaking news email , free app or daily news podcast Emergency bushfire warnings have been issued across parts of Victoria, South Australia and Tasmania as millions of people across the three states faced soaring temperatures amid the third major heatwave of the summer. In Tasmania, an operation was launched on Tuesday evening to evacuate more than 170 bushwalkers and staff from a national park, and residents in some Launceston suburbs were told to take shelter. Continue reading...",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
+      "published_at": "2026-12-22T15:19:34+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
       "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
       "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 24
-    },
-    {
-      "domain": "AI & công nghệ",
-      "category": "ai",
-      "title": "Instinct is the first AI agent given access to Amazon listings",
-      "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platform, including Meta's Muse. It's a significant achievement for Instinct, which […]",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-      "published_at": "2026-12-21T13:30:22+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 24
-    },
-    {
-      "domain": "Arsenal & Premier League",
-      "category": "football",
-      "title": "Premier League LIVE: Chelsea vs Aston Villa - preview, team news, stats & head-to-head - BBC",
-      "summary": "Premier League LIVE: Chelsea vs Aston Villa - preview, team news, stats & head-to-head BBC Chelsea 0-2 Aston Villa: Premier League – as it happened The Guardian Aston Villa survive red card drama to pile misery on ‘erratic’ Chelsea in Premier League - reaction The Independent",
-      "source": "Google News Premier League",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE50a3pPSUhMNzdBdExZaElOd2FDU3RTbDEzWmJhVTNLUGxIN0Y0MTVhcldYQWZ3ZzRqLTYxYTh3dVRTRjU1NGtfSlhIczY3SzFoQ2k5VS1BY0RtN2dzR1phLUdtSHBCZw?oc=5",
-      "published_at": "2026-12-21T21:21:14+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 21
-    },
-    {
-      "domain": "Sáng tạo nội dung",
-      "category": "creator",
-      "title": "Replying to @EstherJD | Beauty Creator Choosing the right setting powder is just as important as choosing the right technique. ✨ For Eman, we tested something a little different, and the result? Chefs kiss 🤌🏾 Don’t be afraid to experiment. Sometimes the small - TikTok",
-      "summary": "Replying to @EstherJD | Beauty Creator Choosing the right setting powder is just as important as choosing the right technique. ✨ For Eman, we tested something a little different, and the result? Chefs kiss 🤌🏾 Don’t be afraid to experiment. Sometimes the small TikTok",
-      "source": "Google News TikTok & Short-form Video",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE56RTU0NWJBaV9qQ0xjOURDUEd6TTR4ckV1NWsyaHlfc0xGMUJ4bklTXzJrM2hHbjB5UVk1dnlkbFVEOVNldVJ2X21KbS1rakc3emtXaVF5TFNDT2dxbUh5Y3JMQll3YUJGRURhMDRJT18xRzQ?oc=5",
-      "published_at": "2026-12-22T01:53:22+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 20
-    },
-    {
-      "domain": "Sáng tạo nội dung",
-      "category": "creator",
-      "title": "Eagles’ Offense All22 Thread vs. Seahawks. 1) Is there any concept the Eagles have run more than Crash the past 3 years? Whatever you think the value of this type of player is in the modern NFL, it is pretty obvious Eli Stowers is a talented receiver. You can s - X",
-      "summary": "Eagles’ Offense All22 Thread vs. Seahawks. 1) Is there any concept the Eagles have run more than Crash the past 3 years? Whatever you think the value of this type of player is in the modern NFL, it is pretty obvious Eli Stowers is a talented receiver. You can s X",
-      "source": "Google News X Threads & Creator Discussions",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAzSl9YanVkUDV6OHItbUIyTlFRLXl4WVdUNmF5ZHFJNUU5aFk3ODg5dlQwSmlOd09UU3JZOEhmdDhWNmZXcHR2VFVnTVI5M1pqM0UyWmRpS0Y5MDFxV3VPTw?oc=5",
-      "published_at": "2026-12-21T20:19:58+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 20
-    },
-    {
-      "domain": "Sáng tạo nội dung",
-      "category": "creator",
-      "title": "Opus 5.6 is here, and it is the most incredible AND confusing model I have ever used. It's without a doubt the most capable model I've ever seen. It builds things with such completeness and depth, basically one-shotting everything. It's also one of the dumbest fr - X",
-      "summary": "Opus 5.6 is here, and it is the most incredible AND confusing model I have ever used. It's without a doubt the most capable model I've ever seen. It builds things with such completeness and depth, basically one-shotting everything. It's also one of the dumbest fr X",
-      "source": "Google News X Threads & Creator Discussions",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE93eGNuVWlKeENKQy1hbjBxNDBBZ2ZsbjNFMGxVTS04VzBsX0s4a3ItTk50a1FRem9UVFJoeEpxWk5VUE9nYkZ6WkxrMXk4Q0xOQWFoLVMzb1FhSkVlMzNWZ0dWTWQ?oc=5",
-      "published_at": "2026-12-21T19:45:50+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 20
+      "score": 33
     },
     {
       "domain": "Việt Nam",
       "category": "vietnam",
-      "title": "Người nhà bệnh nhân ngủ ngoài trời trong đêm rét buốt",
-      "summary": "Nhiệt độ Hà Nội về đêm xuống khoảng 11 độ C, nhiều người nhà bệnh nhân tại Bệnh viện Bạch Mai tìm những góc khuất gió, nằm co ro ngoài trời, tranh thủ chợp mắt sau những giờ chăm sóc người thân.",
+      "title": "8 dấu ấn khoa học công nghệ Việt Nam 2026",
+      "summary": "Việt Nam tiến thêm những bước mới trong làm chủ công nghệ chiến lược, nâng vị thế trên bản đồ đổi mới sáng tạo, đưa tốc độ Internet vào top 10 thế giới, đánh dấu một năm nhiều chuyển động về khoa học công nghệ.",
+      "source": "VnExpress Khoa học công nghệ",
+      "url": "https://vnexpress.net/8-dau-an-khoa-hoc-cong-nghe-viet-nam-2026-5158208.html",
+      "published_at": "2026-12-23T02:00:00+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 19
+    },
+    {
+      "domain": "Việt Nam",
+      "category": "vietnam",
+      "title": "TP HCM điều động, bổ nhiệm loạt lãnh đạo sở ngành",
+      "summary": "Ông Dương Hồng Thắng làm Giám đốc Sở Công Thương, thay ông Bùi Tá Hoàng Vũ chuyển sang làm Giám đốc Sở Văn hóa, Thể thao và Du lịch; ông Lê Huỳnh Minh Tú làm Chánh văn phòng UBND TP HCM.",
       "source": "VnExpress Thời sự",
-      "url": "https://vnexpress.net/nguoi-nha-benh-nhan-ngu-ngoai-troi-trong-dem-ret-buot-5158673.html",
-      "published_at": "2026-12-22T02:08:54+00:00",
+      "url": "https://vnexpress.net/tp-hcm-dieu-dong-bo-nhiem-loat-lanh-dao-so-nganh-5159135.html",
+      "published_at": "2026-12-23T02:10:01+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -172,13 +127,13 @@
       "score": 18
     },
     {
-      "domain": "Arsenal & Premier League",
-      "category": "football",
-      "title": "Alysson outshines Estevao as Villa's £10m Brazilian find impresses again",
-      "summary": "A young, talented Brazilian winger was expected to make the headlines when Chelsea took on Aston Villa - and that's what happened, but not in the way many at Stamford Bridge would have hoped.",
-      "source": "BBC Sport Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ck0jjpj3d238o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-22T00:07:19+00:00",
+      "domain": "Việt Nam",
+      "category": "vietnam",
+      "title": "GS Trần Văn Thọ: Việt Nam có thể tạo kỳ tích",
+      "summary": "GS Trần Văn Thọ nhìn thấy cơ hội để Việt Nam trở thành nước phát triển, thu nhập cao vào năm 2045 nếu khơi dậy được nội lực và chuyển hóa những quyết sách lớn thành động lực tăng trưởng.",
+      "source": "VnExpress Thời sự",
+      "url": "https://vnexpress.net/gs-tran-van-tho-viet-nam-co-the-tao-ky-tich-5157388.html",
+      "published_at": "2026-12-22T22:00:00+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -187,13 +142,13 @@
       "score": 18
     },
     {
-      "domain": "Arsenal & Premier League",
-      "category": "football",
-      "title": "Man City appeal hearing concludes with outcome expected in January",
-      "summary": "Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules concludes, with the outcome expected by the end of January.",
-      "source": "BBC Sport Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-21T21:09:37+00:00",
+      "domain": "Sáng tạo nội dung",
+      "category": "creator",
+      "title": "Melania Trump’s 'Santa Mouse' reading sparks TikTok trend",
+      "summary": "US First Lady Melania Trump's reading of the Christmas story \"Santa Mouse\" at the Children's National Hospital in Washington has found a second life online, inspiring memes and a TikTok trend.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/22/melania-trumps-santa-mouse-reading-sparks-tiktok-trend",
+      "published_at": "2026-12-22T15:02:57+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -217,13 +172,13 @@
       "score": 18
     },
     {
-      "domain": "Việt Nam",
-      "category": "vietnam",
-      "title": "Home Credit vào Top 30 doanh nghiệp xuất sắc của Bộ Công Thương",
-      "summary": "Home Credit được Bộ Công Thương vinh danh trong việc ứng dụng công nghệ vào kinh doanh, nâng cao trải nghiệm khách hàng và thúc đẩy tài chính có trách nhiệm.",
-      "source": "VnExpress Kinh doanh",
-      "url": "https://vnexpress.net/home-credit-vao-top-30-doanh-nghiep-xuat-sac-cua-bo-cong-thuong-5158753.html",
-      "published_at": "2026-12-22T04:00:00+00:00",
+      "domain": "Arsenal & Premier League",
+      "category": "football",
+      "title": "Sunderland want Amad return - Wednesday's gossip",
+      "summary": "Sunderland want to re-sign Amad Diallo, Victor Osimhen is interested in joining Manchester United, Johan Manzambi is attracting clubs across Europe, plus more.",
+      "source": "BBC Sport Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmkgg9l83w00o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-22T21:18:22+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -232,13 +187,43 @@
       "score": 17
     },
     {
-      "domain": "Việt Nam",
-      "category": "vietnam",
-      "title": "Người Đan Mạch gần như ngừng mua xe xăng",
-      "summary": "Tỷ lệ ôtô điện trong nhóm khách hàng cá nhân tại Đan Mạch đạt 98% vào tháng 11, đưa nước này thành quốc gia thứ hai \"hầu như không ai mua xe xăng\", sau Na Uy.",
-      "source": "VnExpress Kinh doanh",
-      "url": "https://vnexpress.net/nguoi-dan-mach-gan-nhu-ngung-mua-xe-xang-5158704.html",
-      "published_at": "2026-12-22T03:30:27+00:00",
+      "domain": "Arsenal & Premier League",
+      "category": "football",
+      "title": "Man Utd consider move for England striker Toney",
+      "summary": "England striker Ivan Toney is one of the forwards Manchester United are looking at as they decide how to strengthen their squad in the January transfer window.",
+      "source": "BBC Sport Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-22T19:46:42+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 17
+    },
+    {
+      "domain": "Arsenal & Premier League",
+      "category": "football",
+      "title": "Court upholds Rubiales conviction over World Cup kiss",
+      "summary": "Spain's Supreme Court upholds the conviction of former football federation president Luis Rubiales who was found guilty of sexually assaulting national team captain Jenni Hermoso.",
+      "source": "BBC Sport Football",
+      "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-22T16:41:08+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 17
+    },
+    {
+      "domain": "Sách",
+      "category": "books",
+      "title": "Grinding is making you worse",
+      "summary": "We’re told that to achieve greatness, we have to work harder – but research shows that it’s actually ‘no play, no gain’ - Video by Daniel Pink Watch on Psyche",
+      "source": "Psyche",
+      "url": "https://psyche.co/videos/to-achieve-a-major-goal-ditch-the-grindset-and-learn-how-to-play",
+      "published_at": "2026-12-22T11:01:00+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -275,6 +260,21 @@
       "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
       "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
       "score": 12
+    },
+    {
+      "domain": "Nước & năng lượng",
+      "category": "water",
+      "title": "Washington State passes heat pump-forward commercial energy code - Utility Dive",
+      "summary": "Washington State passes heat pump-forward commercial energy code Utility Dive",
+      "source": "Google News Energy",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSF91Q0ZZdENBWFVuZmR0T0lEWkliV2tOTkhwOGdOSi13T0tmcjRrODBMNnlKS2lWbklXdTBpUXY2UEVMcDZ3Ujc5aUZ4a09PeXliX1FVWFBCTDJ4dDdQdV9mOEFPQ3Y5cnNrX3lRaTk3LUZ5djR3aUZoYkFoeVNyd1dEd0RaQ0g0MmstTEpJMnpVWm9vdkIwWGRNZDYyZWtVZ3VLMEpnVnI?oc=5",
+      "published_at": "2026-12-21T18:36:45+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 11
     }
   ],
   "themes": [
@@ -284,37 +284,23 @@
       "status": "Mẫu hình cần kiểm chứng",
       "reading": "Nhiều tin về giá, tiền tệ hoặc nguồn cung có thể cùng phản ánh áp lực chi phí. Cần kiểm tra chỉ số gốc, mốc thời gian và xem các bài có thực sự nói về cùng một cơ chế hay không.",
       "falsifier": "Bác bỏ giả thuyết nếu dữ liệu gốc không xác nhận diễn biến giá/nguồn cung hoặc các bài nói về thị trường và thời kỳ không liên quan.",
-      "evidence_count": 4,
-      "source_count": 4,
+      "evidence_count": 2,
+      "source_count": 2,
       "source_note": "Có nhiều nguồn trong batch",
       "evidence": [
         {
-          "title": "Show HN: A token Exchange Rate board for AI models",
-          "source": "Hacker News AI Discussions",
-          "url": "https://tokenrate.shiptiffin.app/",
-          "published_at": "2026-12-22T02:46:55+00:00",
-          "summary": "So many models are coming out, and it's getting harder to compare them. Intelligence is jagged, so one model being better than another at everything just isn't realistic anymore. You have to pick and choose. But I do think there's something to having one simple number for how much a token of one model is worth compared to another. The closest thing I can think of is currencies. So many things make France different from America, but you can still look at the euro vs the dollar and go, \"Oh, one's "
+          "title": "Why TV prices are beating inflation",
+          "source": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-23T00:01:37+00:00",
+          "summary": "When most things are getting more expensive, televisions have become better value. Why is that?"
         },
         {
-          "title": "Will the precious metals bull market return as gold looks to regain its shine?",
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/22/will-the-precious-metals-bull-market-return-as-gold-looks-to-regain-its-shine",
-          "published_at": "2026-12-22T05:19:21+00:00",
-          "summary": "Will gold’s spectacular bull run return? With inflation, interest rates and the US dollar continuing to shape the outlook, we look at some of the factors that could reignite the precious metal’s rally."
-        },
-        {
-          "title": "Kinh tế toàn cầu 2026 có những dấu ấn nào đáng nhớ?",
-          "source": "VnExpress Kinh doanh",
-          "url": "https://vnexpress.net/kinh-te-toan-cau-2026-co-nhung-dau-an-nao-dang-nho-5157930.html",
-          "published_at": "2026-12-21T20:07:21+00:00",
-          "summary": "Từ cú sốc năng lượng, thuế quan của ông Trump đến biến động giá vàng và cơn sốt AI, cùng nhìn lại hiểu biết về kinh tế thế giới 2026."
-        },
-        {
-          "title": "Wall Street and oil gain as investors eye AI, inflation risks - Reuters",
+          "title": "Dollar slips ahead of PCE inflation data - Reuters",
           "source": "Reuters via Google News",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5",
-          "published_at": "2026-12-21T23:16:37+00:00",
-          "summary": "Wall Street and oil gain as investors eye AI, inflation risks Reuters"
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbXdoV0F4MER1Y2RROHMxRjRlY2R2VGhDTVlDMFQzMEdXclVDWDdiUEU0a2lHVTlDdFI4LUN6OUZjWTZUcFRjWnhQY3p5VGQ1dmwtVVk2LUJPa0RReW51UXdiQVlYdE5zYXRNY3d5T2lkbTVPWjFzUDBHaUpoVm40aE43aG1NR1NfaWFwWHQ3emw3Wm1JcmpqSEFsOGR2a0lp?oc=5",
+          "published_at": "2026-12-22T00:49:00+00:00",
+          "summary": "Dollar slips ahead of PCE inflation data Reuters"
         }
       ]
     },
@@ -325,36 +311,36 @@
       "reading": "Các bài về mô hình, suy luận và công việc có thể cho thấy AI đang được đánh giá theo chi phí triển khai và kết quả vận hành, không chỉ theo khả năng trình diễn. Cần phân biệt nghiên cứu thử nghiệm với sản phẩm đã được triển khai.",
       "falsifier": "Bác bỏ nếu bài chỉ mô tả nghiên cứu hoặc tuyên bố của doanh nghiệp mà không có kết quả triển khai độc lập.",
       "evidence_count": 4,
-      "source_count": 4,
-      "source_note": "Có nhiều nguồn trong batch",
+      "source_count": 1,
+      "source_note": "Chỉ một nguồn xuất bản trong batch",
       "evidence": [
         {
-          "title": "The six bills Jess Wilson wants passed in Victoria before Christmas",
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/22/jess-wilson-victoria-parliament-new-legislation-crime-law-order-tax",
-          "published_at": "2026-12-22T06:10:55+00:00",
-          "summary": "Victorian premier says her government will work through to Christmas Eve to get its legislation through, but opponents claim it allows no time for scrutiny Get our breaking news email , free app or daily news podcast As Victoria’s 61st parliament opened, the state’s new premier, Jess Wilson, vowed once again to “get straight to work”. “Victorians are trusting us to get straight to work. They voted for safer communities and to tackle crime and reduce costs this side of Christmas,” she told her pa"
+          "title": "ParaGen-Bench: A Benchmark for Neural Network Parameter Generation",
+          "source": "arXiv Machine Learning",
+          "url": "https://arxiv.org/abs/2612.31592",
+          "published_at": "2026-12-23T05:00:00+00:00",
+          "summary": "arXiv:2612.31592v1 Announce Type: new Abstract: Neural network parameter generation is a paradigm of producing the trained weights of a target network through a learned generator. It has emerged as a new direction for acquiring model parameters beyond hand-designed algorithms and backpropagation. However, the field still lacks a benchmark that enables comprehensive and standardized comparison across existing methods and provides a systematic understanding of the current state of development. To "
         },
         {
-          "title": "Instinct is the first AI agent given access to Amazon listings",
-          "source": "The Verge AI",
-          "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-          "published_at": "2026-12-21T13:30:22+00:00",
-          "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platform, including Meta's Muse. It's a significant achievement for Instinct, which […]"
+          "title": "UniTra: Learning Unified Transition Representations for Latent World Models",
+          "source": "arXiv Machine Learning",
+          "url": "https://arxiv.org/abs/2612.31430",
+          "published_at": "2026-12-23T05:00:00+00:00",
+          "summary": "arXiv:2612.31430v1 Announce Type: new Abstract: World models commonly learn forward dynamics by predicting future states from current states and actions. Yet the same interaction can also be formulated through inverse dynamics, which infers the action from the initial and resulting states, and backward dynamics, which infers the initial state from the action and resulting state. These formulations capture different environment dynamics underlying the same interaction, raising the question of whe"
         },
         {
-          "title": "Hơn 1.100 vị trí việc làm công chức viên chức dự kiến phân bổ thế nào?",
-          "source": "VnExpress Thời sự",
-          "url": "https://vnexpress.net/hon-1-100-vi-tri-viec-lam-cong-chuc-vien-chuc-du-kien-phan-bo-the-nao-5158635.html",
-          "published_at": "2026-12-21T21:00:00+00:00",
-          "summary": "Trong 1.113 vị trí việc làm công chức, viên chức dự kiến áp dụng từ 1/1/2027, có 758 vị trí chuyên môn, nghiệp vụ, gần gấp ba số vị trí lãnh đạo, quản lý."
+          "title": "Do We Need Target Networks in Deep Q-Learning? (Comparing targetless DQN with classical DDQN)",
+          "source": "arXiv Machine Learning",
+          "url": "https://arxiv.org/abs/2612.31470",
+          "published_at": "2026-12-23T05:00:00+00:00",
+          "summary": "arXiv:2612.31470v1 Announce Type: new Abstract: We analyze the role of a target network in finding an optimal policy in Deep Q-Learning, an important Deep Reinforcement Learning (DeepRL) algorithm. It is generally regarded as a key component of a successful implementation. We mathematically compare the performance of the DQL with and without a target network in various learning scenarios. We do this by presenting a finite-time analysis for online DQL. We calculate the rate at which the two polic"
         },
         {
-          "title": "Cline: Open-source AI coding agent for VS Code",
-          "source": "Hacker News AI Discussions",
-          "url": "https://github.com/cline/cline",
-          "published_at": "2026-12-22T02:25:42+00:00",
-          "summary": "Article URL: https://github.com/cline/cline Comments URL: https://news.ycombinator.com/item?id=51000902 Points: 2 # Comments: 0"
+          "title": "Scientifically Informed Generative AI (SIG-AI): Embedding Latent Physics in an Autoencoder for Allen-Cahn Phase Fields",
+          "source": "arXiv Machine Learning",
+          "url": "https://arxiv.org/abs/2612.31495",
+          "published_at": "2026-12-23T05:00:00+00:00",
+          "summary": "arXiv:2612.31495v1 Announce Type: new Abstract: Generative AI models such as flow-matching generators produce plausible outputs that transform noise into data, but when used to model physical systems they typically do not enforce physical constraints. Physics-constrained generation is particularly valuable when real experimental data can be modelled by governing equations. This work investigates where physics should be placed within a flow-matching generator. Two placements are natural: explicit"
         }
       ]
     },
@@ -365,36 +351,36 @@
       "reading": "Các diễn biến chính trị và thương mại có thể ảnh hưởng đến vận tải, giá đầu vào hoặc quyết định đầu tư. Chưa thể suy ra tác động tới Việt Nam nếu chưa biết tuyến hàng, mặt hàng và mức độ phơi nhiễm.",
       "falsifier": "Bác bỏ nếu chưa có thay đổi chính sách/luồng hàng thực tế hoặc mặt hàng liên quan không gắn với Việt Nam.",
       "evidence_count": 4,
-      "source_count": 1,
-      "source_note": "Chỉ một nguồn xuất bản trong batch",
+      "source_count": 2,
+      "source_note": "Có nhiều nguồn trong batch",
       "evidence": [
         {
-          "title": "Escalating US threats against Cuba raise fears of surprise attack",
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/world/2026/dec/21/us-cuba-threats-attack-trump",
-          "published_at": "2026-12-21T10:00:31+00:00",
-          "summary": "Washington sends hundreds of troops for training amid new sanctions, echoing buildup to raid on Venezuela in January The US is beefing up its military posture and escalating its threats against Cuba, sparking fears that Donald Trump could order a surprise attack over the holiday season modelled on the raid in January to topple Venezuela’s Nicolás Maduro. The US is sending hundreds of troops including marines to Guantánamo Bay for training exercises, defence officials confirmed last week, positio"
+          "title": "Do We Need Target Networks in Deep Q-Learning? (Comparing targetless DQN with classical DDQN)",
+          "source": "arXiv Machine Learning",
+          "url": "https://arxiv.org/abs/2612.31470",
+          "published_at": "2026-12-23T05:00:00+00:00",
+          "summary": "arXiv:2612.31470v1 Announce Type: new Abstract: We analyze the role of a target network in finding an optimal policy in Deep Q-Learning, an important Deep Reinforcement Learning (DeepRL) algorithm. It is generally regarded as a key component of a successful implementation. We mathematically compare the performance of the DQL with and without a target network in various learning scenarios. We do this by presenting a finite-time analysis for online DQL. We calculate the rate at which the two polic"
         },
         {
-          "title": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
-          "published_at": "2026-12-20T23:07:02+00:00",
-          "summary": "Upstate New York governments dispute what they call ‘petty, unlawful’ discarding of Indigenous-derived name Two local governments in upstate New York are challenging what they call the Trump administration ’s “petty and unlawful” renaming of Lake Ontario to Lake America. Amid an escalating trade war with Canada that he started, Donald Trump signed an executive order in August directing the interior department to change the name of the smallest of the five Great Lakes on the US-Canadian border “w"
+          "title": "Planning with Value-Aware Learned Goals for Hierarchical Reinforcement Learning",
+          "source": "arXiv Machine Learning",
+          "url": "https://arxiv.org/abs/2612.31641",
+          "published_at": "2026-12-23T05:00:00+00:00",
+          "summary": "arXiv:2612.31641v1 Announce Type: new Abstract: Hierarchical reinforcement learning (HRL) decomposes long-horizon decision making across temporal scales, with a high-level policy periodically specifying goals and a low-level controller realizing them through primitive actions. Departing from the conventional use of learned goal-conditioned policies for low-level control, we introduce Value-Aware Latent-Space Planning (VALP), a novel low-level policy-free framework that combines reinforcement lea"
         },
         {
-          "title": "One Nation tells members of $16m war chest ahead of next federal election",
+          "title": "North Korea accuses Japan of escalating tensions with ‘reckless’ military buildup",
           "source": "The Guardian World",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/22/one-nation-16m-war-chest-federal-election-report-ntwnfb",
-          "published_at": "2026-12-22T04:54:35+00:00",
-          "summary": "Exclusive: Unaudited accounts shared with members at federal party’s AGM suggest revenues grew from $4m to $21.9m Get our breaking news email , free app or daily news podcast One Nation has claimed to hold a $16m war chest ahead of the federal election, with registered donations increasing from $2.1m to $11m in just 12 months, according to a leaked report. According to the federal party’s unaudited annual income statement for 2025-26, shared with members at an annual general meeting on Tuesday, "
+          "url": "https://www.theguardian.com/world/2026/dec/23/north-korea-denounces-japan-security-strategy",
+          "published_at": "2026-12-23T05:12:59+00:00",
+          "summary": "Pyongyang issues statement days after Japan announced a national security overhaul and defence budget increase North Korea has denounced Japan’s new security strategy, describing its planned military buildup as “reckless” and warning the move could make Japan a target, the country’s state news agency reported on Wednesday. In a statement released by the Korean Central News Agency, a foreign ministry spokesperson said that Japan’s revisions “have provided a guarantee for turning Japan into a war "
         },
         {
-          "title": "Anglo American mine’s toxic spill into Chilean river creates environmental crisis",
+          "title": "Britain may veto Argentina joining trade deal over ‘economic warfare’ against Falklands",
           "source": "The Guardian World",
-          "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
-          "published_at": "2026-12-21T16:32:03+00:00",
-          "summary": "Miner says it has halted discharges it blamed on Andes snowmelt and is working to stop more spillage, while president demands ‘exemplary sanctions’ The copper miner Anglo American is struggling to contain a growing environmental crisis from a toxic spill that has contaminated a river in Chile, which it blamed on high levels of snowmelt in the Andes. The company said on Monday that its engineers had managed to stop discharges from its Los Bronces copper mine into a tributary of the Mapocho River,"
+          "url": "https://www.theguardian.com/uk-news/2026/dec/22/britain-may-veto-argentina-joining-trade-deal-over-economic-warfare-against-falklands",
+          "published_at": "2026-12-22T15:00:06+00:00",
+          "summary": "Exclusive: UK is already member of Pacific partnership and wants Milei’s government to stop threats against islands’ economy and people Britain is poised to block Argentina’s bid to join a Pacific trade deal potentially worth billions to its economy in response to the “economic warfare” being waged on the Falkland Islands. The use of a British veto over Argentina’s application is being considered by ministers as they seek to force president Javier Milei to back down on recent threats. Continue r"
         }
       ]
     },
@@ -405,36 +391,36 @@
       "reading": "Chỉ đáng nâng thành tín hiệu khi có văn bản hoặc số liệu gốc, phạm vi áp dụng và nhóm chịu tác động xác định được. Tin kinh doanh đơn lẻ chưa đủ để kết luận xu hướng kinh tế Việt Nam.",
       "falsifier": "Bác bỏ nếu không có văn bản/số liệu gốc hoặc nội dung không tạo thay đổi đáng kể với doanh nghiệp.",
       "evidence_count": 4,
-      "source_count": 1,
-      "source_note": "Chỉ một nguồn xuất bản trong batch",
+      "source_count": 2,
+      "source_note": "Có nhiều nguồn trong batch",
       "evidence": [
         {
-          "title": "Home Credit vào Top 30 doanh nghiệp xuất sắc của Bộ Công Thương",
+          "title": "Häfele vào top 10 bảng xếp hạng doanh nghiệp tạo giá trị",
           "source": "VnExpress Kinh doanh",
-          "url": "https://vnexpress.net/home-credit-vao-top-30-doanh-nghiep-xuat-sac-cua-bo-cong-thuong-5158753.html",
-          "published_at": "2026-12-22T04:00:00+00:00",
-          "summary": "Home Credit được Bộ Công Thương vinh danh trong việc ứng dụng công nghệ vào kinh doanh, nâng cao trải nghiệm khách hàng và thúc đẩy tài chính có trách nhiệm."
+          "url": "https://vnexpress.net/h-fele-vao-top-10-bang-xep-hang-doanh-nghiep-tao-gia-tri-5159108.html",
+          "published_at": "2026-12-23T02:00:00+00:00",
+          "summary": "Häfele Việt Nam vào top 10 \"Doanh nghiệp tạo giá trị hàng đầu Việt Nam\" và \"Nơi làm việc tốt nhất\" ngành Vật liệu xây dựng – Nhóm nội thất, công bố ngày 17/12."
         },
         {
-          "title": "MSB ra mắt thẻ tín dụng dành cho chủ hộ kinh doanh",
+          "title": "30 năm từ mở rộng đến hỗ trợ chuỗi cung ứng của Masan",
           "source": "VnExpress Kinh doanh",
-          "url": "https://vnexpress.net/msb-ra-mat-the-tin-dung-danh-cho-chu-ho-kinh-doanh-5158602.html",
-          "published_at": "2026-12-22T01:00:00+00:00",
-          "summary": "MSB ra mắt thẻ tín dụng Visa M.Wave hạng Platinum dành riêng cho nhóm chủ hộ kinh doanh, hoàn tiền tới 36 triệu đồng mỗi năm cho chi phí quảng cáo và phần mềm kinh doanh."
+          "url": "https://vnexpress.net/30-nam-tu-mo-rong-den-ho-tro-chuoi-cung-ung-cua-masan-5159129.html",
+          "published_at": "2026-12-23T02:00:00+00:00",
+          "summary": "Trong quá trình phát triển mạng lưới kết nối các đơn vị sản xuất, cung ứng và bán lẻ, Masan còn hỗ trợ nhóm này ứng dụng công nghệ, tăng năng lực quản trị, mở rộng thị trường."
         },
         {
-          "title": "Vinatex lãi cao nhất trong 31 năm",
+          "title": "LPBank lấy ý kiến cổ đông về tăng vốn điều lệ",
           "source": "VnExpress Kinh doanh",
-          "url": "https://vnexpress.net/vinatex-lai-cao-nhat-trong-31-nam-5158721.html",
-          "published_at": "2026-12-22T06:23:07+00:00",
-          "summary": "Nhờ ngành sợi phục hồi và tận dụng 150 ngày thuế quan thuận lợi tại Mỹ hồi tháng 2-7,, Vinatex ước lãi trước thuế hơn 1.900 tỷ đồng, cao nhất 31 năm."
+          "url": "https://vnexpress.net/lpbank-lay-y-kien-co-dong-ve-tang-von-dieu-le-5159097.html",
+          "published_at": "2026-12-23T02:00:00+00:00",
+          "summary": "LPBank dự kiến lấy ý kiến cổ đông bằng văn bản trong quý I/2027 về phương án tăng vốn điều lệ, hướng đến củng cố năng lực tài chính và mở rộng hoạt động kinh doanh."
         },
         {
-          "title": "Đuông dừa bị cấm nuôi vẫn rao bán công khai",
-          "source": "VnExpress Kinh doanh",
-          "url": "https://vnexpress.net/duong-dua-bi-cam-nuoi-van-rao-ban-cong-khai-5158758.html",
-          "published_at": "2026-12-22T03:53:42+00:00",
-          "summary": "Đuông dừa bị cấm nuôi nhưng vẫn được rao bán trên mạng, thậm chí có nơi mời gọi đầu tư sinh lời, đe dọa vùng nguyên liệu dừa phục vụ xuất khẩu."
+          "title": "GS Nguyễn Đình Cử: Muốn tăng mức sinh cần giảm áp lực nuôi con",
+          "source": "VnExpress Thời sự",
+          "url": "https://vnexpress.net/gs-nguyen-dinh-cu-muon-tang-muc-sinh-can-giam-ap-luc-nuoi-con-5158175.html",
+          "published_at": "2026-12-22T23:00:00+00:00",
+          "summary": "Theo nguyên Viện trưởng Viện Dân số và các vấn đề xã hội, chính sách khuyến sinh cần đủ mạnh, lâu dài, giúp người trẻ giảm gánh nặng tài chính và có thêm thời gian chăm sóc con."
         }
       ]
     }
@@ -445,152 +431,136 @@
       "domain": "AI & công nghệ",
       "items": 40,
       "usable": 40,
-      "sources": 10
+      "sources": 7
     },
     {
       "category": "world",
       "domain": "Thế giới",
       "items": 65,
       "usable": 65,
-      "sources": 13
+      "sources": 10
     },
     {
       "category": "vietnam",
       "domain": "Việt Nam",
-      "items": 16,
-      "usable": 16,
-      "sources": 2
+      "items": 25,
+      "usable": 25,
+      "sources": 4
     },
     {
       "category": "water",
       "domain": "Nước & năng lượng",
-      "items": 1,
-      "usable": 1,
-      "sources": 1
-    },
-    {
-      "category": "football",
-      "domain": "Arsenal & Premier League",
-      "items": 17,
-      "usable": 17,
-      "sources": 4
-    },
-    {
-      "category": "books",
-      "domain": "Sách",
       "items": 2,
       "usable": 2,
       "sources": 2
     },
     {
+      "category": "football",
+      "domain": "Arsenal & Premier League",
+      "items": 14,
+      "usable": 14,
+      "sources": 4
+    },
+    {
+      "category": "books",
+      "domain": "Sách",
+      "items": 3,
+      "usable": 3,
+      "sources": 3
+    },
+    {
       "category": "creator",
       "domain": "Sáng tạo nội dung",
-      "items": 8,
-      "usable": 8,
-      "sources": 3
+      "items": 1,
+      "usable": 1,
+      "sources": 1
     },
     {
       "category": "trends",
       "domain": "Google Trends",
-      "items": 1,
+      "items": 0,
       "usable": 0,
       "sources": 0
     }
   ],
   "links": [
     {
-      "a": "Storm Diane batters Spain with 20-metre waves",
-      "b": "Show HN: A token Exchange Rate board for AI models",
+      "a": "ParaGen-Bench: A Benchmark for Neural Network Parameter Generation",
+      "b": "Jess Wilson fails in bid to pass protest laws ahead of Invasion Day rally as Victorian Greens, Labor and One Nation join forces",
+      "terms": [
+        "introduce",
+        "through"
+      ],
+      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
+    },
+    {
+      "a": "ParaGen-Bench: A Benchmark for Neural Network Parameter Generation",
+      "b": "Emergency bushfire warning near Ballarat as bushwalkers rescued from Tasman national park",
+      "terms": [
+        "across",
+        "more",
+        "three"
+      ],
+      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
+    },
+    {
+      "a": "ParaGen-Bench: A Benchmark for Neural Network Parameter Generation",
+      "b": "Sunderland want Amad return - Wednesday's gossip",
+      "terms": [
+        "across",
+        "more"
+      ],
+      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
+    },
+    {
+      "a": "ParaGen-Bench: A Benchmark for Neural Network Parameter Generation",
+      "b": "iSpring Unveils Three Purpose-Built Water Solutions Designed for Kitchen Filtration, Everyday Hydration, and Aquarium Care - The Manila Times",
+      "terms": [
+        "designed",
+        "three"
+      ],
+      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
+    },
+    {
+      "a": "ParaGen-Bench: A Benchmark for Neural Network Parameter Generation",
+      "b": "Doulas at the threshold",
+      "terms": [
+        "each",
+        "learned"
+      ],
+      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
+    },
+    {
+      "a": "UniTra: Learning Unified Transition Representations for Latent World Models",
+      "b": "Storm Diane batters Spain with 20-metre waves",
       "terms": [
         "also",
-        "just",
-        "many",
-        "much",
-        "other"
+        "including"
       ],
       "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
     },
     {
-      "a": "Storm Diane batters Spain with 20-metre waves",
-      "b": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "a": "UniTra: Learning Unified Transition Representations for Latent World Models",
+      "b": "Emergency bushfire warning near Ballarat as bushwalkers rescued from Tasman national park",
       "terms": [
-        "evening",
-        "sunday"
+        "across",
+        "states"
       ],
       "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
     },
     {
-      "a": "Storm Diane batters Spain with 20-metre waves",
-      "b": "Instinct is the first AI agent given access to Amazon listings",
+      "a": "UniTra: Learning Unified Transition Representations for Latent World Models",
+      "b": "Washington State passes heat pump-forward commercial energy code - Utility Dive",
       "terms": [
-        "including",
-        "other"
-      ],
-      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
-    },
-    {
-      "a": "Show HN: A token Exchange Rate board for AI models",
-      "b": "Man who died after being tasered and shot with ‘less-lethal’ rounds was subject to ‘excessive’ force by Victoria police, coroner finds",
-      "terms": [
-        "being",
-        "daily",
-        "like",
-        "more",
-        "news",
-        "people"
-      ],
-      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
-    },
-    {
-      "a": "Show HN: A token Exchange Rate board for AI models",
-      "b": "How did a doctor banned from practicing medicine in Canada get licensed in Florida?",
-      "terms": [
-        "also",
-        "does",
-        "like",
-        "more",
-        "people",
-        "than"
-      ],
-      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
-    },
-    {
-      "a": "Show HN: A token Exchange Rate board for AI models",
-      "b": "Replying to @EstherJD | Beauty Creator Choosing the right setting powder is just as important as choosing the right technique. ✨ For Eman, we tested something a little different, and the result? Chefs kiss 🤌🏾 Don’t be afraid to experiment. Sometimes the small - TikTok",
-      "terms": [
-        "different",
-        "just",
-        "something"
-      ],
-      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
-    },
-    {
-      "a": "Show HN: A token Exchange Rate board for AI models",
-      "b": "Eagles’ Offense All22 Thread vs. Seahawks. 1) Is there any concept the Eagles have run more than Crash the past 3 years? Whatever you think the value of this type of player is in the modern NFL, it is pretty obvious Eli Stowers is a talented receiver. You can s - X",
-      "terms": [
-        "more",
-        "than",
-        "there",
-        "think"
-      ],
-      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
-    },
-    {
-      "a": "Show HN: A token Exchange Rate board for AI models",
-      "b": "Opus 5.6 is here, and it is the most incredible AND confusing model I have ever used. It's without a doubt the most capable model I've ever seen. It builds things with such completeness and depth, basically one-shotting everything. It's also one of the dumbest fr - X",
-      "terms": [
-        "also",
-        "everything",
-        "model",
-        "opus",
-        "things"
+        "forward",
+        "state"
       ],
       "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
     }
   ],
   "domain_notes": [
     {
-      "domain": "Nước & năng lượng",
+      "domain": "Sáng tạo nội dung",
       "status": "Thiếu dữ liệu",
       "note": "Chỉ 1 mục có tóm tắt dùng được; không tạo kết luận mạnh."
     },

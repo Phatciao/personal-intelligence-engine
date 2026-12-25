@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T06:05:05.144194+00:00",
-  "input_generated_at": "2026-12-24T06:05:05.097299+00:00",
+  "generated_at": "2026-12-25T06:00:20.253593+00:00",
+  "input_generated_at": "2026-12-25T06:00:20.203693+00:00",
   "method": "Quy tắc miễn phí: loại trùng URL/tiêu đề, ưu tiên mục có tóm tắt và link nguồn. Không dùng LLM; diễn giải chỉ là khung kiểm chứng, không phải phân tích chuyên gia.",
   "items_in": 150,
-  "items_after_dedup": 150,
+  "items_after_dedup": 149,
   "signals": [
     {
       "domain": "Thế giới",
       "category": "world",
-      "title": "Two Indigenous people die in custody on the same day in Western Australia",
-      "summary": "The deaths of a woman in a Perth prison and a man in police custody come as Australia recorded its highest number of Indigenous deaths in custody since 1979 • Warning: this article contains references to Indigenous Australians who have died Get our breaking news email , free app or daily news podcast Two Indigenous people have died in custody on the same day in Western Australia, as advocates warn the state government that the grim statistics will only worsen unless they change the trajectory of their legal reforms. An Indigenous man died after a confrontation while being arrested by police in the state’s north on Tuesday, just hours after a 29-year-old Aboriginal woman was found unresponsive in her cell at Melaleuca women’s prison in Perth. Continue reading...",
+      "title": "Rare all-white panda in China makes ‘amazing’ survival into adulthood",
+      "summary": "Giant panda lacking usual black and white camouflage is estimated to be nine years old after first sighting in 2019 In one picture, the dusky-white giant panda trudges through a snow-filled forest. In another, he can be seen appearing to scratch his snout with a twig. This is the first ever all-white panda known to science; usually, pandas have large black and white patches on their fur. It was first sighted in 2019 in what is now Giant Panda national park, in China’s Sichuan province. But this month researchers shared images revealing that this mysterious creature has unexpectedly managed to survive well into adulthood. They estimate that he is about nine years old. “We are so happy,” said Tingting Dou of China West Normal University, who led the work. Continue reading...",
       "source": "The Guardian World",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/24/two-indigenous-people-died-in-custody-on-same-day-western-australia-ntwnfb",
-      "published_at": "2026-12-24T03:43:01+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood",
+      "published_at": "2026-12-25T05:00:46+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -24,11 +24,11 @@
     {
       "domain": "AI & công nghệ",
       "category": "ai",
-      "title": "Motion Boundary Detection with Pooled Global Context: Early Exit and Continual Learning on CompMo",
-      "summary": "arXiv:2612.37880v1 Announce Type: new Abstract: We study TA-HRM, a fast-slow architecture with pooled global attention for detecting semantic boundaries in 3D motion. On CompMo, a fixed one-cycle exit was fastest on the same multidepth-supervised backbone and nearly matched the best deployable test F1@5 in both full-sequence and final-stage continual evaluation. Neither the learned halt-continue head nor a confidence rule showed a clear F1 gain over one cycle in paired test-sequence resampling. With frozen weights and the same decoder, overlapping attention windows improved the local Transformer from 0.8096 to 0.8162 IID F1@5 and raised recall near the original window edges, at about 31% higher forward latency. In shared-output domain-incremental evaluation, the window midpoint alone achieved 0.400 macro-F1@5, highlighting a positional prior in the annotation-defined task.",
-      "source": "arXiv Machine Learning",
-      "url": "https://arxiv.org/abs/2612.37880",
-      "published_at": "2026-12-24T05:00:00+00:00",
+      "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
+      "summary": "arXiv:2612.37840v1 Announce Type: new Abstract: Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the systems that such claims are later used to justify keep changing: fine-tuning, distillation, prompting, tool integration, and handoffs between organizations alter the build, the operating context, or the dependencies of a claim. Safety cases, provenance records, and change management can represent these relationships but leave the LLM-specific question of when earlier evidence still supports a current claim to each organization. We define the Narrative Supply Chain (NSC), a claim-centered dependency graph over the artifacts that specify, exemplify, reward, or contextualize model behavior, and the NSC Assurance Manifest, a domain profile over existing assurance formats that binds behavioral evidence to a versioned system build, a target operating domain, the behavior-shaping lineage a claim depends on, and a transfer justification after a material change. Published findings on framing, reward hacking, poisoning, distillation, and context-specific mitigations, arranged in thirteen evidence groups, show that u",
+      "source": "arXiv AI",
+      "url": "https://arxiv.org/abs/2612.37840",
+      "published_at": "2026-12-25T05:00:00+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -39,11 +39,11 @@
     {
       "domain": "AI & công nghệ",
       "category": "ai",
-      "title": "AveViM: Multi-View Virtual Logit Matching for Out-of-Distribution Detection in Uranium Ore Concentrate Analysis",
-      "summary": "arXiv:2612.38049v1 Announce Type: new Abstract: Deep learning classifiers can identify the processing history of uranium ore concentrates from scanning electron microscopy (SEM) images with high accuracy, but in nuclear forensics a confident prediction is only useful if the model can recognize when a sample falls outside its experience, and morphological shifts typical of nuclear materials make this detection especially difficult. We apply Virtual-logit Matching (ViM), which combines class-specific logit information with feature-space deviations from the principal subspace of in-distribution data, to models trained to identify five $\\mathrm{U}_{3}\\mathrm{O}_{8}$ precipitation routes. Evaluated on nuclear materials specific benchmarks spanning near-, moderate, and far-OOD shifts, ViM outperforms the prior k-NN density estimation approach across all dataset groups. We also introduce AveViM, a multi-view extension that aggregates virtual logits across multiple SEM magnifications of the same sample. On the hardest near-OOD shifts, AveViM raises AUROC to 95.0, compared with 91.6 for single-view ViM and 84.9 for k-NN. These results show that pairing class-boundary awareness with subspace",
-      "source": "arXiv Machine Learning",
-      "url": "https://arxiv.org/abs/2612.38049",
-      "published_at": "2026-12-24T05:00:00+00:00",
+      "title": "BG-AGT: Natural Language Driven Agentic Orchestration for End to End Bacterial Comparative Genomics",
+      "summary": "arXiv:2612.38052v1 Announce Type: new Abstract: Analyzing bacterial genomics data is a challenging task that requires computational expertise, because the analysis tools must be chained and each has its own dependencies and formats. Modern large language model (LLM) systems have the potential to undertake this, but most LLM-based agents generate analysis code dynamically, so identical requests can produce different computations. This motivated us to develop BG-AGT (Bacterial Genomics Agent), a system operated through natural language for the downstream processing of bacterial genomics data. It stems from the design philosophy of fixed computation, but flexible invocation. BG-AGT derives the intent of user messages and selects among preset pipelines for assembly (SPAdes), annotation (Prokka), and comparative genomics, including pan-genome analysis (Roary) and variant calling (Snippy); the current release (v1.0.0) adds quality control, typing, AMR detection, and phylogenetics. Commands and parameters are fixed, and invalid requests are rejected. Results are downloadable, and the pipelines can also be run manually. We tested the four-tool release (v0.1.0) with 15 LLMs over 50 cases, t",
+      "source": "arXiv AI",
+      "url": "https://arxiv.org/abs/2612.38052",
+      "published_at": "2026-12-25T05:00:00+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -54,11 +54,11 @@
     {
       "domain": "AI & công nghệ",
       "category": "ai",
-      "title": "Emergence of a minimal world model in model-free agents -- shaped by the body it helps regulate",
-      "summary": "arXiv:2612.37772v1 Announce Type: new Abstract: Animals remember where they found water and return when thirsty. Such behaviour requires integrating information about the external world and the body's internal state. Whether model-free reinforcement learning agents spontaneously develop such interacting representations remains largely unexplored. We probed and edited the recurrent state of agents trained to survive in a partially observable multi-agent environment under a homeostatic reward. The state encoded the agent's bodily condition, position, recent path and out-of-view resources. Removing the encoded path disrupted forward movement, while rotating it redirected movement. Weakening the representation of a familiar water source reduced the likelihood of drinking there next. Conversely, perceived thirst accelerated returns to remembered water, and perceived need increased the persistence of spatial memories even under identical external observations. Model-free reinforcement learning can thus give rise to a minimal world model that supports bodily regulation and is itself shaped by the needs it helps satisfy.",
-      "source": "arXiv Machine Learning",
-      "url": "https://arxiv.org/abs/2612.37772",
-      "published_at": "2026-12-24T05:00:00+00:00",
+      "title": "(Why) Are AI Models Dishonest?",
+      "summary": "arXiv:2612.37768v1 Announce Type: new Abstract: Large language models may generate \"dishonest\" claims that contradict their internal beliefs when pressured to do so. Prior work attributes model dishonesty to training that rewards agreeable responses, but leaves open which contextual features lead a model to lie. We treat a model's statement as the outcome of its internal belief, the information and pressure in its context, and the weight it assigns to each, and test this framework with Llama-3.1-8B-Instruct on the MASK benchmark. We measure the model's uncertainty, code each pressure prompt into 13 categories of span by communicative function, measure the attention the model's response gives each category, and manipulate the model's reliance on the prompt by biasing its attention during generation. We find that dishonesty is not explained by uncertainty. Prompts with more explicit threats are less likely to produce lies. Lying is associated with higher attention to the support proof of a false proposition, while honest responses attend more to true statements and to the explicit instructions. The more the model attends to the prompt, the more likely it is to lie, and reducing that ",
+      "source": "arXiv AI",
+      "url": "https://arxiv.org/abs/2612.37768",
+      "published_at": "2026-12-25T05:00:00+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -69,41 +69,56 @@
     {
       "domain": "Thế giới",
       "category": "world",
-      "title": "Victoria’s Coalition is ditching the ban on gas appliances. But that won’t fix the state’s looming energy problem",
-      "summary": "The Wilson government says it will allow more gas exploration but experts say that won’t address the shortage and household bills will be higher Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here The newly elected Victorian government has wasted little time in following through on its promise to cancel bans on installing gas-fired appliances in homes. The Wilson Coalition government this week confirmed it would instead require that every new home has the ability to be gas-connected. It said this was “backing gas and delivering energy choice” as part of a plan to lower costs. The state’s new planning minister, Richard Riordan, said it was “great news for households”. Continue reading...",
+      "title": "‘People should stay well away’: strong winds, dangerous surf and high tides usher in a wet Christmas for south-east Australia",
+      "summary": "Unseasonal conditions dampen festivities in Australia’s south-east but WA is hot and dry with potential for extreme fire danger Get our breaking news email , free app or daily news podcast Millions of Australians have endured heavy rain, damaging winds and unseasonably chilly conditions on Christmas Day, amid warnings to stay away from some New South Wales beaches due to dangerous conditions. While many on the east coast shivered through a wet – if not white – Christmas morning, in Western Australia the day was likely to bring very hot and dry conditions, leading to extreme fire danger in parts of the state. Continue reading...",
       "source": "The Guardian World",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/24/victoria-coalition-ditch-gas-appliance-ban-politics-analysis",
-      "published_at": "2026-12-24T01:07:00+00:00",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-warnings-issued-to-avoid-dangerous-surf-on-nsw-beaches-amid-windy-wet-weather",
+      "published_at": "2026-12-25T04:15:30+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
       "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
       "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 36
+      "score": 33
     },
     {
       "domain": "Thế giới",
       "category": "world",
-      "title": "Snow dusts Australia’s alpine peaks the day before a ‘cold, wet and windy’ Christmas Day",
-      "summary": "Bureau of Meteorology issues warning for hazardous surf conditions along NSW coast as cool change eases bushfire conditions in south-eastern states Get our breaking news email , free app or daily news podcast Christmas Eve started with an unseasonal dusting of snow on Australia’s alpine peaks but brought warnings of a “cold, wet and windy” Christmas Day and potential flooding on parts of the east coast. A low pressure system was building off the New South Wales coast on Thursday and the Bureau of Meteorology said many parts of coastal NSW and eastern Victoria could see between 50mm and 150mm or more of rain from Thursday until Saturday night. Continue reading...",
+      "title": "When will house prices stop falling in Australia? Your burning property questions, answered",
+      "summary": "As property prices in Australia’s capital cities and elsewhere continue dropping, there are key questions prospective home buyers, current owners and renters alike want answered Get our breaking news email , free app or daily news podcast Australia’s biggest property price drop in decades is set to deepen in 2027, according to forecasts, giving first home buyers hope of entering the market but providing little relief for owners and renters. Prices are expected to keep falling in most capital cities, before an anticipated mid-year interest rate cut from the Reserve Bank halts the downturn. Continue reading...",
       "source": "The Guardian World",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/24/australia-christmas-day-weather-forecast-sydney-storms-tasmania-bushfire",
-      "published_at": "2026-12-24T04:56:33+00:00",
+      "url": "https://www.theguardian.com/business/2026/dec/25/property-house-prices-australia-falling-mortgage-interest-rates-sydney-melbourne-brisbane-adelaide-perth-hobart-darwin",
+      "published_at": "2026-12-24T14:00:26+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
       "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
       "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 34
+      "score": 32
     },
     {
       "domain": "Sáng tạo nội dung",
       "category": "creator",
-      "title": "Dan @daniel_mac8 has a great tip: +++++ Pick Opus 5.6, turn on High reasoning, and copy the link to this thread into Claude Code—then say: • “Read this entire thread from Boris Cherny. Based on my Claude Code history, give me actionable insights to mak - X",
-      "summary": "Dan @daniel_mac8 has a great tip: +++++ Pick Opus 5.6, turn on High reasoning, and copy the link to this thread into Claude Code—then say: • “Read this entire thread from Boris Cherny. Based on my Claude Code history, give me actionable insights to mak X",
-      "source": "Google News X Threads & Creator Discussions",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5OWW9pZEZKU0t4SFRaZFF6VE1oR05icHVUbFZ4SEtuUXhvQW05M2x4amtjR3VQdmg4SkRhZFY1R1J2cE1WTHlLOVQ0bzFZNWltSDMtLXlBUzZkTjh3MDhQeg?oc=5",
-      "published_at": "2026-12-23T20:32:38+00:00",
+      "title": "The creator economy has changed my life in so many beautiful ways, but I’d be lying if I said it hasn’t come with its fair share of financial stress, uncertainty and growing pains. The Cut’s latest article sparked a conversation I think is long overdue. So here’s my p - TikTok",
+      "summary": "The creator economy has changed my life in so many beautiful ways, but I’d be lying if I said it hasn’t come with its fair share of financial stress, uncertainty and growing pains. The Cut’s latest article sparked a conversation I think is long overdue. So here’s my p TikTok",
+      "source": "Google News TikTok & Short-form Video",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1pVUZLcW1HbHhDem4yd1ZsS1lLYmUtUXE4aHYxZjBJekpYWjJBSzMtc1M2LVRxcE9JTTQ5UjRKTVdtc0o2dnVTWElEYWpWSFU0V21qaDNJZ04tbFc4RXNXRC02ZHBQU0J1emFvVDJKeTE?oc=5",
+      "published_at": "2026-12-25T03:17:54+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 21
+    },
+    {
+      "domain": "Việt Nam",
+      "category": "vietnam",
+      "title": "Tra cứu: Bạn ở đâu trong quy hoạch giao thông TP HCM?",
+      "summary": "Từ nay đến 2050, TP HCM định hướng chuyển từ hệ thống giao thông tập trung về vùng lõi đô thị, sang mạng lưới đa trung tâm, với 7 vành đai và các cao tốc nối thẳng các hướng. Độc giả có thể tra cứu những tuyến đường gần nơi mình sống trong bản đồ quy hoạch.",
+      "source": "VnExpress Thời sự",
+      "url": "https://vnexpress.net/tra-cuu-ban-o-dau-trong-quy-hoach-giao-thong-tp-hcm-5154078.html",
+      "published_at": "2026-12-25T03:04:18+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -112,13 +127,13 @@
       "score": 20
     },
     {
-      "domain": "Việt Nam",
-      "category": "vietnam",
-      "title": "Việc làm cần tiếng Trung tăng mạnh, lương cao hơn 10-40%",
-      "summary": "Tiếng Trung dẫn đầu nhu cầu tuyển dụng trong ba nhóm ngoại ngữ Trung, Nhật, Hàn, với gần 18.700 việc làm, mức lương ở một số ngành cao hơn 10-40% so với vị trí không yêu cầu ngoại ngữ.",
-      "source": "VnExpress Thời sự",
-      "url": "https://vnexpress.net/viec-lam-can-tieng-trung-tang-manh-luong-cao-hon-10-40-5159371.html",
-      "published_at": "2026-12-23T17:00:00+00:00",
+      "domain": "Arsenal & Premier League",
+      "category": "football",
+      "title": "Arsenal back in for Vinicius Jr - Friday's gossip",
+      "summary": "Arsenal targeting January move for Vinicius Jr after failed summer deal, Roma interested in Chelsea's Jamie Gittens, Manchester United hoping to wrap up deal for Louis Page, plus more.",
+      "source": "BBC Sport Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cr5yy34dxx78o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-24T18:59:18+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -129,11 +144,11 @@
     {
       "domain": "Arsenal & Premier League",
       "category": "football",
-      "title": "Man Utd push for January Nunez deal - Thursday's gossip",
-      "summary": "Manchester United boss Mauricio Pochettino pushing to sign Darwin Nunez, Everton not prepared to sell Michael Keane despite Crystal Palace interest, Liverpool closely monitoring Lamine Camara, plus more.",
+      "title": "Sutton's predictions v Everything Everything drummer Michael Spearman",
+      "summary": "BBC Sport football expert Chris Sutton takes on Everything Everything drummer Michael Spearman, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures.",
       "source": "BBC Sport Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6x22ywd0p9mo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-23T21:39:20+00:00",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cme33101z2pzo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-24T13:56:24+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -157,58 +172,13 @@
       "score": 18
     },
     {
-      "domain": "Việt Nam",
-      "category": "vietnam",
-      "title": "Hệ thống chính trị phấn đấu giảm 4% biên chế năm 2027",
-      "summary": "Thường trực Ban Bí thư Trần Cẩm Tú yêu cầu thực hiện tinh giản biên chế theo lộ trình từng năm, không dồn vào cuối giai đoạn, phấn đấu giảm 10% đến năm 2031.",
-      "source": "VnExpress Thời sự",
-      "url": "https://vnexpress.net/he-thong-chinh-tri-phan-dau-giam-4-bien-che-nam-2027-5159674.html",
-      "published_at": "2026-12-24T05:05:42+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 17
-    },
-    {
-      "domain": "Việt Nam",
-      "category": "vietnam",
-      "title": "Nút giao Rừng Sác mở đường kết nối Cần Giờ với miền Tây",
-      "summary": "Hàng trăm thiết bị, phương tiện và nhân công được huy động thi công nút giao Rừng Sác, mở hướng kết nối mới từ miền Tây đến Cần Giờ qua cao tốc Bến Lức - Long Thành.",
-      "source": "VnExpress Thời sự",
-      "url": "https://vnexpress.net/nut-giao-rung-sac-mo-duong-ket-noi-can-gio-voi-mien-tay-5159315.html",
-      "published_at": "2026-12-23T23:00:00+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 17
-    },
-    {
       "domain": "Arsenal & Premier League",
       "category": "football",
-      "title": "Who is in Ballon d'Or contention at halfway point?",
-      "summary": "We are only halfway through the season but some are wondering who might be in the running for the 2027 Ballon d'Or. BBC Sport looks at the contenders.",
-      "source": "BBC Sport Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6x2w93xw0lro?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-23T17:45:27+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 17
-    },
-    {
-      "domain": "Arsenal & Premier League",
-      "category": "football",
-      "title": "Oxford given January transfer fee restriction",
-      "summary": "Oxford United are given a transfer restriction by the English Football League (EFL) that will prevent them from paying fees for new signings in January.",
-      "source": "BBC Sport Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwzdd19mz66vo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-23T16:07:33+00:00",
+      "title": "Premier League Boxing Day games: Hull vs Liverpool, Newcastle vs Man City, Man Utd vs Nottingham Forest and Crystal Palace vs Arsenal talking points - Sky Sports",
+      "summary": "Premier League Boxing Day games: Hull vs Liverpool, Newcastle vs Man City, Man Utd vs Nottingham Forest and Crystal Palace vs Arsenal talking points Sky Sports",
+      "source": "Google News Premier League",
+      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNaElma0RpdEF0N0NXYnk3dEJ0TXZXWlRYSkRSdllWN2diN241aEhoZW1DNlhGbHk3ZEdaVVJGdVd1NWloaS01VXIydHJSTXBjVkVvQWRKcDBkTkIwZFpTVWhxMWVyQm1zb2tCR1BBTFRkUHllUEV3VEV3VnhIUkxZS0NZdXdSeDFpSUIxamR3QUZNZFVPc2tXOG9SQUtqMHYtdmpKeFBMTHBnOEc3b0J1VDhKcVVjaVJHbF9jVWtfMHJUeldRWGFKLU1xdnB2bzFoXzRnWncwQV9mVjNTQkRGeFI2ZmpyWklXcS1RRWlzc3VsTWFUOGUwSl9NcWhPSFFYdDZuQzQxa0FzUGw2NFA5dS1DdmF5d1NFWUFMS3NGSQ?oc=5",
+      "published_at": "2026-12-24T16:38:19+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -219,11 +189,41 @@
     {
       "domain": "Sáng tạo nội dung",
       "category": "creator",
-      "title": "Local AI pipeline (CLIP and OpenCV) to sort 15k+ YouTube B-roll clips on CPU",
-      "summary": "Article URL: https://github.com/cjwasd1/youtube-ai-video-editor-organizer Comments URL: https://news.ycombinator.com/item?id=51032384 Points: 1 # Comments: 0",
-      "source": "Hacker News AI Discussions",
-      "url": "https://github.com/cjwasd1/youtube-ai-video-editor-organizer",
-      "published_at": "2026-12-24T02:45:27+00:00",
+      "title": "Six months into making content, @Sine_rsa_ was just happy to be nominated. He came for the vibes and walked away with the Emerging Creator Award and a R50 000 brand campaign backed by @The Creator Club We caught him backstage, still processing - TikTok",
+      "summary": "Six months into making content, @Sine_rsa_ was just happy to be nominated. He came for the vibes and walked away with the Emerging Creator Award and a R50 000 brand campaign backed by @The Creator Club We caught him backstage, still processing TikTok",
+      "source": "Google News TikTok & Short-form Video",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBtUXU5c1A0Si1CU09nSXBjRzlGQlY1UXBpSlh6amtxRnBXdVFHT25nbVlBMDdjcWJfeGtSTlJCcEVfUXhTQjlwVlE4eUwzWG1UVjVGQ1AwbkRvWFliR3o0eVVLM1FzYTBFOVl3SkpQRFBXdUZ0RkhEV193Q2I?oc=5",
+      "published_at": "2026-12-22T12:47:13+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 17
+    },
+    {
+      "domain": "Việt Nam",
+      "category": "vietnam",
+      "title": "Sacombank-SBJ đưa bạc ép vỉ phục vụ nhu cầu quà Tết",
+      "summary": "Sacombank-SBJ giới thiệu dòng bạc \"Quý linh Kim-Phúc-Lộc\" 0,5 chỉ và một chỉ, kết hợp hình tượng linh vật Đinh Mùi, cây tùng, đáp ứng nhu cầu tích lũy, biếu tặng.",
+      "source": "VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/sacombank-sbj-dua-bac-ep-vi-phuc-vu-nhu-cau-qua-tet-5160053.html",
+      "published_at": "2026-12-25T04:00:00+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 17
+    },
+    {
+      "domain": "Việt Nam",
+      "category": "vietnam",
+      "title": "Nỗi lo đá rơi trên cung đèo nối Nha Trang - Đà Lạt",
+      "summary": "Sau hơn một năm chọn đường vòng từ Nha Trang lên Đà Lạt, anh Trung mới đưa gia đình trở lại đèo Khánh Lê, song vẫn thấp thỏm khi xe chạy qua những sườn núi dựng đứng.",
+      "source": "VnExpress Thời sự",
+      "url": "https://vnexpress.net/noi-lo-da-roi-tren-cung-deo-noi-nha-trang-da-lat-5159722.html",
+      "published_at": "2026-12-24T23:00:00+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -234,17 +234,17 @@
     {
       "domain": "Sáng tạo nội dung",
       "category": "creator",
-      "title": "Today we launched Opus 5.6 (our new model which is great at 3D!) As part of testing, I had a swarm of 100+ Opus 5.6 agents recreate Manhattan in code, and you can bike around to explore! https://t.co/GNqXv185LG (best on desktop) Here's what I learned bui - X",
-      "summary": "Today we launched Opus 5.6 (our new model which is great at 3D!) As part of testing, I had a swarm of 100+ Opus 5.6 agents recreate Manhattan in code, and you can bike around to explore! https://t.co/GNqXv185LG (best on desktop) Here's what I learned bui X",
-      "source": "Google News X Threads & Creator Discussions",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8wWGpYNGlzX200czdyazBudk9YRHZYZ3NRMVNJbkVHTFh1NjM1VExnLVdFbjN6MC1UZnhZTzJKRHdXb0ZrWnhCVS05NDlGTVM4SEpEZS1VUlIyT1psOThrUmpB?oc=5",
-      "published_at": "2026-12-21T22:58:41+00:00",
+      "title": "Where does your video lose people? Use TikTok Studio’s retention graph to choose one moment to improve 🔎 #CreatorAcademy #TikTokStudio - TikTok",
+      "summary": "Where does your video lose people? Use TikTok Studio’s retention graph to choose one moment to improve 🔎 #CreatorAcademy #TikTokStudio TikTok",
+      "source": "Google News TikTok & Short-form Video",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Ua3FHd0JFZk1tWDFVTlVYWVQ5bHlvVDYtcWVLMFdUSEJBVkRFS29YSzQzMFVMamtyVlpTV1c4MTVkS3BkNk92dDhLV21rRU1uV3lhYV9QcWtoRDc5S2hMdGsxakMxa1hQRk1pRjUtajM1QQ?oc=5",
+      "published_at": "2026-12-24T21:22:36+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
       "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
       "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 17
+      "score": 16
     },
     {
       "domain": "Sách",
@@ -260,21 +260,6 @@
       "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
       "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
       "score": 12
-    },
-    {
-      "domain": "Nước & năng lượng",
-      "category": "water",
-      "title": "Washington State passes heat pump-forward commercial energy code - Utility Dive",
-      "summary": "Washington State passes heat pump-forward commercial energy code Utility Dive",
-      "source": "Google News Energy",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSF91Q0ZZdENBWFVuZmR0T0lEWkliV2tOTkhwOGdOSi13T0tmcjRrODBMNnlKS2lWbklXdTBpUXY2UEVMcDZ3Ujc5aUZ4a09PeXliX1FVWFBCTDJ4dDdQdV9mOEFPQ3Y5cnNrX3lRaTk3LUZ5djR3aUZoYkFoeVNyd1dEd0RaQ0g0MmstTEpJMnpVWm9vdkIwWGRNZDYyZWtVZ3VLMEpnVnI?oc=5",
-      "published_at": "2026-12-21T18:36:45+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 11
     }
   ],
   "themes": [
@@ -289,32 +274,32 @@
       "source_note": "Có nhiều nguồn trong batch",
       "evidence": [
         {
+          "title": "Year after Syria cuts two zeros, new pound weakens as inflation hits 38%",
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/24/year-after-syria-cuts-two-zeros-new-pound-weakens-as-inflation-hits-38",
+          "published_at": "2026-12-24T15:05:43+00:00",
+          "summary": "Almost a year after Syria knocked two zeros off its currency, prices are rising and the new pound is weakening. Experts say redenomination alone was never going to be enough."
+        },
+        {
+          "title": "Giá USD ngân hàng giảm 5 phiên liên tiếp",
+          "source": "VnExpress Kinh doanh",
+          "url": "https://vnexpress.net/gia-usd-ngan-hang-giam-5-phien-lien-tiep-5160065.html",
+          "published_at": "2026-12-25T04:01:41+00:00",
+          "summary": "Giá USD bán ra tại Vietcombank giảm hơn 250 đồng trong 5 phiên liên tiếp, về sát 26.000 đồng, trong khi tỷ giá trung tâm cũng hạ nhiệt."
+        },
+        {
+          "title": "Bốn bài toán đau đầu của các ngân hàng trung ương năm 2027",
+          "source": "VnExpress Kinh doanh",
+          "url": "https://vnexpress.net/bon-bai-toan-dau-dau-cua-cac-ngan-hang-trung-uong-nam-2027-5159746.html",
+          "published_at": "2026-12-24T21:00:26+00:00",
+          "summary": "Lạm phát, rủi ro kinh tế và an ninh từ AI, sức ép chính trị phải nới lỏng tiền tệ đặt bài toán cho các ngân hàng trung ương năm 2027."
+        },
+        {
           "title": "Người Mỹ bất ngờ mạnh tay mua sắm cuối năm",
           "source": "VnExpress Kinh doanh",
           "url": "https://vnexpress.net/nguoi-my-bat-ngo-manh-tay-mua-sam-cuoi-nam-5159476.html",
           "published_at": "2026-12-23T19:20:00+00:00",
           "summary": "Chi tiêu mua sắm cuối năm của người Mỹ tăng vượt dự báo nhờ giá xăng giảm và việc làm ổn định, bất chấp lo ngại lạm phát."
-        },
-        {
-          "title": "Gasoline tempers monthly US PCE inflation, but price pressures remain elevated - Reuters",
-          "source": "Reuters via Google News",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOHZ4Nmp6YmlIN29faEJFVHN4S2FMMzhiN0Y3YUQyeDUxdU5mNmFndjkzYmFTY1dsUEt6S052WW1LazloY3lsNlp5RzBMZmFQWmRzWG94ZGJiVXN1VkpRMzJrUTdvS1JiYzV6U01JS2dFXzhxTmFFUHBqOWd3RXoySWExZzdybW1kckxzMFpRdGZVdE0?oc=5",
-          "published_at": "2026-12-23T23:39:48+00:00",
-          "summary": "Gasoline tempers monthly US PCE inflation, but price pressures remain elevated Reuters"
-        },
-        {
-          "title": "Wall Street gains, oil dips after US inflation report - Reuters",
-          "source": "Reuters via Google News",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkVpNUNmLWpGYWNOQzdMQ29vOHptMjRhZ011bTZkc0pjbVVCaENwTTV2X1cybC1xSFc3SDRXMS1SZGVCc2s0V0xzLVBzd0Q3TzFHcnEzcElWdzBLclVRY1dCd1VVSy1RQkVPTUZRc1c2N045OHdFV1pIWE5pRjZlNVlMbw?oc=5",
-          "published_at": "2026-12-23T21:43:38+00:00",
-          "summary": "Wall Street gains, oil dips after US inflation report Reuters"
-        },
-        {
-          "title": "Gold near one-month low as US rate-hike bets persist despite soft inflation data - Reuters",
-          "source": "Reuters via Google News",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRmJDVjB4WW5VUUtfX3ZFTE1mak9NTGg3YnRiTzNZMXBxRHNVM0diRURfQWJXZnYwVE9oU0MxSHNUZlptaHNFcmtKRFRKXzI5RURWMzNxRGtIQnhyemUxV0hkbFA3Ymk5ZlVDb09IRUpDSGFkM19GQS13dWdoSS1ZYmhnbGxiQ1NkODJfSzBBUmVoRmhSWXhiUWdKdUNpZw?oc=5",
-          "published_at": "2026-12-23T20:05:22+00:00",
-          "summary": "Gold near one-month low as US rate-hike bets persist despite soft inflation data Reuters"
         }
       ]
     },
@@ -329,32 +314,32 @@
       "source_note": "Chỉ một nguồn xuất bản trong batch",
       "evidence": [
         {
-          "title": "SLICE: Portable Intermittent Neural Inference with Application-Controlled Persistence",
-          "source": "arXiv Machine Learning",
-          "url": "https://arxiv.org/abs/2612.37948",
-          "published_at": "2026-12-24T05:00:00+00:00",
-          "summary": "arXiv:2612.37948v1 Announce Type: new Abstract: Energy-harvesting sensor nodes need neural inference that is efficient and survives power failures. Embedded frameworks like TensorFlow Lite Micro (TFLM) run quantized models efficiently but cannot resume an interrupted inference. Existing intermittent frameworks often couple persistence with computation, increasing NVM traffic, energy overhead, and memory wear while limiting hardware portability. We observe that stop and recovery points need not c"
+          "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
+          "source": "arXiv AI",
+          "url": "https://arxiv.org/abs/2612.37840",
+          "published_at": "2026-12-25T05:00:00+00:00",
+          "summary": "arXiv:2612.37840v1 Announce Type: new Abstract: Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the systems that such claims are later used to justify keep changing: fine-tuning, distillation, prompting, tool integration, and handoffs between organizations alter the build, the operating context, or the dependencies of a claim. Safety cases, provenance records, and change management can represent these relationships but"
         },
         {
-          "title": "Higher-order Lie group solvers for protein backbone generative models",
-          "source": "arXiv Machine Learning",
-          "url": "https://arxiv.org/abs/2612.37989",
-          "published_at": "2026-12-24T05:00:00+00:00",
-          "summary": "arXiv:2612.37989v1 Announce Type: new Abstract: Samples from flow matching models of protein backbones are obtained by evaluating a large network repeatedly along the solution of an ODE on a Lie group. In Euclidean diffusion and flow matching models, higher-order solvers are widely used to reduce the number of network evaluations. Motivated by this, we study higher-order Lie group solvers for pretrained backbone models, namely Runge-Kutta-Munthe-Kaas methods, two new exponential versions of them"
+          "title": "BG-AGT: Natural Language Driven Agentic Orchestration for End to End Bacterial Comparative Genomics",
+          "source": "arXiv AI",
+          "url": "https://arxiv.org/abs/2612.38052",
+          "published_at": "2026-12-25T05:00:00+00:00",
+          "summary": "arXiv:2612.38052v1 Announce Type: new Abstract: Analyzing bacterial genomics data is a challenging task that requires computational expertise, because the analysis tools must be chained and each has its own dependencies and formats. Modern large language model (LLM) systems have the potential to undertake this, but most LLM-based agents generate analysis code dynamically, so identical requests can produce different computations. This motivated us to develop BG-AGT (Bacterial Genomics Agent), a s"
         },
         {
-          "title": "RF-SENSE: Passive RF Sensing for Dismount Localization in Occluded Environments",
-          "source": "arXiv Machine Learning",
-          "url": "https://arxiv.org/abs/2612.38082",
-          "published_at": "2026-12-24T05:00:00+00:00",
-          "summary": "arXiv:2612.38082v1 Announce Type: new Abstract: Sensing supports situational awareness by revealing the location and movement of personnel in mission-critical defense and security operations. Electro-optical and infrared sensors provide detailed observations, but vegetation, structures, and canopies can interrupt visual tracking. Transmissions carried by dismounts offer a complementary radio-frequency (RF) sensing opportunity. Conventional time-difference-of-arrival (TDoA) localization uses dela"
+          "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+          "source": "arXiv AI",
+          "url": "https://arxiv.org/abs/2612.37838",
+          "published_at": "2026-12-25T05:00:00+00:00",
+          "summary": "arXiv:2612.37838v1 Announce Type: new Abstract: AI agents are increasingly used for complex, real-world engineering work. Yet current frontier benchmarks still grade them with fixed tests in frozen environments, leaving many production-grade situations unevaluated. In production engineering, an agent changes a system that is already running and serving users, ships the change through the team's release process, and makes sure it still works as production moves on. Existing live-system benchmarks"
         },
         {
-          "title": "Reparameterizing Hybrid Markov Logic Networks to handle Covariate-Shift in Representations",
-          "source": "arXiv Machine Learning",
-          "url": "https://arxiv.org/abs/2612.37893",
-          "published_at": "2026-12-24T05:00:00+00:00",
-          "summary": "arXiv:2612.37893v1 Announce Type: new Abstract: We utilize Hybrid Markov Logic Networks (HMLNs) to combine embeddings learned from a Deep Neural Network (DNN) with symbolic relational knowledge. Since a DNN may not always learn optimal embeddings, we develop a mixture model to reduce variance in the HMLN parameterization. Further, we perform inference in our model that is robust to covariate shifts that may occur in the DNN embeddings by reparameterizing the HMLN. We evaluate our approach on Gra"
+          "title": "From Open-World Ontologies to Runtime Assurance Contracts: An Event-Sourced Knowledge Graph Architecture",
+          "source": "arXiv AI",
+          "url": "https://arxiv.org/abs/2612.37956",
+          "published_at": "2026-12-25T05:00:00+00:00",
+          "summary": "arXiv:2612.37956v1 Announce Type: new Abstract: Moving from file exchange at BIM Stage 2 to Digital Twin Construction at ISO 19650 Stage 3 requires machine-interpretable schemas and enforceable decision rules. Modular construction ontologies rarely reach live site control due to four mismatches: monolithic ifcOWL reasoning latency; OWL's Open-World Assumption (OWA), which treats missing BIM properties and uninspected hidden works as non-violations; in-place updates that erase 4D history and push"
         }
       ]
     },
@@ -369,11 +354,25 @@
       "source_note": "Có nhiều nguồn trong batch",
       "evidence": [
         {
-          "title": "Characterizing task-dependent reservoir performance with Koopman-based descriptors",
+          "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+          "source": "arXiv AI",
+          "url": "https://arxiv.org/abs/2612.37838",
+          "published_at": "2026-12-25T05:00:00+00:00",
+          "summary": "arXiv:2612.37838v1 Announce Type: new Abstract: AI agents are increasingly used for complex, real-world engineering work. Yet current frontier benchmarks still grade them with fixed tests in frozen environments, leaving many production-grade situations unevaluated. In production engineering, an agent changes a system that is already running and serving users, ships the change through the team's release process, and makes sure it still works as production moves on. Existing live-system benchmarks"
+        },
+        {
+          "title": "Keys Before Queries: Predicting Key Importance for Long-Context LLM Inference",
           "source": "arXiv Machine Learning",
-          "url": "https://arxiv.org/abs/2612.38073",
-          "published_at": "2026-12-24T05:00:00+00:00",
-          "summary": "arXiv:2612.38073v1 Announce Type: new Abstract: Reservoir computing requires sufficiently rich dynamics, but increasing dynamical complexity does not necessarily improve performance. Quantifying task-relevant complexity is therefore important for understanding and comparing different reservoirs. We propose two complementary descriptors derived using kernel extended dynamic mode decomposition with a Nystr\\\"om approximation: angular-frequency entropy $H_{\\omega}$, measuring frequency diversity in "
+          "url": "https://arxiv.org/abs/2612.40067",
+          "published_at": "2026-12-25T05:00:00+00:00",
+          "summary": "arXiv:2612.40067v1 Announce Type: new Abstract: Long-context language-model inference is increasingly limited by the bandwidth and capacity required for the key-value (KV) cache. Many sparse-attention methods rely on the current query to determine which keys to fetch, placing selection on the critical path of attention. We present Predictive Sparse Attention (PSA), a post-training method that predicts which keys to fetch before the query is available. PSA uses the pre-softmax attention scores of"
+        },
+        {
+          "title": "Neural Fiber Operators: Learning on Antipodally Symmetric Spherical Fiber Functions",
+          "source": "arXiv Machine Learning",
+          "url": "https://arxiv.org/abs/2612.39812",
+          "published_at": "2026-12-25T05:00:00+00:00",
+          "summary": "arXiv:2612.39812v1 Announce Type: new Abstract: Diffusion MRI (dMRI) is a critical non-invasive technique for characterizing white matter integrity. Predicting high angular resolution fiber orientation distribution (FOD) is crucial in clinical practice. Existing learning-based methods enable such FOD angular super resolution task but ignore the spherical-native geometry of FOD. To address this, we first reformulate FOD angular super resolution as a spherical operator learning problem, rather tha"
         },
         {
           "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
@@ -381,20 +380,6 @@
           "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
           "published_at": "2026-12-23T17:14:53+00:00",
           "summary": "Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington’s ⁠tech restrictions China is reportedly considering new rare earth export restrictions, including a possible outright ban, in retaliation over US curbs on its access to advanced AI chips. China is also weighing whether to ​extend its controls to foreign-made chipmaking equipment containing Chinese rare earths, the report by Reuters news agency said, potentially giving it leverage over semicondu"
-        },
-        {
-          "title": "North Korea accuses Japan of escalating tensions with ‘reckless’ military buildup",
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/world/2026/dec/23/north-korea-denounces-japan-security-strategy",
-          "published_at": "2026-12-23T05:12:59+00:00",
-          "summary": "Pyongyang issues statement days after Japan announced a national security overhaul and defence budget increase North Korea has denounced Japan’s new security strategy, describing its planned military buildup as “reckless” and warning the move could make Japan a target, the country’s state news agency reported on Wednesday. In a statement released by the Korean Central News Agency, a foreign ministry spokesperson said that Japan’s revisions “have provided a guarantee for turning Japan into a war "
-        },
-        {
-          "title": "UN chief: ‘Choose peace’ as millions face war this holiday season",
-          "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169064",
-          "published_at": "2026-12-23T12:00:00+00:00",
-          "summary": "“Peace is not a seasonal gesture,” Secretary-General António Guterres told reporters at UN Headquarters in New York on Wednesday, calling for an end to war as millions of people are living through conflict while others prepare to celebrate Christmas and the new year."
         }
       ]
     },
@@ -405,36 +390,36 @@
       "reading": "Chỉ đáng nâng thành tín hiệu khi có văn bản hoặc số liệu gốc, phạm vi áp dụng và nhóm chịu tác động xác định được. Tin kinh doanh đơn lẻ chưa đủ để kết luận xu hướng kinh tế Việt Nam.",
       "falsifier": "Bác bỏ nếu không có văn bản/số liệu gốc hoặc nội dung không tạo thay đổi đáng kể với doanh nghiệp.",
       "evidence_count": 4,
-      "source_count": 1,
-      "source_note": "Chỉ một nguồn xuất bản trong batch",
+      "source_count": 2,
+      "source_note": "Có nhiều nguồn trong batch",
       "evidence": [
         {
-          "title": "Nhiều người vướng thủ tục thuế được gỡ hoãn xuất cảnh",
-          "source": "VnExpress Kinh doanh",
-          "url": "https://vnexpress.net/nhieu-nguoi-vuong-thu-tuc-thue-duoc-go-hoan-xuat-canh-5159514.html",
-          "published_at": "2026-12-24T01:30:00+00:00",
-          "summary": "Nhiều người vướng nghĩa vụ thuế của doanh nghiệp ngừng hoạt động hoặc phản ánh bị mạo danh được hủy tạm hoãn xuất cảnh, dù hồ sơ chưa xử lý xong."
+          "title": "Nỗi lo trái ngược của người mới ra trường và lao động trên 35 tuổi",
+          "source": "VnExpress Thời sự",
+          "url": "https://vnexpress.net/noi-lo-trai-nguoc-cua-nguoi-moi-ra-truong-va-lao-dong-tren-35-tuoi-5159884.html",
+          "published_at": "2026-12-24T21:00:00+00:00",
+          "summary": "51% ứng viên trẻ coi yêu cầu kinh nghiệm là rào cản lớn nhất khi gia nhập thị trường, trong khi 70% người trên 35 tuổi thấy tuổi tác hoặc thâm niên khiến cơ hội thu hẹp."
         },
         {
-          "title": "Cổ phiếu đắt nhất sàn cao gấp hàng nghìn lần mã rẻ",
+          "title": "Phó thủ tướng yêu cầu đầu tư lưới truyền tải để tăng nhập điện cho miền Bắc",
           "source": "VnExpress Kinh doanh",
-          "url": "https://vnexpress.net/co-phieu-dat-nhat-san-cao-gap-hang-nghin-lan-ma-re-5159413.html",
-          "published_at": "2026-12-23T22:00:00+00:00",
-          "summary": "Cổ phiếu của VNG có thị giá 569.000 đồng, trong khi DKC chỉ 100 đồng, tạo khoảng cách 5.690 lần giữa hai cổ phiếu trên thị trường chứng khoán."
+          "url": "https://vnexpress.net/pho-thu-tuong-yeu-cau-dau-tu-luoi-truyen-tai-de-tang-nhap-dien-cho-mien-bac-5159936.html",
+          "published_at": "2026-12-24T17:03:17+00:00",
+          "summary": "Bộ Công Thương được giao nghiên cứu triển khai ngay các công trình truyền tải để tăng khả năng nhập điện từ Lào, Trung Quốc, phục vụ miền Bắc năm 2027."
         },
         {
-          "title": "Tham vọng tái sử dụng tên lửa của Elon Musk",
+          "title": "Thủ tướng: Không gây sức ép hạ lãi suất, đẩy mạnh tín dụng để tăng trưởng",
           "source": "VnExpress Kinh doanh",
-          "url": "https://vnexpress.net/tham-vong-tai-su-dung-ten-lua-cua-elon-musk-5159309.html",
-          "published_at": "2026-12-23T17:03:00+00:00",
-          "summary": "Elon Musk ví phóng tên lửa một lần như vứt bỏ chiếc Boeing 747 nửa tỷ USD, trong khi việc tái sử dụng giúp giảm hơn 90% chi phí và khí thải sản xuất."
+          "url": "https://vnexpress.net/thu-tuong-khong-gay-suc-ep-ha-lai-suat-day-manh-tin-dung-de-tang-truong-5159933.html",
+          "published_at": "2026-12-24T16:20:27+00:00",
+          "summary": "Thủ tướng Lê Minh Hưng cho biết Chính phủ không gây sức ép buộc ngân hàng hạ lãi suất, tăng tín dụng để phục vụ tăng trưởng, nhưng yêu cầu chủ động dẫn dắt thị trường."
         },
         {
-          "title": "Thuế nhập khẩu nhiều linh kiện xe máy điện về 0% đến hết 2029",
+          "title": "Hộ doanh thu vượt 3 tỷ đồng chưa phải đổi cách tính thuế ngay năm nay",
           "source": "VnExpress Kinh doanh",
-          "url": "https://vnexpress.net/thue-nhap-khau-nhieu-linh-kien-xe-may-dien-ve-0-den-het-2029-5159495.html",
-          "published_at": "2026-12-23T17:11:00+00:00",
-          "summary": "Từ 1/2/2027, doanh nghiệp sản xuất xe máy điện xuất khẩu được ưu đãi thuế nhập khẩu 0% với 38 nhóm linh kiện."
+          "url": "https://vnexpress.net/ho-doanh-thu-vuot-3-ty-dong-chua-phai-doi-cach-tinh-thue-ngay-nam-nay-5159886.html",
+          "published_at": "2026-12-24T14:29:37+00:00",
+          "summary": "Hộ kinh doanh đã chọn tính thuế thu nhập cá nhân theo doanh thu từ đầu năm 2026 được tiếp tục áp dụng đến hết năm, kể cả khi doanh thu thực tế vượt 3 tỷ đồng."
         }
       ]
     }
@@ -443,36 +428,36 @@
     {
       "category": "ai",
       "domain": "AI & công nghệ",
-      "items": 40,
-      "usable": 40,
-      "sources": 9
+      "items": 39,
+      "usable": 39,
+      "sources": 7
     },
     {
       "category": "world",
       "domain": "Thế giới",
       "items": 65,
       "usable": 65,
-      "sources": 12
+      "sources": 11
     },
     {
       "category": "vietnam",
       "domain": "Việt Nam",
-      "items": 19,
-      "usable": 19,
+      "items": 22,
+      "usable": 22,
       "sources": 4
     },
     {
       "category": "water",
       "domain": "Nước & năng lượng",
-      "items": 1,
-      "usable": 1,
-      "sources": 1
+      "items": 0,
+      "usable": 0,
+      "sources": 0
     },
     {
       "category": "football",
       "domain": "Arsenal & Premier League",
-      "items": 15,
-      "usable": 15,
+      "items": 13,
+      "usable": 13,
       "sources": 3
     },
     {
@@ -487,7 +472,7 @@
       "domain": "Sáng tạo nội dung",
       "items": 8,
       "usable": 8,
-      "sources": 5
+      "sources": 3
     },
     {
       "category": "trends",
@@ -499,78 +484,75 @@
   ],
   "links": [
     {
-      "a": "Two Indigenous people die in custody on the same day in Western Australia",
-      "b": "Motion Boundary Detection with Pooled Global Context: Early Exit and Continual Learning on CompMo",
+      "a": "Rare all-white panda in China makes ‘amazing’ survival into adulthood",
+      "b": "BG-AGT: Natural Language Driven Agentic Orchestration for End to End Bacterial Comparative Genomics",
       "terms": [
-        "continue",
-        "same"
+        "large",
+        "through"
       ],
       "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
     },
     {
-      "a": "Two Indigenous people die in custody on the same day in Western Australia",
-      "b": "AveViM: Multi-View Virtual Logit Matching for Out-of-Distribution Detection in Uranium Ore Concentrate Analysis",
+      "a": "Rare all-white panda in China makes ‘amazing’ survival into adulthood",
+      "b": "(Why) Are AI Models Dishonest?",
       "terms": [
-        "only",
-        "same"
+        "large",
+        "work"
       ],
       "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
     },
     {
-      "a": "Two Indigenous people die in custody on the same day in Western Australia",
-      "b": "Emergence of a minimal world model in model-free agents -- shaped by the body it helps regulate",
+      "a": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
+      "b": "When will house prices stop falling in Australia? Your burning property questions, answered",
       "terms": [
-        "found",
-        "free",
-        "state",
+        "current",
+        "keep"
+      ],
+      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
+    },
+    {
+      "a": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
+      "b": "Doulas at the threshold",
+      "terms": [
+        "each",
+        "safety"
+      ],
+      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
+    },
+    {
+      "a": "BG-AGT: Natural Language Driven Agentic Orchestration for End to End Bacterial Comparative Genomics",
+      "b": "‘People should stay well away’: strong winds, dangerous surf and high tides usher in a wet Christmas for south-east Australia",
+      "terms": [
+        "potential",
+        "through"
+      ],
+      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
+    },
+    {
+      "a": "BG-AGT: Natural Language Driven Agentic Orchestration for End to End Bacterial Comparative Genomics",
+      "b": "When will house prices stop falling in Australia? Your burning property questions, answered",
+      "terms": [
+        "current",
+        "most"
+      ],
+      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
+    },
+    {
+      "a": "BG-AGT: Natural Language Driven Agentic Orchestration for End to End Bacterial Comparative Genomics",
+      "b": "Thomas Nagel",
+      "terms": [
+        "current",
+        "most",
+        "philosophy"
+      ],
+      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
+    },
+    {
+      "a": "(Why) Are AI Models Dishonest?",
+      "b": "‘People should stay well away’: strong winds, dangerous surf and high tides usher in a wet Christmas for south-east Australia",
+      "terms": [
+        "likely",
         "while"
-      ],
-      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
-    },
-    {
-      "a": "Two Indigenous people die in custody on the same day in Western Australia",
-      "b": "Local AI pipeline (CLIP and OpenCV) to sort 15k+ YouTube B-roll clips on CPU",
-      "terms": [
-        "article",
-        "news"
-      ],
-      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
-    },
-    {
-      "a": "Motion Boundary Detection with Pooled Global Context: Early Exit and Continual Learning on CompMo",
-      "b": "Victoria’s Coalition is ditching the ban on gas appliances. But that won’t fix the state’s looming energy problem",
-      "terms": [
-        "clear",
-        "continue",
-        "higher"
-      ],
-      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
-    },
-    {
-      "a": "Motion Boundary Detection with Pooled Global Context: Early Exit and Continual Learning on CompMo",
-      "b": "Today we launched Opus 5.6 (our new model which is great at 3D!) As part of testing, I had a swarm of 100+ Opus 5.6 agents recreate Manhattan in code, and you can bike around to explore! https://t.co/GNqXv185LG (best on desktop) Here's what I learned bui - X",
-      "terms": [
-        "best",
-        "learned"
-      ],
-      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
-    },
-    {
-      "a": "AveViM: Multi-View Virtual Logit Matching for Out-of-Distribution Detection in Uranium Ore Concentrate Analysis",
-      "b": "Dan @daniel_mac8 has a great tip: +++++ Pick Opus 5.6, turn on High reasoning, and copy the link to this thread into Claude Code—then say: • “Read this entire thread from Boris Cherny. Based on my Claude Code history, give me actionable insights to mak - X",
-      "terms": [
-        "high",
-        "history"
-      ],
-      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
-    },
-    {
-      "a": "Emergence of a minimal world model in model-free agents -- shaped by the body it helps regulate",
-      "b": "Victoria’s Coalition is ditching the ban on gas appliances. But that won’t fix the state’s looming energy problem",
-      "terms": [
-        "environment",
-        "free",
-        "state"
       ],
       "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
     }
@@ -579,7 +561,7 @@
     {
       "domain": "Nước & năng lượng",
       "status": "Thiếu dữ liệu",
-      "note": "Chỉ 1 mục có tóm tắt dùng được; không tạo kết luận mạnh."
+      "note": "Chỉ 0 mục có tóm tắt dùng được; không tạo kết luận mạnh."
     },
     {
       "domain": "Google Trends",

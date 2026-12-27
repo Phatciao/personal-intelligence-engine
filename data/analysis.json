@@ -1,130 +1,190 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T05:53:43.485384+00:00",
-  "input_generated_at": "2026-12-26T05:53:43.431323+00:00",
+  "generated_at": "2026-12-27T05:46:00.580442+00:00",
+  "input_generated_at": "2026-12-27T05:46:00.528449+00:00",
   "method": "Quy tắc miễn phí: loại trùng URL/tiêu đề, ưu tiên mục có tóm tắt và link nguồn. Không dùng LLM; diễn giải chỉ là khung kiểm chứng, không phải phân tích chuyên gia.",
   "items_in": 150,
-  "items_after_dedup": 149,
+  "items_after_dedup": 148,
   "signals": [
     {
       "domain": "Thế giới",
       "category": "world",
-      "title": "Mainland Australia experiences rare Christmas snow in midst of summer",
-      "summary": "Sweep of cool Antarctic air turns rain to snow in higher ground of New South Wales after heatwave While north-west Europe experiences one of its warmest Christmases on record, one part of Australia, in the midst of summer, has seen rare Christmas snow. High pressure moving east to the south of Australia drew a pool of cool Antarctic air into southern parts of the continent earlier this week, sweeping away heatwave conditions. Over two days, maximum temperatures across much of low-lying south-eastern Australia fell from the high 30sC -low 40sC on Tuesday to about 20-25C on Christmas Eve, 5-15C below average. Sydney is forecast to reach just 21C on Friday, which would be its coolest Christmas Day for 14 years. Over the higher ground of New South Wales, temperatures fell below zero on the morning of Christmas Eve, turning rain to snow above about 1,700m, which settled on peaks and villages. While further rain and cool conditions are expected on Christmas Day, strengthening and increasingly easterly winds are likely to bring less cold maritime air to the highest ground, reducing the chances of snow. Mainland Australia last had significant Christmas Day snow in 2006. Continue reading...",
+      "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
+      "summary": "Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administration On a recent Tuesday morning, Sgt Sunday flagged down a private car on the border of the Nigerian states of Rivers and Bayelsa. The police officer was seeking a free ride from the security checkpoint to a nearby market to charge several rechargeable torches he and his colleagues use for duty. It was only three days to Christmas and Sunday, who asked that only his first name be used, was worried about providing for his family amid a cost of living crisis in Africa’s third largest economy. “Look at the price of fuel and look at my salary,” he said. “Today is 22 December and we have not been paid salary, even though Christmas is near.” Continue reading...",
       "source": "The Guardian World",
-      "url": "https://www.theguardian.com/environment/2026/dec/25/mainland-australia-rare-christmas-snow-summer",
-      "published_at": "2026-12-25T08:50:57+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
+      "published_at": "2026-12-26T12:00:22+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
       "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
       "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
       "score": 37
+    },
+    {
+      "domain": "Thế giới",
+      "category": "world",
+      "title": "Up to $88 a swim: Victorian council latest to consider closing or scaling back public pools over cost",
+      "summary": "Estimated $13.4bn needed to repair or replace 500 Australian public pools reaching end of lifespan, Royal Life Saving Australia says Get our breaking news email , free app or daily news podcast Five public pools in a cluster of small towns in central Victoria have become the latest to face the threat of permanent closure, just as Royal Life Saving Australia launched a national plan to save the nation’s swimming infrastructure. The regional council of Loddon Shire, north of Bendigo, voted this month to accept the recommendations of an external review giving a bleak outlook on the viability of public pools in the small goldfield communities of Boort, Inglewood, Mitiamo, Pyramid Hill and Wedderburn. Continue reading...",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/27/up-to-88-per-swim-victorian-council-latest-to-consider-closing-or-scaling-back-public-pools-over-cost",
+      "published_at": "2026-12-27T05:12:28+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 36
+    },
+    {
+      "domain": "Thế giới",
+      "category": "world",
+      "title": "Bunnings warns all online customers they may have been affected in cyber-attack",
+      "summary": "Hardware giant’s emails come as Electrolux reveals 18,000 online customers’ credit card details could have been stolen Get our breaking news email , free app or daily news podcast Bunnings has warned all its online shoppers they may have been affected by a hack earlier this month, as appliance giant Electrolux revealed credit card details of about 18,000 customers could have been compromised. Electrolux discovered a “potential breach” and shut down its e-commerce operations on Christmas Day, telling customers malicious code had been on its retail websites for months. Continue reading...",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack",
+      "published_at": "2026-12-27T04:26:39+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 31
     },
     {
       "domain": "AI & công nghệ",
       "category": "ai",
-      "title": "MateriAl: A virtual characterization engineer for short fiber-reinforced composites",
-      "summary": "arXiv:2612.39837v1 Announce Type: new Abstract: The composites community is increasingly exploring large language model-assisted knowledge retrieval and agentic simulations, yet much of its data is subject to ITAR/EAR, limiting the use of cloud-based models. We hypothesize that the community can derive most of its agentic value from physics rather than from model scale, and we test this by presenting MateriAl, a virtual characterization engineer for short fiber-reinforced composites. MateriAl pairs a locally deployed mixture-of-experts language model with differentiable micromechanics surrogates, a staged physics-constrained inverse solver, and a Fisher Information Matrix-based identifiability analysis. The language model only selects tools and reports results, while all scientific inference is carried out by the physics layer. MateriAl takes in limited experimental data, estimates the missing microstructural and material properties, recommends the next best experiment, and stores every value with provenance metadata in a traceable material card, with no external API calls. Across forward and inverse benchmarks, MateriAl achieved 100 percent tool routing accuracy, with mean absolut",
-      "source": "arXiv AI",
-      "url": "https://arxiv.org/abs/2612.39837",
-      "published_at": "2026-12-26T05:00:00+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 37
-    },
-    {
-      "domain": "AI & công nghệ",
-      "category": "ai",
-      "title": "Inference-Time Attention Manipulation",
-      "summary": "arXiv:2612.39943v1 Announce Type: new Abstract: Open-weight language models expose their internal computation at inference time, creating a safety surface that is not captured by robustness to adversarial prompts alone. We introduce a novel white-box threat model based on region-level attention manipulation, which tests refusal behavior by steering or cutting attention between semantic regions of a conversation. Under this threat model, each manipulation modifies inference-time attention while holding model parameters fixed, requiring neither training nor adversarial prompt optimization. Attention cutting from the decision region to the harmful request can bypass refusal in several models without modifying the prompt or forcing a prefill, while some models resist this manipulation. For models that resist, attention manipulation during continuation can still bypass refusal, suggesting that attention dynamically maintains refusal beyond the response opening. We further show that attention steering toward a supplied harmful prefill increases attack success across most evaluated model families, although stronger interventions do not consistently produce larger effects. Together, these ",
-      "source": "arXiv AI",
-      "url": "https://arxiv.org/abs/2612.39943",
-      "published_at": "2026-12-26T05:00:00+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 37
-    },
-    {
-      "domain": "AI & công nghệ",
-      "category": "ai",
-      "title": "Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait",
-      "summary": "arXiv:2612.40074v1 Announce Type: new Abstract: Language models leave hidden traces of their traits in data that never mention them. These traces are usually described as statistical patterns with no semantic relation to the trait. Here we show that they carry what the trait means, and that the meaning can be read from the data. We told Qwen3-4B and Llama-3.2-3B that they love one of 28 animals and asked them only to continue lists of three-digit numbers. The heavier the animal, the larger the numbers ($r = 0.69$ and $0.63$ with log body weight). With no animal named, huge things raised the numbers and tiny things lowered them, and emotions, colours and weather were ordered by their warmth and intensity. A preference trained into the weights left a distinct trace for each animal but no order by weight. The order comes from knowledge that the models already hold. In their vocabulary, animal names lie by weight between the words for small and for big things. The sentence about the animal moves the model's state along this axis, and in the last layers the state turns toward large numbers. In Qwen this step passes through a few late attention heads, whereas in Llama the signal arrives ",
-      "source": "arXiv AI",
-      "url": "https://arxiv.org/abs/2612.40074",
-      "published_at": "2026-12-26T05:00:00+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 37
-    },
-    {
-      "domain": "Sáng tạo nội dung",
-      "category": "creator",
-      "title": "Ask HN: Non-AI YouTube creators focused on engineering, science, history, etc.",
-      "summary": "My YouTube algorithm has always had a good smattering of engineering, science, and history content, but lately that genre of videos has been completely taken over by AI-generated slop: an AI script, voiced over by Elevenlabs AI voice, with Astra or Fable generated 3D visualizations. And inevitably these videos always have tons of filler to make them longer. If I wanted to learn about a topic from AI I'd just ask it and get a paragraph I could read in 3 minutes. It feels like a vampire draining my free time. What are your favorite creators working in this space who are actual humans putting in real effort to create interesting videos? A few examples I currently like: Asianometry, Modern MBA, and Tasting History. Comments URL: https://news.ycombinator.com/item?id=51057259 Points: 5 # Comments: 1",
+      "title": "Ask HN: Are patent trolls benefiting from the new AI era?",
+      "summary": "A firehouse of potential patent infringing Ai generated software is pouring into the world at an increasing rate… which makes me wonder if patent trolls still a thing? I thought I’d be seeing more news about patent trolls, as there’s so many opportunities for claiming patent violations in the current era of AI generated code… Comments URL: https://news.ycombinator.com/item?id=51069713 Points: 1 # Comments: 0",
       "source": "Hacker News AI Discussions",
-      "url": "https://news.ycombinator.com/item?id=51057259",
-      "published_at": "2026-12-26T04:04:27+00:00",
+      "url": "https://news.ycombinator.com/item?id=51069713",
+      "published_at": "2026-12-27T02:55:39+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
       "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
       "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 37
+      "score": 25
     },
     {
-      "domain": "Thế giới",
-      "category": "world",
-      "title": "More wild weather on way for Australia’s south-east as Queensland braces for cyclone",
-      "summary": "Forecast comes as Sydney breaks record for coldest Christmas Day in more than 60 years and NSW SES attends 1,700 emergency callouts Get our breaking news email , free app or daily news podcast Millions of Australians are bracing for more severe weather this weekend, with meteorologists warning a tropical low in far north Queensland is likely to become the first cyclone of the summer season. A cyclone watch is in place from Cape Melville to Port Douglas, including Cooktown and Wujal Wujal, the Bureau of Meteorology says. The developing tropical low is expected to make landfall on Sunday or Monday. Continue reading...",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/26/more-wild-weather-on-way-for-australias-south-east-as-queensland-braces-for-cyclone",
-      "published_at": "2026-12-26T04:12:09+00:00",
+      "domain": "Arsenal & Premier League",
+      "category": "football",
+      "title": "Is the injury time out law flawed?",
+      "summary": "Match of the Day pundits Glenn Murray and Wayne Rooney feel Joe Gomez wasn't down on the ground long enough after being fouled to have been considered as requiring to be taken off the field to receive treatment, after Liverpool conceded an equaliser against Hull City while being forced to defend with ten men.",
+      "source": "BBC Sport Football",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c5rmmng3m09lo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-27T00:10:58+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
       "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
       "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 32
+      "score": 22
     },
     {
-      "domain": "Thế giới",
-      "category": "world",
-      "title": "Iran designates Australian Navy as terrorist organisation in political retaliation",
-      "summary": "Move is in response to Australia’s classification of the Iranian Revolutionary Guards Corps as a state sponsor of terrorism The Iranian government has declared the Royal Australian Navy a terrorist organisation in response to Australia’s classification of the Iranian Revolutionary Guards Corps as a state sponsor of terrorism. In a statement on Friday, Iran’s foreign minister said the move from Australia violated “the fundamental principles of international law and constitutes a continuation of its anti-Iranian approach”. Continue reading...",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/26/iran-designates-australian-navy-as-terrorist-organisation-in-political-retaliation-ntwnfb",
-      "published_at": "2026-12-26T02:14:08+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 30
-    },
-    {
-      "domain": "Sáng tạo nội dung",
-      "category": "creator",
-      "title": "t3os is live! Merry Christmas nerds 🎅 This project has been a chaotic experiment in \"what would it look like if your agents 'just worked', with an OS built for them?\" The result is a pile of slop built on top of Ubuntu. My agents love it. Building this hurt me in a weird - X",
-      "summary": "t3os is live! Merry Christmas nerds 🎅 This project has been a chaotic experiment in \"what would it look like if your agents 'just worked', with an OS built for them?\" The result is a pile of slop built on top of Ubuntu. My agents love it. Building this hurt me in a weird X",
-      "source": "Google News X Threads & Creator Discussions",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE11ckFVQXdkV0VuN19YSS05MWo1WHFVVEtvWmtRZHVPc3BmMFdHd1paWWdiZFQ2VmI3a1I2YUxoY0h5ekoyWU1ETjN2SkFwVVBidzMwMUx3VVA?oc=5",
-      "published_at": "2026-12-25T18:41:15+00:00",
+      "domain": "AI & công nghệ",
+      "category": "ai",
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to […]",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "published_at": "2026-12-24T10:50:37+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
       "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
       "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
       "score": 21
+    },
+    {
+      "domain": "Arsenal & Premier League",
+      "category": "football",
+      "title": "Newcastle 1-2 Man City: City win despite another Gianluigi Donnarumma error - BBC",
+      "summary": "Newcastle 1-2 Man City: City win despite another Gianluigi Donnarumma error BBC Newcastle United 1-2 Manchester City: Premier League – as it happened The Guardian Newcastle vs Man City LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream Sky Sports",
+      "source": "Google News Premier League",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1JaHlOWmNsRWZ6R2FvcTRJb3dMRlhlTzY3eXFHUklGbzhza0VkNnlpYy1yUy1HT3Z1d0YwZm1IN2E3T1hDZEY5RGJmYjQ3VXR3d01PVllEY19FYTlyZkZ6Ny1MbWpwUQ?oc=5",
+      "published_at": "2026-12-26T22:31:12+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 21
+    },
+    {
+      "domain": "Arsenal & Premier League",
+      "category": "football",
+      "title": "Transfer news LIVE: Vinicius Jr to Arsenal twist; Man Utd double deal - London Evening Standard",
+      "summary": "Transfer news LIVE: Vinicius Jr to Arsenal twist; Man Utd double deal London Evening Standard Arsenal plot double transfer raid with ‘talks under way’ for £50m gem London Evening Standard PSG begin talks to sign Arsenal target with £70m bid Metro.co.uk",
+      "source": "Google News Arsenal",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdmFmTzV4eENxVzBITks0MXBJeXQzeXVEMVBUaDllZ3BwQUhzamhhVkk3bHhodnBiU3BYUmdtMDJUN2NrTGdadVpQUjFEZFJiY0tjWFVBVXFZWW8zQ09EUXk4LVFzUFVFaXVfMnNybk1Vb2U1Y203dklOcEhZdDFfVlg1blFvTld2NXFnRnZYSHdXUHNVT2F3YXBUS0psRWZWQXUtdmY2Rjd6aTdUOW8zQnRBR2d6VU5WVkNIOTZXLW1xUXR0VUVjb041SlROUXVVaEE?oc=5",
+      "published_at": "2026-12-26T21:24:38+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 20
+    },
+    {
+      "domain": "Sáng tạo nội dung",
+      "category": "creator",
+      "title": "The UI of the @claudeai App is getting very messy: 1. Projects only show up on the Code tab if I pin them to the top, otherwise I can't find them anywhere on the tab? 2. Folders cannot be archived unless I ask a Claude thread to do it 3. Duet when I click on it sta - X",
+      "summary": "The UI of the @claudeai App is getting very messy: 1. Projects only show up on the Code tab if I pin them to the top, otherwise I can't find them anywhere on the tab? 2. Folders cannot be archived unless I ask a Claude thread to do it 3. Duet when I click on it sta X",
+      "source": "Google News X Threads & Creator Discussions",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBhNXdIQ0tVREZFaW14SDRFSUhPaV9kMkpaWHg3QnZBdWJwYXJKTExDMWxhQmRZZXc0TGtOdEJYU3k0Z2JTZ2taSGFaVFIxaU9zd0pINGNXTUJoZmRjbl8tVA?oc=5",
+      "published_at": "2026-12-27T01:08:17+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 20
+    },
+    {
+      "domain": "Sáng tạo nội dung",
+      "category": "creator",
+      "title": "As Kwanzaa turns 60 this year, its creator, Dr. Maulana Karenga, says we’re celebrating in “difficult, dangerous and demanding times.” On the first day of the holiday, he shares how its seven principles can help people navigate this moment. #kwanzaa #maula - TikTok",
+      "summary": "As Kwanzaa turns 60 this year, its creator, Dr. Maulana Karenga, says we’re celebrating in “difficult, dangerous and demanding times.” On the first day of the holiday, he shares how its seven principles can help people navigate this moment. #kwanzaa #maula TikTok",
+      "source": "Google News TikTok & Short-form Video",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBxNGl0dUg4NzQxeWQwZVRaUklucjBpSzBCdlgxSGlLeVNqVnNCbnpkWW5Ic1lwdGQ3WUFyTTlDZnJaWHVDRUtVdWwxekhDWXJOVWF1RUhBbFlBZEVlV2lqbFFrMVlVdw?oc=5",
+      "published_at": "2026-12-26T23:18:08+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 20
+    },
+    {
+      "domain": "Sáng tạo nội dung",
+      "category": "creator",
+      "title": "NFL PROPS THREAD 🏈 Five player prop trends to know for Bengals vs Colts. 1. Joe Burrow Burrow has recorded fewer than 25.5 passing completions in 4 of his last 5 appearances. Dimers projection: 25.2 completions (301.3 passing yards) 2. Ja'Marr Chase - X",
+      "summary": "NFL PROPS THREAD 🏈 Five player prop trends to know for Bengals vs Colts. 1. Joe Burrow Burrow has recorded fewer than 25.5 passing completions in 4 of his last 5 appearances. Dimers projection: 25.2 completions (301.3 passing yards) 2. Ja'Marr Chase X",
+      "source": "Google News X Threads & Creator Discussions",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1kd2NCTFJaOWxNRUdYUDFpMHJxRElVUkJFdkFIVUVNRGdHajZzZXo2NXBKUG0wcVhZRktvU0FxSGQ0RW1XWjBpMDEtTUttLUZ6cDZKVURzTFVoYVI2MkVr?oc=5",
+      "published_at": "2026-12-26T17:30:19+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 20
+    },
+    {
+      "domain": "AI & công nghệ",
+      "category": "ai",
+      "title": "NSA is working with AI companies to ward off spies",
+      "summary": "Article URL: https://www.nextgov.com/artificial-intelligence/2026/12/nsa-teaming-ai-companies-tackle-foreign-spying-threats/417638/ Comments URL: https://news.ycombinator.com/item?id=51069462 Points: 4 # Comments: 0",
+      "source": "Hacker News AI Discussions",
+      "url": "https://www.nextgov.com/artificial-intelligence/2026/12/nsa-teaming-ai-companies-tackle-foreign-spying-threats/417638/",
+      "published_at": "2026-12-27T02:19:39+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 19
     },
     {
       "domain": "Sách",
@@ -144,137 +204,47 @@
     {
       "domain": "Việt Nam",
       "category": "vietnam",
-      "title": "Khách gửi tiết kiệm Agribank có cơ hội trúng thưởng một tỷ đồng",
-      "summary": "Agribank triển khai chương trình tiết kiệm dự thưởng với hơn 3.300 giải thưởng, tổng giá trị gần 9 tỷ đồng dành cho khách hàng cá nhân, trong đó giải thưởng lớn nhất là một tỷ đồng.",
+      "title": "'Bức tường mây' xuất hiện trên bầu trời Hà Nội",
+      "summary": "Sáng 27/12, dải mây trắng kéo dài sát đường chân trời, tạo thành ranh giới rõ nét với khoảng trời xanh trong, tựa như bức tường khổng lồ trên bầu trời Hà Nội.",
+      "source": "VnExpress Thời sự",
+      "url": "https://vnexpress.net/buc-tuong-may-xuat-hien-tren-bau-troi-ha-noi-5160662.html",
+      "published_at": "2026-12-27T04:55:50+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 17
+    },
+    {
+      "domain": "Việt Nam",
+      "category": "vietnam",
+      "title": "TP HCM duyệt hơn 5.100 tỷ đồng mở rộng quốc lộ nối Tây Ninh lên 60 m",
+      "summary": "Hơn 8 km quốc lộ 22 từ nút giao An Sương tới Vành đai 3 được mở rộng lên 60 m, 10 làn xe, tổng vốn hơn 5.100 tỷ đồng, giúp giảm ùn tắc cửa ngõ tây bắc TP HCM.",
+      "source": "VnExpress Thời sự",
+      "url": "https://vnexpress.net/tp-hcm-duyet-hon-5-100-ty-dong-mo-rong-quoc-lo-noi-tay-ninh-len-60-m-5160657.html",
+      "published_at": "2026-12-27T03:33:44+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 17
+    },
+    {
+      "domain": "Việt Nam",
+      "category": "vietnam",
+      "title": "Green SM tích hợp dịch vụ gọi xe trên VNeID",
+      "summary": "Green SM cung cấp dịch vụ vận chuyển hành khách và hàng hóa trên Nền tảng Giao thông tập trung của VNeID, cho phép người dùng đặt xe mà không cần đăng ký thêm tài khoản.",
       "source": "VnExpress Kinh doanh",
-      "url": "https://vnexpress.net/khach-gui-tiet-kiem-agribank-co-co-hoi-trung-thuong-mot-ty-dong-5160332.html",
-      "published_at": "2026-12-26T01:00:00+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 18
-    },
-    {
-      "domain": "Việt Nam",
-      "category": "vietnam",
-      "title": "Dự án đường trên cao xuyên hai kênh ở TP HCM sau 5 tháng thi công",
-      "summary": "Tuyến cầu - đường Bình Tiên dài 3,66 km với thiết kế chủ yếu trên cao, vượt hai kênh lớn kết nối trung tâm TP HCM với khu Nam và miền Tây đang san lấp mặt bằng, xây trụ cầu... sau 5 tháng thi công.",
-      "source": "VnExpress Thời sự",
-      "url": "https://vnexpress.net/du-an-duong-tren-cao-xuyen-hai-kenh-o-tp-hcm-sau-5-thang-thi-cong-5159749.html",
-      "published_at": "2026-12-25T23:00:00+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 18
-    },
-    {
-      "domain": "Việt Nam",
-      "category": "vietnam",
-      "title": "Hai lần phát hiện cá sấu trên sông Soài Rạp ở Đồng Nai",
-      "summary": "Cá sấu hai lần xuất hiện trên một nhánh sông Soài Rạp qua xã Đại Phước trong vòng hai tuần, chính quyền địa phương cảnh báo người dân sinh sống ven sông.",
-      "source": "VnExpress Thời sự",
-      "url": "https://vnexpress.net/hai-lan-phat-hien-ca-sau-tren-song-soai-rap-o-dong-nai-5160444.html",
-      "published_at": "2026-12-26T03:48:27+00:00",
+      "url": "https://vnexpress.net/green-sm-tich-hop-dich-vu-goi-xe-tren-vneid-5160628.html",
+      "published_at": "2026-12-27T02:00:00+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
       "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
       "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
       "score": 17
-    },
-    {
-      "domain": "Sáng tạo nội dung",
-      "category": "creator",
-      "title": "Merry Christmas! I don’t have anything planned, but since that 20 image update came, here’s all my Fusion February pieces all in one, just for you! #Ben10 #Fusion #Fanart - X",
-      "summary": "Merry Christmas! I don’t have anything planned, but since that 20 image update came, here’s all my Fusion February pieces all in one, just for you! #Ben10 #Fusion #Fanart X",
-      "source": "Google News X Threads & Creator Discussions",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE14UDZhbTZ5b21hNzBaNzNhNy1LX1NtOXFvUVVrZTNtdW1YMjBTZDl6R0FtbGx4MTEtTndCU0VQSDdqR1BCcGNxYmpoNmxVZDRNdUVXVTJVMmg5bnZwY19iVmdnVVdWTjQ4TXAw?oc=5",
-      "published_at": "2026-12-25T19:33:38+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 17
-    },
-    {
-      "domain": "Arsenal & Premier League",
-      "category": "football",
-      "title": "Bayern Munich News: FC Barcelona, FC Bayern vying for Aston Villa star?; Liverpool, Arsenal to get active on Michael Olise?; and MORE! - Yahoo Sports",
-      "summary": "Bayern Munich News: FC Barcelona, FC Bayern vying for Aston Villa star?; Liverpool, Arsenal to get active on Michael Olise?; and MORE! Yahoo Sports",
-      "source": "Google News Arsenal",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeHljWnJCd2FXS0VRWWZBZ20weEp2RzBUb1V4a0lZU0g1UVN4eHQycXF6cTAxQlJBU2tuOE4tYlFqOGI3RlZqaThVZDVMNXB4SmxCMGp0N0hlT0dPbWtaYm5HNGFJd2pUNjVxWFB5ekZtMkpLcjBfYVFfVnlnRnlXc0FTU3BMcU5kY3dIMmZuTTI?oc=5",
-      "published_at": "2026-12-26T05:00:00+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 16
-    },
-    {
-      "domain": "Arsenal & Premier League",
-      "category": "football",
-      "title": "Being bottom of the Premier League table ruins Christmas - yet Man Utd flops are in denial over the trouble they're in - The Sun",
-      "summary": "Being bottom of the Premier League table ruins Christmas - yet Man Utd flops are in denial over the trouble they're in The Sun",
-      "source": "Google News Premier League",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxONWRUN2Fqb01tb3Rfa3RnOEdlLVdEMzNiZjV6cDdzNHpWVXhWM0ZXZFNaYnhaT3FjczhJQTJDREtIdGdIVl9NLUlPQ2hFQThlUExQc3lEOXN1WkxtOEJxS1FwZVNjSG5SWkpNc1JRb1hfd24xalVuX3NLelEybGhYUWNXeDc3ZnJ3TWl2ZkQ5d014MXJjN1FBMFNPb2ZwUQ?oc=5",
-      "published_at": "2026-12-25T19:30:00+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 16
-    },
-    {
-      "domain": "Arsenal & Premier League",
-      "category": "football",
-      "title": "66 goals in 10 games - the most remarkable day in English football history?",
-      "summary": "If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for Boxing Day 1963.",
-      "source": "BBC Sport Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-25T12:02:24+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 16
-    },
-    {
-      "domain": "Sách",
-      "category": "books",
-      "title": "I made a simple word processor that proves you didn't use AI to write your novel",
-      "summary": "Article URL: https://github.com/alonsovm47/Inktape Comments URL: https://news.ycombinator.com/item?id=51057552 Points: 2 # Comments: 2",
-      "source": "Hacker News AI Discussions",
-      "url": "https://github.com/alonsovm47/Inktape",
-      "published_at": "2026-12-26T04:53:26+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 16
-    },
-    {
-      "domain": "Nước & năng lượng",
-      "category": "water",
-      "title": "Three New Products from iSpring Meet Evolving Demands in Drinking Water and Specialized Water Applications - The Manila Times",
-      "summary": "Three New Products from iSpring Meet Evolving Demands in Drinking Water and Specialized Water Applications The Manila Times",
-      "source": "Google News Water Technology",
-      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPMGZMTHU1X1ZzWVY0SnFDdjhzNFVZN0NITW01WTRQZmpub0RkanczTXlNVjFBc3RyTEN6WjNpVmx3TjVlQWFtR3NYOVBnWFBlcmhKeWNua3ctcVBNZTdqTEJsLXBTd1RsTmVXSzM5b3BqbnpodERiVzA4TFVEeF81QkI4dDVOa0RDbGJSaWlQa2sxcFE4R3JWV2lmN3ZzajlveTMxZm1UUWFtWGVNajZQYUVKelgtaG5zczhlLUMyTFU2ZDhvWlZieDdRYkt5V2lUb1FzbzlrT0ItUjkwOWxIZExtS3BUNXdSNGs0THNUNXI5cDNuQ0ZPLS1NbExmMm1aVXRlY250RHpjWWt50gGSAkFVX3lxTE9JbjQzY3hEcHZHV0pKOWNMNlJLakE1cVhLbG1ZVHZYMlp0UmtjR2RMZmJMQXQwOEpjd1JoUjdOZjFVbzFUT3pWX2N2ODVHNzdySXEtT1NKelkyajVGMk9fNjV0dTA0RDFoUU03czh5VDVXcERfNmd6cDV2X2pTVlcydEdTd005YkRNanc2OW5hTDg4MTdaMURvMTFxSnFvNVhkcko0RnNsaFRyS0pDd19jcGc1WS1nemdHSjN5bFh2cHRLWmdoWkkyNDJEWkRqeUE2OHdNV19hYjVTT3h1QTVtaWpmUHZNSE8tSkdTdjVKVFNEbjZJSkFKOS1DeWxBYThkazB5R0xhaW9XYTZneklPbkE?oc=5",
-      "published_at": "2026-12-25T11:21:08+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 16
     }
   ],
   "themes": [
@@ -289,18 +259,18 @@
       "source_note": "Có nhiều nguồn trong batch",
       "evidence": [
         {
-          "title": "Những ngọn lửa tiếp tục đốt nóng Trung Đông năm 2027",
-          "source": "VnExpress Thế giới",
-          "url": "https://vnexpress.net/nhung-ngon-lua-tiep-tuc-dot-nong-trung-dong-nam-2027-5158703.html",
-          "published_at": "2026-12-26T02:46:22+00:00",
-          "summary": "Sau một năm chiến sự, Trung Đông bước vào 2027 với nhiều bất ổn an ninh và năng lượng, khi Mỹ có thể giảm hiện diện và cán cân khu vực thay đổi."
+          "title": "North Korea's Kim opens ski resort in tourism drive",
+          "source": "Deutsche Welle World",
+          "url": "https://www.dw.com/en/north-korea-s-kim-opens-ski-resort-in-tourism-drive/a-80297900?maca=en-rss-en-all-1573-xml-mrss",
+          "published_at": "2026-12-26T13:47:00+00:00",
+          "summary": "Under heavy international sanctions, Pyongyang is courting Chinese and Russian tourists for much-needed foreign currency as it strengthens ties with Beijing and Moscow."
         },
         {
-          "title": "Bốn bài toán đau đầu của các ngân hàng trung ương năm 2027",
-          "source": "VnExpress Kinh doanh",
-          "url": "https://vnexpress.net/bon-bai-toan-dau-dau-cua-cac-ngan-hang-trung-uong-nam-2027-5159746.html",
-          "published_at": "2026-12-24T21:00:26+00:00",
-          "summary": "Lạm phát, rủi ro kinh tế và an ninh từ AI, sức ép chính trị phải nới lỏng tiền tệ đặt bài toán cho các ngân hàng trung ương năm 2027."
+          "title": "'Kính hiển vi' tạo tia X sáng gấp 1.000 tỷ lần Mặt Trời",
+          "source": "VnExpress Khoa học công nghệ",
+          "url": "https://vnexpress.net/kinh-hien-vi-tao-tia-x-sang-gap-1-000-ty-lan-mat-troi-5160304.html",
+          "published_at": "2026-12-27T05:00:00+00:00",
+          "summary": "Nguồn Photon Năng lượng Cao (HEPS), công trình được ví như \"siêu kính hiển vi\" của Trung Quốc, đi vào hoạt động, mở cửa cho người dùng toàn cầu."
         }
       ]
     },
@@ -311,36 +281,36 @@
       "reading": "Các bài về mô hình, suy luận và công việc có thể cho thấy AI đang được đánh giá theo chi phí triển khai và kết quả vận hành, không chỉ theo khả năng trình diễn. Cần phân biệt nghiên cứu thử nghiệm với sản phẩm đã được triển khai.",
       "falsifier": "Bác bỏ nếu bài chỉ mô tả nghiên cứu hoặc tuyên bố của doanh nghiệp mà không có kết quả triển khai độc lập.",
       "evidence_count": 4,
-      "source_count": 1,
-      "source_note": "Chỉ một nguồn xuất bản trong batch",
+      "source_count": 3,
+      "source_note": "Có nhiều nguồn trong batch",
       "evidence": [
         {
-          "title": "MateriAl: A virtual characterization engineer for short fiber-reinforced composites",
-          "source": "arXiv AI",
-          "url": "https://arxiv.org/abs/2612.39837",
-          "published_at": "2026-12-26T05:00:00+00:00",
-          "summary": "arXiv:2612.39837v1 Announce Type: new Abstract: The composites community is increasingly exploring large language model-assisted knowledge retrieval and agentic simulations, yet much of its data is subject to ITAR/EAR, limiting the use of cloud-based models. We hypothesize that the community can derive most of its agentic value from physics rather than from model scale, and we test this by presenting MateriAl, a virtual characterization engineer for short fiber-reinforced composites. MateriAl pa"
+          "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+          "source": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+          "published_at": "2026-12-24T10:50:37+00:00",
+          "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to […]"
         },
         {
-          "title": "Inference-Time Attention Manipulation",
-          "source": "arXiv AI",
-          "url": "https://arxiv.org/abs/2612.39943",
-          "published_at": "2026-12-26T05:00:00+00:00",
-          "summary": "arXiv:2612.39943v1 Announce Type: new Abstract: Open-weight language models expose their internal computation at inference time, creating a safety surface that is not captured by robustness to adversarial prompts alone. We introduce a novel white-box threat model based on region-level attention manipulation, which tests refusal behavior by steering or cutting attention between semantic regions of a conversation. Under this threat model, each manipulation modifies inference-time attention while h"
+          "title": "Estonian fashion designer collaborates with painter to make Venice Biennale collection",
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/26/estonian-fashion-designer-collaborates-with-painter-to-make-venice-biennale-collection",
+          "published_at": "2026-12-26T15:19:14+00:00",
+          "summary": "Lilli Jahilo designed an entire collection for Merike Estny, in which the painter created her large-format work before the public throughout the Venice Biennale. The clothes were an integral part of the living artwork."
         },
         {
-          "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
-          "source": "arXiv AI",
-          "url": "https://arxiv.org/abs/2612.39780",
-          "published_at": "2026-12-26T05:00:00+00:00",
-          "summary": "arXiv:2612.39780v1 Announce Type: new Abstract: Recent work reports that language-model agents can infer properties of neural networks directly from their weights. For biological sequence models, we are often interested in what a model learned from its training data, including which organisms contributed sequences, which task it learned and which motifs it recognises. We tested five large language models (LLMs), two frontier and three open-weight, in a Python sandbox that prohibited forward pass"
+          "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+          "source": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+          "published_at": "2026-12-24T16:13:17+00:00",
+          "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]"
         },
         {
-          "title": "Safe Automated Research",
-          "source": "arXiv AI",
-          "url": "https://arxiv.org/abs/2612.39815",
-          "published_at": "2026-12-26T05:00:00+00:00",
-          "summary": "arXiv:2612.39815v1 Announce Type: new Abstract: As AI systems approach human-level capabilities in reasoning and problem-solving, we face an unprecedented opportunity: the automation of alignment research. This thesis reframes the superalignment problem from controlling superintelligence to creating trustworthy automated research assistants who can work thousands of hours on alignment problems. The key insight is that solving this more immediate challenge enables us to multiply our research capa"
+          "title": "AI Agent Isn't Working for You",
+          "source": "Hacker News AI Discussions",
+          "url": "https://www.theatlantic.com/ideas/2026/12/ai-regulation-shoppers-consumer-protections/689935/",
+          "published_at": "2026-12-27T03:02:45+00:00",
+          "summary": "Article URL: https://www.theatlantic.com/ideas/2026/12/ai-regulation-shoppers-consumer-protections/689935/ Comments URL: https://news.ycombinator.com/item?id=51069756 Points: 2 # Comments: 0"
         }
       ]
     },
@@ -351,36 +321,36 @@
       "reading": "Các diễn biến chính trị và thương mại có thể ảnh hưởng đến vận tải, giá đầu vào hoặc quyết định đầu tư. Chưa thể suy ra tác động tới Việt Nam nếu chưa biết tuyến hàng, mặt hàng và mức độ phơi nhiễm.",
       "falsifier": "Bác bỏ nếu chưa có thay đổi chính sách/luồng hàng thực tế hoặc mặt hàng liên quan không gắn với Việt Nam.",
       "evidence_count": 4,
-      "source_count": 4,
+      "source_count": 2,
       "source_note": "Có nhiều nguồn trong batch",
       "evidence": [
         {
-          "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
-          "published_at": "2026-12-23T17:14:53+00:00",
-          "summary": "Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington’s ⁠tech restrictions China is reportedly considering new rare earth export restrictions, including a possible outright ban, in retaliation over US curbs on its access to advanced AI chips. China is also weighing whether to ​extend its controls to foreign-made chipmaking equipment containing Chinese rare earths, the report by Reuters news agency said, potentially giving it leverage over semicondu"
-        },
-        {
-          "title": "Pope Leo XIV prays for Gaza, Sudan, Ukraine in traditional Christmas blessing",
+          "title": "Kazakhstan's 1 GW Data Center Valley project moves forward amid energy and environmental concerns",
           "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/25/pope-leo-xiv-prays-for-gaza-sudan-ukraine-in-traditional-christmas-blessing",
-          "published_at": "2026-12-25T12:35:01+00:00",
-          "summary": "Speaking in front of a crowd of thousands, the pope said civilian victims in Ukraine were becoming \"ever more numerous\" and spoke of \"insufficient humanitarian aid\" in Gaza and the \"seemingly endless war\" in Sudan."
+          "url": "https://www.euronews.com/2026/12/27/kazakhstans-1-gw-data-center-valley-project-moves-forward-amid-energy-and-environmental-co",
+          "published_at": "2026-12-27T05:15:30+00:00",
+          "summary": "Kazakhstan plans to build Central Asia's largest data centre campus in Ekibastuz, the country's main coal-fired power generation hub. The project promises cheap electricity and billions in export revenue, but experts question its feasibility, energy costs and environmental impact."
         },
         {
-          "title": "Iran vows to destroy US AI infrastructure if war resumes",
-          "source": "Hacker News AI Discussions",
-          "url": "https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes",
-          "published_at": "2026-12-26T02:32:50+00:00",
-          "summary": "Article URL: https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes Comments URL: https://news.ycombinator.com/item?id=51056597 Points: 18 # Comments: 21"
+          "title": "War-torn Sudan launches polio vaccine drive in 12 states",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169070",
+          "published_at": "2026-12-24T12:00:00+00:00",
+          "summary": "Despite the ongoing war, Sudan’s health ministry wrapped up on Thursday the launch of a second round of a polio vaccination campaign across 12 states to reach around 6.6 million children under age five, with support from the World Health Organization (WHO), the UN Children’s Fund (UNICEF) and partners."
         },
         {
-          "title": "Những ngọn lửa tiếp tục đốt nóng Trung Đông năm 2027",
-          "source": "VnExpress Thế giới",
-          "url": "https://vnexpress.net/nhung-ngon-lua-tiep-tuc-dot-nong-trung-dong-nam-2027-5158703.html",
-          "published_at": "2026-12-26T02:46:22+00:00",
-          "summary": "Sau một năm chiến sự, Trung Đông bước vào 2027 với nhiều bất ổn an ninh và năng lượng, khi Mỹ có thể giảm hiện diện và cán cân khu vực thay đổi."
+          "title": "French candidate Teddy Riner holds first major rally in Guadeloupe amid poll struggles",
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/26/french-candidate-teddy-riner-holds-first-major-rally-in-guadeloupe-amid-poll-struggles",
+          "published_at": "2026-12-26T19:36:14+00:00",
+          "summary": "Polled at under 2% for the 2027 presidential election, the independent candidate holds his first rally in Guadeloupe. In November, he caused controversy by saying that Ukraine \"is not our war\"."
+        },
+        {
+          "title": "Making Christmas miracles possible in Ukraine’s frontline communities",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169063",
+          "published_at": "2026-12-24T12:00:00+00:00",
+          "summary": "In the Ukrainian village of Mala Shesternia, in the Kherson region, five children have written letters to Saint Nicholas. Alongside the toys they have long dreamed of, they have asked for something that no parent can give them – an end to the war, so that they no longer have to be afraid."
         }
       ]
     },
@@ -390,37 +360,30 @@
       "status": "Mẫu hình cần kiểm chứng",
       "reading": "Chỉ đáng nâng thành tín hiệu khi có văn bản hoặc số liệu gốc, phạm vi áp dụng và nhóm chịu tác động xác định được. Tin kinh doanh đơn lẻ chưa đủ để kết luận xu hướng kinh tế Việt Nam.",
       "falsifier": "Bác bỏ nếu không có văn bản/số liệu gốc hoặc nội dung không tạo thay đổi đáng kể với doanh nghiệp.",
-      "evidence_count": 4,
-      "source_count": 3,
-      "source_note": "Có nhiều nguồn trong batch",
+      "evidence_count": 3,
+      "source_count": 1,
+      "source_note": "Chỉ một nguồn xuất bản trong batch",
       "evidence": [
         {
-          "title": "Việt Nam hướng tới xây dựng cổng thông tin tiếp nhận sáng kiến của kiều bào",
-          "source": "VnExpress Thế giới",
-          "url": "https://vnexpress.net/viet-nam-huong-toi-xay-dung-cong-thong-tin-tiep-nhan-sang-kien-cua-kieu-bao-5160297.html",
-          "published_at": "2026-12-25T12:27:37+00:00",
-          "summary": "Bộ Ngoại giao cho biết sẽ hướng tới hình thành \"bản đồ trí tuệ Việt toàn cầu\", tạo điều kiện để kiều bào gửi sáng kiến và nhận được phản hồi từ giới chức, doanh nghiệp."
-        },
-        {
-          "title": "Petrovietnam ước thu hơn 1,61 triệu tỷ đồng năm 2026",
+          "title": "Những tỷ phú AI thắng lớn và thua đậm năm 2026",
           "source": "VnExpress Kinh doanh",
-          "url": "https://vnexpress.net/petrovietnam-uoc-thu-hon-1-61-trieu-ty-dong-nam-2026-5159652.html",
-          "published_at": "2026-12-25T12:00:00+00:00",
-          "summary": "Sản lượng dầu khí, điện, xăng dầu tăng cùng việc mở rộng thị trường và phát triển sản phẩm mới giúp Petrovietnam ước tăng 51% doanh thu hợp nhất năm 2026."
+          "url": "https://vnexpress.net/nhung-ty-phu-ai-thang-lon-va-thua-dam-nam-2026-5160594.html",
+          "published_at": "2026-12-26T22:00:00+00:00",
+          "summary": "Cùng đầu tư AI, Elon Musk, Jeff Bezos, Michael Dell có thêm hơn 520 tỷ USD, còn Larry Ellison mất một phần ba tài sản năm nay."
         },
         {
-          "title": "Gần 200.000 trường hợp được gỡ tạm hoãn xuất cảnh",
+          "title": "Hơn 140 cổ phiếu có tỷ suất cổ tức cao hơn lãi tiết kiệm",
           "source": "VnExpress Kinh doanh",
-          "url": "https://vnexpress.net/gan-200-000-truong-hop-duoc-go-tam-hoan-xuat-canh-5160427.html",
-          "published_at": "2026-12-26T04:15:16+00:00",
-          "summary": "Cục Thuế cho biết gần 200.000 trường hợp đã được gỡ tạm hoãn xuất cảnh theo chính sách đặc thù, dự kiến tiếp tục xử lý gần 100.000 trường hợp."
+          "url": "https://vnexpress.net/hon-140-co-phieu-co-ty-suat-co-tuc-cao-hon-lai-tiet-kiem-5160473.html",
+          "published_at": "2026-12-26T23:00:00+00:00",
+          "summary": "Hơn 140 cổ phiếu trả cổ tức cao hơn lãi suất tiết kiệm 12 tháng, nhưng chỉ 47 mã vừa rẻ vừa tăng trưởng."
         },
         {
-          "title": "Vỡ bờ bao Thanh Đa, nước tràn vào khu dân cư TP HCM",
-          "source": "VnExpress Thời sự",
-          "url": "https://vnexpress.net/vo-bo-bao-thanh-da-nuoc-tran-vao-khu-dan-cu-tp-hcm-5160398.html",
-          "published_at": "2026-12-26T01:34:54+00:00",
-          "summary": "Triều cường dâng cao, nước tràn qua bờ bao ở bán đảo Thanh Đa, phường Bình Quới, khiến nhiều nhà dân, trụ sở doanh nghiệp ngập sâu, sáng 26/12."
+          "title": "Kim cương nhân tạo Trung Quốc bóp nghẹt thị trường toàn cầu",
+          "source": "VnExpress Kinh doanh",
+          "url": "https://vnexpress.net/kim-cuong-nhan-tao-trung-quoc-bop-nghet-thi-truong-toan-cau-5160593.html",
+          "published_at": "2026-12-26T17:30:00+00:00",
+          "summary": "Các công ty Trung Quốc ồ ạt sản xuất kim cương nhân tạo giá rẻ, làm lung lay ngành hàng xa xỉ vốn dựa vào sự khan hiếm."
         }
       ]
     }
@@ -429,9 +392,9 @@
     {
       "category": "ai",
       "domain": "AI & công nghệ",
-      "items": 40,
-      "usable": 40,
-      "sources": 6
+      "items": 30,
+      "usable": 30,
+      "sources": 5
     },
     {
       "category": "world",
@@ -443,36 +406,36 @@
     {
       "category": "vietnam",
       "domain": "Việt Nam",
-      "items": 25,
-      "usable": 25,
-      "sources": 3
+      "items": 14,
+      "usable": 14,
+      "sources": 2
     },
     {
       "category": "water",
       "domain": "Nước & năng lượng",
+      "items": 0,
+      "usable": 0,
+      "sources": 0
+    },
+    {
+      "category": "football",
+      "domain": "Arsenal & Premier League",
+      "items": 31,
+      "usable": 31,
+      "sources": 4
+    },
+    {
+      "category": "books",
+      "domain": "Sách",
       "items": 1,
       "usable": 1,
       "sources": 1
     },
     {
-      "category": "football",
-      "domain": "Arsenal & Premier League",
-      "items": 11,
-      "usable": 11,
-      "sources": 3
-    },
-    {
-      "category": "books",
-      "domain": "Sách",
-      "items": 2,
-      "usable": 2,
-      "sources": 2
-    },
-    {
       "category": "creator",
       "domain": "Sáng tạo nội dung",
-      "items": 4,
-      "usable": 4,
+      "items": 6,
+      "usable": 6,
       "sources": 3
     },
     {
@@ -485,79 +448,39 @@
   ],
   "links": [
     {
-      "a": "Mainland Australia experiences rare Christmas snow in midst of summer",
-      "b": "MateriAl: A virtual characterization engineer for short fiber-reinforced composites",
+      "a": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
+      "b": "Is the injury time out law flawed?",
       "terms": [
-        "across",
-        "increasingly",
-        "much",
-        "while"
+        "been",
+        "down"
       ],
       "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
     },
     {
-      "a": "Mainland Australia experiences rare Christmas snow in midst of summer",
-      "b": "Inference-Time Attention Manipulation",
+      "a": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
+      "b": "OpenAI resumes testing model that wrote poetry and held a wedding",
       "terms": [
-        "across",
-        "further",
-        "while"
+        "even",
+        "under"
       ],
       "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
     },
     {
-      "a": "Mainland Australia experiences rare Christmas snow in midst of summer",
-      "b": "Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait",
+      "a": "Bunnings warns all online customers they may have been affected in cyber-attack",
+      "b": "Ask HN: Are patent trolls benefiting from the new AI era?",
       "terms": [
-        "continue",
-        "last",
-        "turns"
+        "code",
+        "news",
+        "potential"
       ],
       "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
     },
     {
-      "a": "Mainland Australia experiences rare Christmas snow in midst of summer",
-      "b": "t3os is live! Merry Christmas nerds 🎅 This project has been a chaotic experiment in \"what would it look like if your agents 'just worked', with an OS built for them?\" The result is a pile of slop built on top of Ubuntu. My agents love it. Building this hurt me in a weird - X",
+      "a": "Bunnings warns all online customers they may have been affected in cyber-attack",
+      "b": "Is the injury time out law flawed?",
       "terms": [
-        "christmas",
-        "just",
-        "would"
-      ],
-      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
-    },
-    {
-      "a": "Mainland Australia experiences rare Christmas snow in midst of summer",
-      "b": "Merry Christmas! I don’t have anything planned, but since that 20 image update came, here’s all my Fusion February pieces all in one, just for you! #Ben10 #Fusion #Fanart - X",
-      "terms": [
-        "christmas",
-        "just"
-      ],
-      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
-    },
-    {
-      "a": "MateriAl: A virtual characterization engineer for short fiber-reinforced composites",
-      "b": "Thomas Nagel",
-      "terms": [
-        "best",
-        "most"
-      ],
-      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
-    },
-    {
-      "a": "MateriAl: A virtual characterization engineer for short fiber-reinforced composites",
-      "b": "66 goals in 10 games - the most remarkable day in English football history?",
-      "terms": [
-        "most",
-        "results"
-      ],
-      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
-    },
-    {
-      "a": "Inference-Time Attention Manipulation",
-      "b": "Ask HN: Non-AI YouTube creators focused on engineering, science, history, etc.",
-      "terms": [
-        "these",
-        "time"
+        "been",
+        "down"
       ],
       "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
     }
@@ -565,6 +488,11 @@
   "domain_notes": [
     {
       "domain": "Nước & năng lượng",
+      "status": "Thiếu dữ liệu",
+      "note": "Chỉ 0 mục có tóm tắt dùng được; không tạo kết luận mạnh."
+    },
+    {
+      "domain": "Sách",
       "status": "Thiếu dữ liệu",
       "note": "Chỉ 1 mục có tóm tắt dùng được; không tạo kết luận mạnh."
     },

@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T06:33:18.911642+00:00",
-  "input_generated_at": "2026-12-28T06:33:18.871688+00:00",
+  "generated_at": "2026-12-29T07:07:32.699417+00:00",
+  "input_generated_at": "2026-12-29T07:07:32.638700+00:00",
   "method": "Quy tắc miễn phí: loại trùng URL/tiêu đề, ưu tiên mục có tóm tắt và link nguồn. Không dùng LLM; diễn giải chỉ là khung kiểm chứng, không phải phân tích chuyên gia.",
   "items_in": 150,
-  "items_after_dedup": 146,
+  "items_after_dedup": 150,
   "signals": [
     {
-      "domain": "Thế giới",
-      "category": "world",
-      "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
-      "summary": "Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administration On a recent Tuesday morning, Sgt Sunday flagged down a private car on the border of the Nigerian states of Rivers and Bayelsa. The police officer was seeking a free ride from the security checkpoint to a nearby market to charge several rechargeable torches he and his colleagues use for duty. It was only three days to Christmas and Sunday, who asked that only his first name be used, was worried about providing for his family amid a cost of living crisis in Africa’s third-largest economy. “Look at the price of fuel and look at my salary,” he said. “Today is 22 December and we have not been paid salary, even though Christmas is near.” Continue reading...",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
-      "published_at": "2026-12-27T11:27:19+00:00",
+      "domain": "AI & công nghệ",
+      "category": "ai",
+      "title": "Show HN: Japan AI List, an Automatic Tracker and Directory of Japan's AI Market",
+      "summary": "Ive been working in the AI/Tech space in Tokyo for more than 10 years. I felt that there is a big difference in the quality and depth of information about local companies/products in Japanese media versus what ends up in english news and trackers like Crunchbase etc, especially about smaller and less-known companies working in certain niches. This may somewhat contribute to Japanese local tech being less competitive versus global offerings in some areas. The information itself is easily available and well organized on PR Sites, News and company pages themselves, so I built a weekly pipeline that tracks these sources, passes information to an LLM , extracts updated fields/values, compares it with the existing data by checking multiple sources and updates what is new. The pipeline also adds new companies and products to the list, and automatically checks and updates stale entries. Since the data is mostly machine-extracted, the model is required to store and cite it's sources so each value, this helps to reduce hallucinations, but still some wrong information goes though. What helps the most is keeping the original sources high quality, and the companies own pages as well as Press Re",
+      "source": "Hacker News AI Discussions",
+      "url": "https://www.japanailist.com/",
+      "published_at": "2026-12-29T06:22:03+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -22,13 +22,13 @@
       "score": 37
     },
     {
-      "domain": "Arsenal & Premier League",
-      "category": "football",
-      "title": "Crystal Palace vs Arsenal LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream - Sky Sports",
-      "summary": "Crystal Palace vs Arsenal LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream Sky Sports Crystal Palace vs Arsenal LIVE: Latest score and updates from Premier League London Evening Standard Arsenal look anything but champions in stodgy draw with Crystal Palace The Telegraph Premier League highlights: Crystal Palace 1-1 Arsenal BBC Dowman may prove answer to Arteta’s problems but Carragher’s canteen warning rings true | Ed Aarons The Guardian Preview: Crystal Palace v Arsenal Arsenal.com Crystal Palace vs Arsenal live updates and analysis from Selhurst Park Football London Arsenal without four players for Crystal Palace clash with Gunners squad confirmed The Mirror Crystal Palace 1 Arsenal 1: Gunners just 4 points clear despite getting controversial goal as defensive woes continue The Sun",
-      "source": "Google News Arsenal",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNdjBPTnhMSW8tTjRsTDdyWTJWNkI3LUlTcVBDYWdJUVBlRjFoSi1wQ2FHTTdXaU84bWxGcV9vc2ExRlVpTlc5MVJZUm9aNklpN0h2dlk3UWdWUXRBSlo2aUZTbWxqT0g0RTBEWUdVY3BWUXRHZllhSllhRG9fOWRBNHQ2VUFnSk5VLTdzVEc2bFRuTzBzRDA1Wm1nTVlaNWdrVFBDSTRQWllFb183cWc5anpJemt3VUZ5Q1hzVmRYZGJEdTJiQmVvMFQ4WTZnMm5TQm5udlotX2xwY0pLMVVMeEtCNmZxVlIyaW1MVFRWVDRFUUxXYzNsbg?oc=5",
-      "published_at": "2026-12-27T21:51:17+00:00",
+      "domain": "AI & công nghệ",
+      "category": "ai",
+      "title": "Show HN: Distributed AI Inference",
+      "summary": "I've been working on this since earlier this year (2026) starting from the OpenClaw days when we weren't sure if Claude would continue allowing us to use our subscriptions. From then, I was already worried about centralized inference providers deciding whether you could buy their tokens or not so I started working on teale.com I've since acquired 6+ 512gb ram mac studios amongst many other lesser ram mac machines and added 200+ company machines to a Private Inference Network (PIN) where teale powers our company's token use with our own machines that are underutilized or \"sleeping\" (the humans are asleep but other humans are working due to time zone differences) the bet is that open models will get better and better and yet also smaller and smaller (or require less hardware resources to fit on less and less powerful devices) while token demand will continue growing exponentially as more and more of the world adopts ai for all digital work. eventually intelligence will plateau and the cost for serving that intelligence will get close to the cost of electricity+data+device (device likely having no attributed cost as people's multi-use devices like smartphones and laptops can also serv",
+      "source": "Hacker News AI Discussions",
+      "url": "https://teale.com/",
+      "published_at": "2026-12-29T04:39:17+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -39,11 +39,41 @@
     {
       "domain": "Thế giới",
       "category": "world",
-      "title": "‘Controlled chaos’: the South African spinners looking to take motorsport to new heights",
-      "summary": "Spinning has evolved from gangland pursuit to family-friendly official motorsport and international attention Tyres screeched as souped-up cars careened around the gravel arena, sending up clouds of smoke that covered spectators in a coat of fine black dust. At one point, driver and passenger jumped out of a moving vehicle, hyping up the crowd as the car pivoted around them, before diving back into the open doors. Spinning is a uniquely South African form of drifting that has evolved from a gangland pursuit into a wildly popular, family-friendly official motorsport. As it starts to attract top sponsors and international attention, its stars want to take the sport to even bigger heights. Continue reading...",
+      "title": "Tuesday briefing: What happened in Cuba, and what comes next?",
+      "summary": "In today’s newsletter: After US air strikes on Cuba’s capital, international leaders are calling for restraint, while President Trump side steps questions about the lawfulness of the attack Good morning. Across the world, thousands of people have been out on the streets to protest against, once more, the military actions of the United States. Holding “Hands off Cuba” signs, or in some cases, burning American flags, demonstrators from Berlin to Bogotá have rallied to condemn airstrikes on Havana, where US fighter jets dropped 32 bombs in the early hours of Monday. President Donald Trump described the US attack on Cuba, the most significant since the failed Bay of Pigs invasion of 1961, as a “flawless performance”, and later warned “as we did with Iran … we may go all the way”. He also advised French president Emmanuel Macron – just one of a host of world leaders to suggest the strikes may violate international law – to instead “focus on the French Revolution which seems to be taking place as we speak”. US | Donald Trump has warned the US “ may go all the way ” after Monday’s airstrikes on Cuba, signalling a possible push to topple the island’s communist government despite furious gl",
       "source": "The Guardian World",
-      "url": "https://www.theguardian.com/world/2026/dec/28/south-africa-spinning-motorsport",
-      "published_at": "2026-12-28T05:00:10+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/29/tuesday-briefing-what-happened-in-cuba-and-what-comes-next",
+      "published_at": "2026-12-29T06:40:41+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 37
+    },
+    {
+      "domain": "Thế giới",
+      "category": "world",
+      "title": "‘Take shelter now’: out-of-control bushfires rage in Victoria and SA as temperatures soar",
+      "summary": "BoM issues severe weather warnings in both states as Melbourne waits for intense heat to ease later on Tuesday Follow our Australia politics live blog for latest updates Out-of-control bushfires are burning in Victoria and South Australia as temperatures climb above 40C, with damaging winds over 100km/h, while the two states battle catastrophic fire conditions. Victorian authorities have warned people in Grassmere and Winslow, Drumborg and West Sinclair, Cressy to “take shelter now” due to out-of-control bushfires, while those in Kiata east, Gerang Gerang and Kiata have been warned to “leave immediately”. In SA, the Country Fire Service advised people in the Riverland town of Swan Reach to seek shelter due to an uncontrolled grass fire in the area. Continue reading...",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions",
+      "published_at": "2026-12-29T04:09:26+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 37
+    },
+    {
+      "domain": "Thế giới",
+      "category": "world",
+      "title": "US ‘may go all the way’, says Trump as world leaders condemn strikes on Cuba",
+      "summary": "President refuses to rule out further action, signalling possible push to topple island’s government US attacks Cuba – live updates Why has the US attacked Cuba? Donald Trump has warned the US “may go all the way” after Monday’s airstrikes on Cuba , signalling a possible push to topple the island’s communist government despite furious global criticism of the US president’s latest unilateral military action. Although Trump had claimed that the “precision strike” , launched in the early hours of Monday morning, had been intended to eliminate what he said was Cuba’s “significant” offensive drone and missile programme, he refused to rule out further action should diplomatic solutions fail. Continue reading...",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
+      "published_at": "2026-12-29T00:42:34+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -52,43 +82,13 @@
       "score": 35
     },
     {
-      "domain": "Thế giới",
-      "category": "world",
-      "title": "ABC Victorian election night coverage didn’t breach standards, but not covering Greens leader a ‘shortcoming’",
-      "summary": "Ombudsman received 295 complaints but found ‘attention given to One Nation reflected significance and newsworthiness of its result’ Get our breaking news email , free app or daily news podcast The ABC’s Victorian election night coverage was not biased against the Greens or the Labor party, but the national broadcaster’s watchdog has found it should have shown the speech of the now-opposition leader, Ellen Sandell. The ABC ombudsman’s report on the election night coverage was released last week after it initially received 88 complaints about the 28 November broadcast. Following media reports, the ombudsman received another 207 complaints. Continue reading...",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/media/2026/dec/28/abc-ombudsman-findings-victorian-election-coverage",
-      "published_at": "2026-12-28T03:20:17+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 34
-    },
-    {
       "domain": "AI & công nghệ",
       "category": "ai",
-      "title": "Ask HN: Google AI CLI/API users, what are you doing to reduce the blast radius?",
-      "summary": "I am interested in trying out Google's AI offerings for development purposes, but I've seen too many instances of peoples' Google accounts being frozen or nuked for running afoul of the terms of service, and with companies adding more restrictions to models, I feel like inadvertently violating policies is only going to become easier. What are people doing to reduce the blast radius for this type of issue? Are you using separate accounts, and if so, has anyone seen this work as an effective method in practice, meaning your AI-specific account was banned while your main was left in-tact. Comments URL: https://news.ycombinator.com/item?id=51081334 Points: 3 # Comments: 1",
-      "source": "Hacker News AI Discussions",
-      "url": "https://news.ycombinator.com/item?id=51081334",
-      "published_at": "2026-12-28T03:30:28+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 34
-    },
-    {
-      "domain": "AI & công nghệ",
-      "category": "ai",
-      "title": "Microsoft CEO admits he's not convinced AI is improving people's lives",
-      "summary": "Article URL: https://www.windowscentral.com/microsoft/microsoft-ceo-admits-hes-not-convinced-ai-is-improving-peoples-lives-i-sometimes-catch-myself-wondering-whether-any-of-this-will-actually-leave-people-better-off Comments URL: https://news.ycombinator.com/item?id=51081490 Points: 32 # Comments: 3",
-      "source": "Hacker News AI Discussions",
-      "url": "https://www.windowscentral.com/microsoft/microsoft-ceo-admits-hes-not-convinced-ai-is-improving-peoples-lives-i-sometimes-catch-myself-wondering-whether-any-of-this-will-actually-leave-people-better-off",
-      "published_at": "2026-12-28T03:46:30+00:00",
+      "title": "What’s next in space for 2027",
+      "summary": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated satellite in lieu of the simple, beachball-size Sputnik, which survived in Earth’s orbit for only…",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+      "published_at": "2026-12-28T10:00:00+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -99,11 +99,26 @@
     {
       "domain": "Sáng tạo nội dung",
       "category": "creator",
-      "title": "THREAD: I've always said the NBA should add a fourth two-way spot, and it should be for veterans only.Keep the three you have now for young guys. The fourth goes to a vet who just needs an opportunity. This would be useful now with the rampant amount of - X",
-      "summary": "THREAD: I've always said the NBA should add a fourth two-way spot, and it should be for veterans only.Keep the three you have now for young guys. The fourth goes to a vet who just needs an opportunity. This would be useful now with the rampant amount of X",
+      "title": "It took me years to realize this but not every trend is meant for us yall, like I love me straight ngl but with layers or something bc it makes my head look even bigger and my features bigger versus curly hair matches my features more idk this isn’t a one size fits all - TikTok",
+      "summary": "It took me years to realize this but not every trend is meant for us yall, like I love me straight ngl but with layers or something bc it makes my head look even bigger and my features bigger versus curly hair matches my features more idk this isn’t a one size fits all TikTok",
+      "source": "Google News TikTok & Short-form Video",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1lZExLSjV4VDBkNHAyaU9mRURZdVhmNFh5bUpmYUZEY1NHb29rb3ZDMW1vWmQ5VlBJMHlUOTgxQXhSQjdjNW5TVlI5R0V5c0ZVbFN1UldUQ2pPX1NnYjVPaWlJRUF2ZWVvRHVKejJqclBIRmhMMnc?oc=5",
+      "published_at": "2026-12-28T20:26:00+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 21
+    },
+    {
+      "domain": "Sáng tạo nội dung",
+      "category": "creator",
+      "title": "【NIKKE Bunny-Themed Creator Contest Results】 The winners of the NIKKE Bunny-Themed Creator Contest have been announced 📣 Thank you to all Commanders for your amazing submissions! Come check out the winning entries from our talented creators - X",
+      "summary": "【NIKKE Bunny-Themed Creator Contest Results】 The winners of the NIKKE Bunny-Themed Creator Contest have been announced 📣 Thank you to all Commanders for your amazing submissions! Come check out the winning entries from our talented creators X",
       "source": "Google News X Threads & Creator Discussions",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0YkhCRG1TU2oycURaYWM2VVNEZWxFTXlXQmFSNjdQcmZZOHhtZlppM2FJR2F5UG1zZEl5bGxZN25xZEpBS25fNVJ0N2JfdDZMcFNrU0pyM2otYklCbHY4?oc=5",
-      "published_at": "2026-12-27T19:30:31+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5MRnVMU1VvMVJLZFZWelc1Y3JTSUdURXZobXlmZ2VlM2RsUlZ5QTRYMEJwY3BpTEh1Nk05djZnOTlrWjd2N3ljenFMWFFWYm93ekpUMi14ME1YZDJGMmc?oc=5",
+      "published_at": "2026-12-29T06:03:51+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -114,92 +129,32 @@
     {
       "domain": "Sáng tạo nội dung",
       "category": "creator",
-      "title": "NFL PROPS THREAD 🏈 6 player prop trends before Sunday's two late afternoon games: 1. Christian McCaffrey McCaffrey has recorded fewer than 43.5 receiving yards in 4 of his last 5 appearances. Dimers projection: 41.6 receiving yards (4.2 receptions) 2. F - X",
-      "summary": "NFL PROPS THREAD 🏈 6 player prop trends before Sunday's two late afternoon games: 1. Christian McCaffrey McCaffrey has recorded fewer than 43.5 receiving yards in 4 of his last 5 appearances. Dimers projection: 41.6 receiving yards (4.2 receptions) 2. F X",
+      "title": "Sony has taken down an AI-generated “Demon Slayer” fan film over copyright infringement: • The 103-minute film adapted the manga’s final arc, “Sunrise Countdown,” which has yet to receive an official film adaptation • Its creator spent five days and roughly $ - X",
+      "summary": "Sony has taken down an AI-generated “Demon Slayer” fan film over copyright infringement: • The 103-minute film adapted the manga’s final arc, “Sunrise Countdown,” which has yet to receive an official film adaptation • Its creator spent five days and roughly $ X",
       "source": "Google News X Threads & Creator Discussions",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1vOVBaVEFQcl9UamJrSTdldU9ZdjZnWDM3dzVCSVFrZ3BlY3BmeE82MDI3S19mWEd5aXJ2ZkExNC1qOEVwcjA2UkdKZzYwV05jNUZqa3dwSnpBQUhXaFBJ?oc=5",
-      "published_at": "2026-12-27T18:49:25+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LZnZKRGlfOEgtWUVmaTBkRFlCSndVaVRtQ1NyaFJFSzVvdldtNnR6c0E3azNEWFlPSnFuUEx5dHBSbmZsSGZEdl9oMkN6bGM1bENwZWlISWFsZk5Z?oc=5",
+      "published_at": "2026-12-28T19:57:05+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
       "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
       "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
       "score": 20
-    },
-    {
-      "domain": "AI & công nghệ",
-      "category": "ai",
-      "title": "Trump will not sign China AI chip bill but will let it become law",
-      "summary": "Article URL: https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/ Comments URL: https://news.ycombinator.com/item?id=51081884 Points: 4 # Comments: 1",
-      "source": "Hacker News AI Discussions",
-      "url": "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/",
-      "published_at": "2026-12-28T04:31:51+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 19
-    },
-    {
-      "domain": "Sáng tạo nội dung",
-      "category": "creator",
-      "title": "\"XO, Kitty\" creator Jenny Han is speaking out after the show's cancellation. \"Thank you so much to all the fans who have been with us on Kitty's journey,\" Jenny wrote. Read the full story: https://t.co/6Au49h0sS7 - X",
-      "summary": "\"XO, Kitty\" creator Jenny Han is speaking out after the show's cancellation. \"Thank you so much to all the fans who have been with us on Kitty's journey,\" Jenny wrote. Read the full story: https://t.co/6Au49h0sS7 X",
-      "source": "Google News X Threads & Creator Discussions",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5LSFFZcG5DSnd1RGo2RW50UzlBT196VUd6ZlFJUjVQZmN4T3ZpNG5UdDhsSzFUUGNsQjVRVWFMY09nYVlMQmQyb1gyYk5yNFhOeVVwSFlXYThxc2dXVEE?oc=5",
-      "published_at": "2026-12-27T19:00:09+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 19
-    },
-    {
-      "domain": "Arsenal & Premier League",
-      "category": "football",
-      "title": "Inter weigh up Donnarumma move - Monday's gossip",
-      "summary": "Manchester City goalkeeper Gianluigi Donnarumma a target for Inter Milan, Arsenal revive interest in Juventus winger Kenan Yildiz, Liverpool cool enthusiasm for Milan centre-back Koni de Winter, plus more.",
-      "source": "BBC Sport Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c65yyd0nne8no?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-27T20:48:13+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 18
     },
     {
       "domain": "Việt Nam",
       "category": "vietnam",
-      "title": "Bệnh viện Việt Nam đầu tiên nối vòi trứng bằng robot Da Vinci Xi",
-      "summary": "Bệnh nhân đến từ Đài Loan, Trung Quốc đã triệt sản 10 năm, được vi phẫu nối vòi trứng bằng \"siêu robot\" Da Vinci Xi tại Bệnh viện Tâm Anh TP HCM, mở ra cơ hội mang thai tự nhiên.",
-      "source": "VnExpress Khoa học công nghệ",
-      "url": "https://vnexpress.net/benh-vien-viet-nam-dau-tien-noi-voi-trung-bang-robot-da-vinci-xi-5160351.html",
-      "published_at": "2026-12-28T01:00:00+00:00",
+      "title": "18 tuyến metro TP HCM sẽ đi qua những đâu?",
+      "summary": "Từ tuyến metro số 1 Bến Thành - Suối Tiên, quy hoạch tổng thể tầm nhìn 100 năm đặt mục tiêu 18 tuyến dài khoảng 960 km vào năm 2050 - gấp gần 50 lần hiện nay, mở rộng dần từ trung tâm ra Bình Dương cũ, Cần Giờ, Vũng Tàu.",
+      "source": "VnExpress Thời sự",
+      "url": "https://vnexpress.net/18-tuyen-metro-tp-hcm-se-di-qua-nhung-dau-5159655.html",
+      "published_at": "2026-12-28T22:00:00+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
       "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
       "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 18
-    },
-    {
-      "domain": "Sách",
-      "category": "books",
-      "title": "Một năm nhiều thay đổi về chính sách khoa học công nghệ",
-      "summary": "Nhiều luật mới bắt đầu có hiệu lực, cơ chế tài trợ nghiên cứu được mở rộng, nguồn lực tập trung vào công nghệ chiến lược... tạo nên bước chuyển trong cách Việt Nam phát triển khoa học công nghệ năm 2026.",
-      "source": "VnExpress Khoa học công nghệ",
-      "url": "https://vnexpress.net/mot-nam-nhieu-thay-doi-ve-chinh-sach-khoa-hoc-cong-nghe-5159008.html",
-      "published_at": "2026-12-28T01:30:00+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 18
+      "score": 19
     },
     {
       "domain": "Sách",
@@ -217,13 +172,28 @@
       "score": 18
     },
     {
+      "domain": "Việt Nam",
+      "category": "vietnam",
+      "title": "Ngành hàng không Việt Nam chuyển đổi sang nhiên liệu xanh ra sao?",
+      "summary": "Rào cản trong phát triển nhiên liệu hàng không bền vững và giải pháp thúc đẩy chuyển đổi xanh ngành hàng không Việt Nam sẽ được thảo luận tại tọa đàm \"Net Zero ngành hàng không\" trên VnExpress.",
+      "source": "VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/nganh-hang-khong-viet-nam-chuyen-doi-sang-nhien-lieu-xanh-ra-sao-5160330.html",
+      "published_at": "2026-12-29T03:00:00+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 18
+    },
+    {
       "domain": "Arsenal & Premier League",
       "category": "football",
-      "title": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
-      "summary": "Crystal Palace boss Thomas Frank praises his side's performance against Arsenal, but feels the Premier League leaders' goal should have been ruled out for handball.",
+      "title": "Liverpool & Chelsea eye Carreras - Tuesday's gossip",
+      "summary": "Chelsea and Liverpool eye Real Madrid left-back Alvaro Carreras, Manchester United winger Amad Diallo is attracting attention from AC Milan and Atletico Madrid, plus more.",
       "source": "BBC Sport Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-27T23:01:46+00:00",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmq88kj9pgk3o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-28T20:08:37+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -232,13 +202,28 @@
       "score": 17
     },
     {
-      "domain": "Việt Nam",
-      "category": "vietnam",
-      "title": "Ném bóng pickleball lên tàu để đánh giá camera giám sát",
-      "summary": "Người phụ nữ liên tục ném bóng pickleball lên đoàn tàu SE3 đang chạy nhằm thử nghiệm hệ thống camera lắp hai bên thành, phát hiện hành vi ném đất đá lên tàu.",
+      "domain": "Arsenal & Premier League",
+      "category": "football",
+      "title": "Everton owners at heart of crisis - but Moyes must also take blame",
+      "summary": "Everton's absent owners are at the heart of the club's latest crisis - but manager David Moyes cannot escape responsibility, says chief football writer Phil McNulty.",
+      "source": "BBC Sport Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-28T19:25:37+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 17
+    },
+    {
+      "domain": "Sách",
+      "category": "books",
+      "title": "Người trẻ cần chính sách gì để sớm có nhà?",
+      "summary": "Thay vì chỉ hỗ trợ vay vốn mua nhà, các chuyên gia cho rằng cần tạo nhiều con đường an cư cho người trẻ, từ thuê dài hạn, tích lũy có hỗ trợ đến thuê mua và sở hữu.",
       "source": "VnExpress Thời sự",
-      "url": "https://vnexpress.net/nem-bong-pickleball-len-tau-de-danh-gia-camera-giam-sat-5160881.html",
-      "published_at": "2026-12-28T03:43:34+00:00",
+      "url": "https://vnexpress.net/nguoi-tre-can-chinh-sach-gi-de-som-co-nha-5159217.html",
+      "published_at": "2026-12-28T20:00:00+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -249,17 +234,47 @@
     {
       "domain": "Việt Nam",
       "category": "vietnam",
-      "title": "Sun PhuQuoc Airways khai thác đường bay thẳng Phú Quốc - Astana",
-      "summary": "Đường bay Phú Quốc - Astana (Kazakhstan) được Sun PhuQuoc Airways (SPA) khai thác ba chuyến mỗi tuần bằng tàu bay thân rộng Airbus A330-200, bắt đầu từ 26/12.",
+      "title": "Người dân có thể đóng tiền điện, nước, bảo hiểm qua VNeID",
+      "summary": "Người có tài khoản định danh điện tử mức độ 2 có thể tra cứu, thanh toán hóa đơn điện, nước, cước viễn thông, đóng bảo hiểm xã hội tự nguyện bằng mã QR qua ứng dụng ngân hàng.",
       "source": "VnExpress Kinh doanh",
-      "url": "https://vnexpress.net/sun-phuquoc-airways-khai-thac-duong-bay-thang-phu-quoc-astana-5159648.html",
-      "published_at": "2026-12-28T03:15:00+00:00",
+      "url": "https://vnexpress.net/nguoi-dan-co-the-dong-tien-dien-nuoc-bao-hiem-qua-vneid-5161195.html",
+      "published_at": "2026-12-29T01:00:00+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
       "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
       "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
       "score": 17
+    },
+    {
+      "domain": "Arsenal & Premier League",
+      "category": "football",
+      "title": "Premier League predictions & Jones Knows' best bets: Manchester United vs Sunderland, Aston Villa vs Liverpool and more! - Sky Sports",
+      "summary": "Premier League predictions & Jones Knows' best bets: Manchester United vs Sunderland, Aston Villa vs Liverpool and more! Sky Sports",
+      "source": "Google News Premier League",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPdlV6Tmt2a2I1MDJLMWJIU1lnN09OdndtNlF6NWhVTEw2eUlkcGhHQkIzZnNEcUQ5V3gyVEtYcV9SUUdhWDhPalpGa21GY1VSa0FfdENYOXdZREp1bTNjUmVoRXZMX1lQV2RZdG5hZFBqUnluQlhNeUs5b1FGOUpzQVBXQmZKdDlJWHZnLWF6Zm4yMWdJdW1YUzhiTjdtMl9oU3NYMU9DajJMWFlMajFSWThDYUpnZjNuU25pbVZ1R0hXRjdvUVZpUGRjY0xOUDZjcml6TmZMYXZ4QXBXOUowZjMxZXFuUEpVX1FKOE4zRU1XQlJCblAyTnpCaw?oc=5",
+      "published_at": "2026-12-28T21:56:09+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 16
+    },
+    {
+      "domain": "Sách",
+      "category": "books",
+      "title": "Hãng chip nhớ CXMT thoát 'danh sách đen' của Lầu Năm Góc",
+      "summary": "Mỹ loại nhà sản xuất chip nhớ CXMT khỏi danh sách đen của Lầu Năm Góc, vốn gồm những công ty bị cáo buộc hỗ trợ quân đội Trung Quốc.",
+      "source": "VnExpress Khoa học công nghệ",
+      "url": "https://vnexpress.net/hang-chip-nho-cxmt-thoat-danh-sach-den-cua-lau-nam-goc-5161358.html",
+      "published_at": "2026-12-29T04:38:49+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 16
     },
     {
       "domain": "Nước & năng lượng",
@@ -274,22 +289,7 @@
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
       "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
       "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 16
-    },
-    {
-      "domain": "Nước & năng lượng",
-      "category": "water",
-      "title": "iSpring Debuts Three Water Systems Spanning Household Filtration and Specialized Applications - StreetInsider",
-      "summary": "iSpring Debuts Three Water Systems Spanning Household Filtration and Specialized Applications StreetInsider",
-      "source": "Google News Water Technology",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSVdPZlBPNnNjZy1Xc3dUYW9DY1JPa3ZYREZobm5lR2x6cVJmV0E2TFNJX1hwd3RZeXlzN3ZjNVdNQkFPU1RJaElDZFRNdi1MN0l3QVU0cTQtbnlyMjdGSXd0SFJWdjFiYnZHalZsLTlHeTRLVlZiV1ZvSGpwU3hBM1UyMHY0d2xYWHpDaWU1SlVnRmxZVWx3VGFMN1hCcVdjZ292akFpWGdBMlFkRHFGLU5tTkFESTFVbHFLdjhhSU9mVHpZbng2cFUwTDlzY25NbnpObTQteDB3Qkp4dXBvSmpyMlBKQQ?oc=5",
-      "published_at": "2026-12-28T01:39:42+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 15
+      "score": 13
     }
   ],
   "themes": [
@@ -304,32 +304,32 @@
       "source_note": "Có nhiều nguồn trong batch",
       "evidence": [
         {
-          "title": "BurnGuard – a local circuit breaker for runaway AI coding agent spend",
+          "title": "Show HN: Japan AI List, an Automatic Tracker and Directory of Japan's AI Market",
           "source": "Hacker News AI Discussions",
-          "url": "https://burnguard.app.workbuddy.host/?sharecode=CNLQQWJQRL",
-          "published_at": "2026-12-28T01:10:04+00:00",
-          "summary": "Article URL: https://burnguard.app.workbuddy.host/?sharecode=CNLQQWJQRL Comments URL: https://news.ycombinator.com/item?id=51080138 Points: 3 # Comments: 0"
+          "url": "https://www.japanailist.com/",
+          "published_at": "2026-12-29T06:22:03+00:00",
+          "summary": "Ive been working in the AI/Tech space in Tokyo for more than 10 years. I felt that there is a big difference in the quality and depth of information about local companies/products in Japanese media versus what ends up in english news and trackers like Crunchbase etc, especially about smaller and less-known companies working in certain niches. This may somewhat contribute to Japanese local tech being less competitive versus global offerings in some areas. The information itself is easily availabl"
         },
         {
-          "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-          "source": "The Verge AI",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-          "published_at": "2026-12-24T16:13:17+00:00",
-          "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]"
+          "title": "Show HN: Distributed AI Inference",
+          "source": "Hacker News AI Discussions",
+          "url": "https://teale.com/",
+          "published_at": "2026-12-29T04:39:17+00:00",
+          "summary": "I've been working on this since earlier this year (2026) starting from the OpenClaw days when we weren't sure if Claude would continue allowing us to use our subscriptions. From then, I was already worried about centralized inference providers deciding whether you could buy their tokens or not so I started working on teale.com I've since acquired 6+ 512gb ram mac studios amongst many other lesser ram mac machines and added 200+ company machines to a Private Inference Network (PIN) where teale po"
         },
         {
-          "title": "Put an AI agent to work in your systems",
+          "title": "AI Agents Complicate the Lives of Human Customer Support Staff",
           "source": "Hacker News AI Discussions",
-          "url": "https://www.qaalia.com/",
-          "published_at": "2026-12-28T04:19:05+00:00",
-          "summary": "Article URL: https://www.qaalia.com/ Comments URL: https://news.ycombinator.com/item?id=51081782 Points: 1 # Comments: 0"
+          "url": "https://www.bloomberg.com/news/articles/2026-12-28/ai-agents-complicate-the-lives-of-human-customer-support-staff",
+          "published_at": "2026-12-29T05:10:57+00:00",
+          "summary": "Article URL: https://www.bloomberg.com/news/articles/2026-12-28/ai-agents-complicate-the-lives-of-human-customer-support-staff Comments URL: https://news.ycombinator.com/item?id=51099204 Points: 4 # Comments: 0"
         },
         {
-          "title": "Meredith Whittaker explains risks of Agentic AI [video]",
-          "source": "Hacker News AI Discussions",
-          "url": "https://www.youtube.com/shorts/1iT2IlCkCE8",
-          "published_at": "2026-12-28T03:25:45+00:00",
-          "summary": "Article URL: https://www.youtube.com/shorts/1iT2IlCkCE8 Comments URL: https://news.ycombinator.com/item?id=51081299 Points: 5 # Comments: 1"
+          "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+          "published_at": "2026-12-28T22:30:28+00:00",
+          "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats."
         }
       ]
     },
@@ -344,32 +344,32 @@
       "source_note": "Có nhiều nguồn trong batch",
       "evidence": [
         {
-          "title": "WWII explosives found in Toruń, Poland; nearly one tonne discovered, residents evacuated",
+          "title": "Albanese says Australia doesn’t support Donald Trump’s strikes on Cuba: ‘We do not want to see another war’",
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/29/donald-trump-cuba-strikes-havana-australia-doesnt-support-albanese-says",
+          "published_at": "2026-12-28T22:24:45+00:00",
+          "summary": "PM refuses to ‘condemn’ US military attack on Havana shipyard but says ‘we don’t want to see the consequences of war that have an impact right around the world’ Get our breaking news email , free app or daily news podcast Australia has opposed Donald Trump’s missile strikes on Cuba and urged the two countries to resolve the dispute diplomatically. The US president said an overnight assault on a naval shipyard in Havana was aimed at eliminating drone and missile programs – and had been a success."
+        },
+        {
+          "title": "Witnesses describe ‘war zone-like’ moment jetski ploughed into swimmers at Melbourne beach, killing two",
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/29/altona-beach-melbourne-jetski-deaths-dallas-man-melton-west-teenage-girl-ntwnfb",
+          "published_at": "2026-12-29T03:55:55+00:00",
+          "summary": "Walid Akoumi, 66, and a 16-year-old Melton West girl were struck and killed by a jetski at Altona beach on Monday Get our breaking news email , free app or daily news podcast Witnesses have described the moment an out-of-control jetski ploughed into swimmers, killing a man and teenager, as feeling like a war zone. A 66-year-old Dallas man, Walid Akoumi, and a 16-year-old girl from Melton West, who is yet to be identified, were struck by the jetski at Altona beach, in Melbourne’s south-west, on M"
+        },
+        {
+          "title": "Latest news bulletin | December 29th, 2026 – Morning",
           "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/27/wwii-explosives-found-in-torun-poland-nearly-one-tonne-discovered-residents-evacuated",
-          "published_at": "2026-12-27T19:02:46+00:00",
-          "summary": "Second World War shells and explosives weighing up to one tonne were discovered in three garages in Toruń, a city in northern Poland, prompting the evacuation of more than 50 residents. The discovery is linked to the death of a 49-year-old man in an explosion."
+          "url": "https://www.euronews.com/video/2026/12/29/latest-news-bulletin-december-29th-2026-morning",
+          "published_at": "2026-12-29T06:00:33+00:00",
+          "summary": "Catch up with the most important stories from around Europe and beyond this December 29th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel."
         },
         {
-          "title": "Trump will not sign China AI chip bill but will let it become law",
-          "source": "Hacker News AI Discussions",
-          "url": "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/",
-          "published_at": "2026-12-28T04:31:51+00:00",
-          "summary": "Article URL: https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/ Comments URL: https://news.ycombinator.com/item?id=51081884 Points: 4 # Comments: 1"
-        },
-        {
-          "title": "Latest news bulletin | December 28th, 2026 – Morning",
-          "source": "Euronews",
-          "url": "https://www.euronews.com/video/2026/12/28/latest-news-bulletin-december-28th-2026-morning",
-          "published_at": "2026-12-28T06:00:33+00:00",
-          "summary": "Catch up with the most important stories from around Europe and beyond this December 28th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel."
-        },
-        {
-          "title": "Phó thủ tướng: Không thể để công nghệ Việt làm ra lại đi nhập khẩu",
-          "source": "VnExpress Khoa học công nghệ",
-          "url": "https://vnexpress.net/pho-thu-tuong-khong-the-de-cong-nghe-viet-lam-ra-lai-di-nhap-khau-5160995.html",
-          "published_at": "2026-12-28T05:42:57+00:00",
-          "summary": "Phát biểu tại Diễn đàn kinh tế số Việt Nam 2026, Phó thủ tướng Hồ Quốc Dũng yêu cầu tháo gỡ vướng mắc để nhà nước là người đặt hàng đầu tiên cho sản phẩm công nghệ nội địa."
+          "title": "Putin 'apologizes' to Finland for Russian missile incursion",
+          "source": "Deutsche Welle World",
+          "url": "https://www.dw.com/en/putin-apologizes-to-finland-for-russian-missile-incursion/a-80309654?maca=en-rss-en-all-1573-xml-mrss",
+          "published_at": "2026-12-28T19:26:00+00:00",
+          "summary": "After apologizing for a Russian missile incursion into Finnish air space, Russian President Vladimir Putin hosted Slovak PM Robert Fico in Moscow. Fico criticized EU sanctions on Russia and called for talks."
         }
       ]
     },
@@ -380,36 +380,36 @@
       "reading": "Chỉ đáng nâng thành tín hiệu khi có văn bản hoặc số liệu gốc, phạm vi áp dụng và nhóm chịu tác động xác định được. Tin kinh doanh đơn lẻ chưa đủ để kết luận xu hướng kinh tế Việt Nam.",
       "falsifier": "Bác bỏ nếu không có văn bản/số liệu gốc hoặc nội dung không tạo thay đổi đáng kể với doanh nghiệp.",
       "evidence_count": 4,
-      "source_count": 3,
+      "source_count": 2,
       "source_note": "Có nhiều nguồn trong batch",
       "evidence": [
         {
-          "title": "Người chủ động nghỉ việc khó quay lại thị trường",
+          "title": "Mỹ thâm hụt thương mại hàng hóa kỷ lục",
+          "source": "VnExpress Kinh doanh",
+          "url": "https://vnexpress.net/my-tham-hut-thuong-mai-hang-hoa-ky-luc-5161321.html",
+          "published_at": "2026-12-29T04:10:51+00:00",
+          "summary": "Làn sóng xây hạ tầng AI khiến Mỹ tăng nhập khẩu vật liệu và thiết bị công nghệ cao, đẩy thâm hụt thương mại hàng hóa lên kỷ lục."
+        },
+        {
+          "title": "Giới siêu giàu sẽ đầu tư vào đâu năm 2027?",
+          "source": "VnExpress Kinh doanh",
+          "url": "https://vnexpress.net/gioi-sieu-giau-se-dau-tu-vao-dau-nam-2027-5161053.html",
+          "published_at": "2026-12-28T23:03:00+00:00",
+          "summary": "Giới giàu vẫn chuộng cổ phiếu và vàng, nhưng sẽ tìm cách giảm phụ thuộc vào làn sóng AI toàn cầu trong năm tới."
+        },
+        {
+          "title": "'Cuộc đua' giành công nhân và thợ kỹ thuật năm 2027",
           "source": "VnExpress Thời sự",
-          "url": "https://vnexpress.net/nguoi-chu-dong-nghi-viec-kho-quay-lai-thi-truong-5160740.html",
-          "published_at": "2026-12-27T17:00:00+00:00",
-          "summary": "Chỉ 29% người chủ động nghỉ việc tìm được công việc mới, một nửa vẫn đang tiếp tục tìm công việc đúng chuyên môn dù doanh nghiệp vẫn đẩy mạnh tuyển dụng."
+          "url": "https://vnexpress.net/cuoc-dua-gianh-cong-nhan-va-tho-ky-thuat-nam-2027-5161090.html",
+          "published_at": "2026-12-28T23:00:00+00:00",
+          "summary": "Nhu cầu lao động hai ngành Xây dựng và Sản xuất được dự báo tăng, nhưng doanh nghiệp không dễ tuyển mà còn khó giữ người."
         },
         {
-          "title": "Kinh tế số Việt Nam chuyển dịch từ 'cài đặt' sang 'tạo giá trị thực'",
-          "source": "VnExpress Khoa học công nghệ",
-          "url": "https://vnexpress.net/kinh-te-so-viet-nam-chuyen-dich-tu-cai-dat-sang-tao-gia-tri-thuc-5160863.html",
-          "published_at": "2026-12-28T02:38:34+00:00",
-          "summary": "Diễn đàn Kinh tế số Việt Nam 2026 tại Đà Nẵng đặt trọng tâm vào việc tháo gỡ rào cản cho doanh nghiệp nhỏ và đo lường hiệu quả thực chất."
-        },
-        {
-          "title": "Dòng vốn đầu tư mạo hiểm vào Việt Nam thấp nhất 9 năm",
+          "title": "Nhà đầu tư còn 6 tháng để dừng giao dịch trên sàn crypto không phép",
           "source": "VnExpress Kinh doanh",
-          "url": "https://vnexpress.net/dong-von-dau-tu-mao-hiem-vao-viet-nam-thap-nhat-9-nam-5160761.html",
-          "published_at": "2026-12-27T22:50:10+00:00",
-          "summary": "Năm 2026, giá trị vốn mạo hiểm (VC) và khoản vay dành cho doanh nghiệp khởi nghiệp đạt gần 164 triệu USD, thấp nhất kể từ năm 2018."
-        },
-        {
-          "title": "PV GAS khởi công kho cảng LNG lớn nhất cả nước tại Hà Tĩnh",
-          "source": "VnExpress Kinh doanh",
-          "url": "https://vnexpress.net/pv-gas-khoi-cong-kho-cang-lng-lon-nhat-ca-nuoc-tai-ha-tinh-5160798.html",
-          "published_at": "2026-12-27T22:29:54+00:00",
-          "summary": "Kho cảng LNG Vũng Áng có vốn đầu tư hơn 30.000 tỷ đồng, công suất thiết kế 3 triệu tấn mỗi năm, dự kiến vận hành từ đầu năm 2030."
+          "url": "https://vnexpress.net/nha-dau-tu-con-6-thang-de-dung-giao-dich-tren-san-crypto-khong-phep-5161198.html",
+          "published_at": "2026-12-28T22:40:55+00:00",
+          "summary": "Sàn crypto đầu tiên vừa được cấp phép, nhà đầu tư còn 6 tháng trước khi bị phạt đến 25 triệu đồng nếu giao dịch trên hệ thống không phép."
         }
       ]
     }
@@ -418,136 +418,154 @@
     {
       "category": "ai",
       "domain": "AI & công nghệ",
-      "items": 28,
-      "usable": 28,
-      "sources": 5
+      "items": 36,
+      "usable": 36,
+      "sources": 6
     },
     {
       "category": "world",
       "domain": "Thế giới",
       "items": 65,
       "usable": 65,
-      "sources": 13
+      "sources": 11
     },
     {
       "category": "vietnam",
       "domain": "Việt Nam",
-      "items": 18,
-      "usable": 18,
+      "items": 23,
+      "usable": 23,
       "sources": 3
     },
     {
       "category": "water",
       "domain": "Nước & năng lượng",
-      "items": 2,
-      "usable": 2,
-      "sources": 2
+      "items": 1,
+      "usable": 1,
+      "sources": 1
     },
     {
       "category": "football",
       "domain": "Arsenal & Premier League",
-      "items": 24,
-      "usable": 24,
-      "sources": 4
+      "items": 14,
+      "usable": 14,
+      "sources": 3
     },
     {
       "category": "books",
       "domain": "Sách",
-      "items": 2,
-      "usable": 2,
-      "sources": 2
+      "items": 3,
+      "usable": 3,
+      "sources": 3
     },
     {
       "category": "creator",
       "domain": "Sáng tạo nội dung",
-      "items": 6,
-      "usable": 6,
-      "sources": 2
+      "items": 8,
+      "usable": 8,
+      "sources": 3
     },
     {
       "category": "trends",
       "domain": "Google Trends",
-      "items": 1,
+      "items": 0,
       "usable": 0,
       "sources": 0
     }
   ],
   "links": [
     {
-      "a": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
-      "b": "Crystal Palace vs Arsenal LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream - Sky Sports",
+      "a": "Show HN: Japan AI List, an Automatic Tracker and Directory of Japan's AI Market",
+      "b": "Tuesday briefing: What happened in Cuba, and what comes next?",
       "terms": [
+        "also",
+        "been",
+        "more",
+        "most",
+        "since",
+        "some"
+      ],
+      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
+    },
+    {
+      "a": "Show HN: Japan AI List, an Automatic Tracker and Directory of Japan's AI Market",
+      "b": "‘Take shelter now’: out-of-control bushfires rage in Victoria and SA as temperatures soar",
+      "terms": [
+        "been",
+        "updates"
+      ],
+      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
+    },
+    {
+      "a": "Show HN: Japan AI List, an Automatic Tracker and Directory of Japan's AI Market",
+      "b": "US ‘may go all the way’, says Trump as world leaders condemn strikes on Cuba",
+      "terms": [
+        "been",
+        "global",
+        "updates"
+      ],
+      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
+    },
+    {
+      "a": "Show HN: Japan AI List, an Automatic Tracker and Directory of Japan's AI Market",
+      "b": "It took me years to realize this but not every trend is meant for us yall, like I love me straight ngl but with layers or something bc it makes my head look even bigger and my features bigger versus curly hair matches my features more idk this isn’t a one size fits all - TikTok",
+      "terms": [
+        "like",
+        "more",
+        "versus",
+        "years"
+      ],
+      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
+    },
+    {
+      "a": "Show HN: Japan AI List, an Automatic Tracker and Directory of Japan's AI Market",
+      "b": "【NIKKE Bunny-Themed Creator Contest Results】 The winners of the NIKKE Bunny-Themed Creator Contest have been announced 📣 Thank you to all Commanders for your amazing submissions! Come check out the winning entries from our talented creators - X",
+      "terms": [
+        "been",
+        "entries"
+      ],
+      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
+    },
+    {
+      "a": "Show HN: Japan AI List, an Automatic Tracker and Directory of Japan's AI Market",
+      "b": "Thomas Nagel",
+      "terms": [
+        "been",
+        "known",
+        "most"
+      ],
+      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
+    },
+    {
+      "a": "Show HN: Distributed AI Inference",
+      "b": "Tuesday briefing: What happened in Cuba, and what comes next?",
+      "terms": [
+        "also",
+        "been",
+        "more",
+        "people",
+        "since",
+        "while"
+      ],
+      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
+    },
+    {
+      "a": "Show HN: Distributed AI Inference",
+      "b": "‘Take shelter now’: out-of-control bushfires rage in Victoria and SA as temperatures soar",
+      "terms": [
+        "been",
         "continue",
-        "look"
-      ],
-      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
-    },
-    {
-      "a": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
-      "b": "THREAD: I've always said the NBA should add a fourth two-way spot, and it should be for veterans only.Keep the three you have now for young guys. The fourth goes to a vet who just needs an opportunity. This would be useful now with the rampant amount of - X",
-      "terms": [
-        "only",
-        "three"
-      ],
-      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
-    },
-    {
-      "a": "Crystal Palace vs Arsenal LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream - Sky Sports",
-      "b": "ABC Victorian election night coverage didn’t breach standards, but not covering Greens leader a ‘shortcoming’",
-      "terms": [
-        "continue",
-        "news"
-      ],
-      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
-    },
-    {
-      "a": "Crystal Palace vs Arsenal LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream - Sky Sports",
-      "b": "Ask HN: Google AI CLI/API users, what are you doing to reduce the blast radius?",
-      "terms": [
-        "news",
-        "points"
-      ],
-      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
-    },
-    {
-      "a": "Crystal Palace vs Arsenal LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream - Sky Sports",
-      "b": "Microsoft CEO admits he's not convinced AI is improving people's lives",
-      "terms": [
-        "news",
-        "points"
-      ],
-      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
-    },
-    {
-      "a": "Crystal Palace vs Arsenal LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream - Sky Sports",
-      "b": "Trump will not sign China AI chip bill but will let it become law",
-      "terms": [
-        "news",
-        "points",
-        "without"
-      ],
-      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
-    },
-    {
-      "a": "ABC Victorian election night coverage didn’t breach standards, but not covering Greens leader a ‘shortcoming’",
-      "b": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
-      "terms": [
-        "against",
-        "should"
-      ],
-      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
-    },
-    {
-      "a": "THREAD: I've always said the NBA should add a fourth two-way spot, and it should be for veterans only.Keep the three you have now for young guys. The fourth goes to a vet who just needs an opportunity. This would be useful now with the rampant amount of - X",
-      "b": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
-      "terms": [
-        "needs",
-        "should"
+        "people",
+        "while"
       ],
       "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
     }
   ],
   "domain_notes": [
+    {
+      "domain": "Nước & năng lượng",
+      "status": "Thiếu dữ liệu",
+      "note": "Chỉ 1 mục có tóm tắt dùng được; không tạo kết luận mạnh."
+    },
     {
       "domain": "Google Trends",
       "status": "Thiếu dữ liệu",

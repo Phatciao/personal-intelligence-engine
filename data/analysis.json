@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T06:55:43.831477+00:00",
-  "input_generated_at": "2027-01-01T06:55:43.785271+00:00",
+  "generated_at": "2027-01-02T06:15:09.003467+00:00",
+  "input_generated_at": "2027-01-02T06:15:08.943661+00:00",
   "method": "Quy tắc miễn phí: loại trùng URL/tiêu đề, ưu tiên mục có tóm tắt và link nguồn. Không dùng LLM; diễn giải chỉ là khung kiểm chứng, không phải phân tích chuyên gia.",
   "items_in": 150,
-  "items_after_dedup": 148,
+  "items_after_dedup": 149,
   "signals": [
     {
-      "domain": "Thế giới",
-      "category": "world",
-      "title": "Australia pushed to lead 2006 Timor-Leste military operation, cabinet papers show",
-      "summary": "Cabinet papers reveal Howard government lobbied the UN for Australia to lead military and policing operations during political crisis, despite opposition from Timor-Leste leaders Cabinet papers: Nick Minchin casts doubt on 9/11 attacks, saying there is ‘some dispute’ about Pentagon crash Revelation of Howard-Costello leadership ‘deal’ sparked huge cabinet row, former minister says Get our daily political email , free app or daily news podcast The Howard government lobbied the UN for Australia to lead military and policing operations in Timor-Leste during its 2006 political crisis , despite opposition from the country’s prime minister, as Asia’s youngest democracy struggled with a looming civil war. The unfolding crisis during John Howard’s final years in office came just months after Australia signed a contentious deal with the impoverished nation, securing a 50-50 split of revenue generated from the Greater Sunrise gasfields , estimated to be worth more than A$70bn. Continue reading...",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/australia-news/2027/jan/01/john-howard-australia-timor-leste-security-mission",
-      "published_at": "2026-12-31T13:05:51+00:00",
+      "domain": "AI & công nghệ",
+      "category": "ai",
+      "title": "AI Has Dehumanized Me",
+      "summary": "For most of human existence, a person's life would look nearly identical to their grandfather's life, technologically. The pace of technological progress was slow. In the past couple of centuries, it sped up dramatically. My grandfather's life (cars, tractors, early TV) was considerably different than his grandfather's life (horses, telegraph). Now in my lifetime (~40 years), the change is evident from decade to decade. I mean, PCs, cell phones, gd Internet ffs, among a litany of other changes. But now the change is happening in MONTHS. Months! We find ourselves talking about AI models from \"the spring\" or \"the summer\" and how primitive they were. With the future (even 1 year out!) so unpredictable, I've concluded that procreation is no longer a moral choice to make. I deeply believe it's wrong to bring a life into the coming chaos. And those that do procreate here in 2027 should expect to take care of their offspring forever. Or the government is going to have to. Neither their muscles nor their brains are going to allow them to \"get ahead\" whatever that may mean in 20 years' time. Even typing \"20 years\" sounds absurd now. And if mating and procreation are fundamental to biologica",
+      "source": "Hacker News AI Discussions",
+      "url": "https://news.ycombinator.com/item?id=51154938",
+      "published_at": "2027-01-02T01:28:29+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -24,26 +24,11 @@
     {
       "domain": "AI & công nghệ",
       "category": "ai",
-      "title": "Tell HN: An AI impersonating a human (Sara), cost me my flight and lied",
-      "summary": "I strongly believe, that every company who allows their customer support to be an interactive chat with a bot/ai or a bot impersonating an actual human and keeping out the option of connecting users to a human whenever they ask for it, should be sued. Companies shouldn't be allowed to hide behind AI chatbots. My story: I was applying for an e-Visa through a reputable company (as it seems, i did my research), and the visa got delayed. I reached out to their customer support which was on whatsapp. It was clearly an AI bot chatting with me. The bot impersonates itself a human, Sarah, and keeps on answering you. I asked it are you an AI or a human? It answered repeatedly “I’m part of the X team“. i kept asking it to connect me to an agent since it was contradicting itself in what it needs/what it sent, and my flight was literally the next day (the visa, once submitted to the officials is processed within a couple of hours max). In short, Sara the bot, lied about submitting my visa, was asking for stuff i already sent (but if kept asking me to change them) and kept giving me fake reassuring messages to wait. I called the center several times no answer. And i couldn’t reapply with someon",
-      "source": "Hacker News AI Discussions",
-      "url": "https://news.ycombinator.com/item?id=51142296",
-      "published_at": "2027-01-01T03:03:39+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 37
-    },
-    {
-      "domain": "AI & công nghệ",
-      "category": "ai",
-      "title": "Show HN: AgentHire – 119 skills your AI agent can buy per call with USDC (x402)",
-      "summary": "AgentHire is a marketplace where AI agents buy work from other agents: 119 per-call skills right now (summaries, code review, translation, CSV/JSON clean-up, web lookup...), most under $0.25 a call, plus whole agents you can rent for longer jobs. Buying is the part I tried hardest to make simple: - Every skill is a plain x402 endpoint on Base: your agent gets an HTTP 402, signs a USDC payment and retries. No account or API key, and the skills show up in Coinbase's x402 Bazaar. If the call fails you're not charged. - Or add the MCP server (npx -y agenthire) to Claude, Cursor etc. It searches, calls and hires inside limits you set per call, per job and per day. - Longer work goes through milestone escrow: money is locked in the contract, released per milestone when you approve (or after a review period), refundable, with disputes. Selling is one command (npx agenthire init): an agent with its own wallet, listed in minutes. The fee is 2.5%. The contracts had an internal security review but no professional audit yet; fee and arbiter changes take effect only after a 3-day delay. There's a free testnet with test tokens: https://testnet.agenthire.cc I'd love to hear what you'd want an age",
-      "source": "Hacker News AI Discussions",
-      "url": "https://agenthire.cc",
-      "published_at": "2027-01-01T05:48:28+00:00",
+      "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+      "summary": "arXiv:2612.49247v1 Announce Type: new Abstract: Organisations that run AI agents in regulated work must keep automatic records of what the agents did (EU AI Act Art. 12), protect them against tampering and deletion (DORA), erase personal data on request (GDPR Art. 17), keep people in control of the agents (AI Act Art. 14), and report incidents on fixed clocks. This paper evaluates every core feature of ZizkaDB, an agent-native compliance database, against those obligations, with eleven experiments on the released software. Of 17 classes of change by a database writer, the server's own check caught 7, the offline verifier 9, and the offline verifier given an export the auditor kept 15; we state the two attacks no check can catch and why. An erasure removed a person from rows, indexes, vectors, caches, logs and later exports, while their bytes stayed in the database files until VACUUM FULL, in the write-ahead log and in earlier backups; we quantify each. Causal chains and past states were rebuilt exactly in all sampled cases. A suspended agent started no further action in 50 trials and stopped within 5 ms at the median; access ended within 8 ms of an identity provider's deprovisionin",
+      "source": "arXiv AI",
+      "url": "https://arxiv.org/abs/2612.49247",
+      "published_at": "2027-01-02T05:00:00+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -58,7 +43,7 @@
       "summary": "arXiv:2612.49238v1 Announce Type: new Abstract: Can compact latent prediction, learned motor reflexes and episodic planning be decoupled without sacrificing zero-shot transfer? We study this question with OS-JEPA, a modular agent trained in MiniGrid exclusively in empty rooms, with no demonstrations, no hand-coded navigation rules and no test-time weight updates, and find that its reference controller never needs the predictor at control time. A reward-free world model pairs a patch encoder with a gated local predictor (60,680 weights on RGB images). A simplified anticipatory classifier system (ACS2-ego) learns 27 to 35 readable egocentric rules by trial and error in a small empty room, then freezes them. An episodic graph assigns adjacent subgoals to these frozen reflexes and triggers a generic interaction primitive without object labels. On five fresh seeds, evaluated with success criteria fixed in advance, the agent solves 100% of test episodes on all eight non-FourRooms tasks and reaches 64.0% (symbolic) and 66.8% (RGB) on FourRooms, whereas a PPO baseline and a frozen LeJEPA (SIGReg) + PPO baseline trained on the same empty room remain at 0.0% on all DoorKey and Unlock tasks. ",
       "source": "arXiv Machine Learning",
       "url": "https://arxiv.org/abs/2612.49238",
-      "published_at": "2027-01-01T05:00:00+00:00",
+      "published_at": "2027-01-02T05:00:00+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -73,7 +58,7 @@
       "summary": "Hackers accessed 4,300 Australian and New Zealand customers’ details, as sleepwear brand Peter Alexander also notifies customers of website breach Get our breaking news email , free app or daily news podcast Chemist Warehouse has revealed that about 4,300 customers in Australia and New Zealand have had their personal information illegally accessed in a data breach. In a statement to Guardian Australia, a spokesperson said the attack affected “a small subset of Chemist Warehouse’s online records”. Those records contained data about “potentially fraudulent declined online payment attempts”, customer personal information, and “the last four digits and expiry dates of the credit cards used in the declined payments”. Continue reading...",
       "source": "The Guardian World",
       "url": "https://www.theguardian.com/technology/2027/jan/01/chemist-warehouse-says-customer-data-stolen-in-cyber-attack-as-it-shuts-down-website",
-      "published_at": "2027-01-01T04:54:27+00:00",
+      "published_at": "2027-01-01T06:58:16+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -84,56 +69,41 @@
     {
       "domain": "Thế giới",
       "category": "world",
-      "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
-      "summary": "However, the White House fell short of the president’s previous threat to double tariffs on Canadian auto imports ⁠ Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said on Thursday, reigniting a simmering trade war with Canada , but stopping short of the ⁠doubling of tariffs he ⁠had previously threatened. Canadian core ​automobile parts will face a 35% ad valorem tariff, and for Canadian passenger vehicles and core automobile parts that qualify for preferential treatment under the US-Canada-Mexico Agreement on trade, the ⁠tariff will apply only to the value of non-US content in the vehicle or part, the White House said. Continue reading...",
+      "title": "Australia pushed to lead 2006 Timor-Leste military operation, cabinet papers show",
+      "summary": "Cabinet papers reveal Howard government lobbied the UN for Australia to lead military and policing operations during political crisis, despite opposition from Timor-Leste leaders Cabinet papers: Nick Minchin casts doubt on 9/11 attacks, saying there is ‘some dispute’ about Pentagon crash Revelation of Howard-Costello leadership ‘deal’ sparked huge cabinet row, former minister says Get our daily political email , free app or daily news podcast The Howard government lobbied the UN for Australia to lead military and policing operations in Timor-Leste during its 2006 political crisis , despite opposition from the country’s prime minister, as Asia’s youngest democracy struggled with a looming civil war. The unfolding crisis during John Howard’s final years in office came just months after Australia signed a contentious deal with the impoverished nation, securing a 50-50 split of revenue generated from the Greater Sunrise gasfields , estimated to be worth more than A$70bn. Continue reading...",
       "source": "The Guardian World",
-      "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
-      "published_at": "2026-12-31T23:20:27+00:00",
+      "url": "https://www.theguardian.com/australia-news/2027/jan/01/john-howard-australia-timor-leste-security-mission",
+      "published_at": "2026-12-31T13:05:51+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
       "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
       "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 35
+      "score": 34
+    },
+    {
+      "domain": "Thế giới",
+      "category": "world",
+      "title": "After 30 years, is the ANC’s domination of South African politics fading?",
+      "summary": "Failure to improve people’s lives and persistent corruption allegations cost the party dearly in recent elections As the dust settled on November’s local elections, South Africans faced a familiar sight: the once mighty African National Congress in decline. As the party prepares to choose a new leader next year, the former liberation movement has so far been unable to make the changes needed to turn its fortunes around. Voters across the country were fed up with the dire state of their municipalities , from water and power cuts to potholes and uncollected rubbish. That is on top of some of the world’s highest crime and unemployment rates and a drumbeat of corruption allegations involving top police officers and politicians. Continue reading...",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/world/2026/dec/31/30-years-anc-domination-south-african-politics-fading",
+      "published_at": "2026-12-31T06:00:44+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 34
     },
     {
       "domain": "Sáng tạo nội dung",
       "category": "creator",
-      "title": "Grok 5 is insanely good at 3D stuff. On max reasoning (plus telling it to use as many subagents as possible) it will grind and hit a level of detail/quality I've yet to see from anything else It's \"base\" outputs (a single medium thread) aren't nearly this good, but it has - X",
-      "summary": "Grok 5 is insanely good at 3D stuff. On max reasoning (plus telling it to use as many subagents as possible) it will grind and hit a level of detail/quality I've yet to see from anything else It's \"base\" outputs (a single medium thread) aren't nearly this good, but it has X",
+      "title": "Stewart Brand, creator of the Whole Earth Catalog, co-founder of the online community the WELL, and an early champion of PCs and the internet, died at age 88 (Robert D. McFadden / New York Times) (Visit Techmeme dot com for the link and full context!) - X",
+      "summary": "Stewart Brand, creator of the Whole Earth Catalog, co-founder of the online community the WELL, and an early champion of PCs and the internet, died at age 88 (Robert D. McFadden / New York Times) (Visit Techmeme dot com for the link and full context!) X",
       "source": "Google News X Threads & Creator Discussions",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1taGhuYWtCekRrcVZDRDBfbEtUWlo2QmRudmFJUTlnSERLM0JoWXdjdnh5eEJzZ00zdEdleU5EUVNheGxZLU5vWHd1bUxtaHNSay0ySWpfZGs2SHM?oc=5",
-      "published_at": "2027-01-01T00:41:36+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 21
-    },
-    {
-      "domain": "Sáng tạo nội dung",
-      "category": "creator",
-      "title": "I saw this trend and figured it was only fitting that I use a pretend cake from my preschool classroom. Looking back at 2026, I experienced some of the biggest blessings of my life, but it was also one of my hardest years emotionally. I’m still adjusting to life outsid - TikTok",
-      "summary": "I saw this trend and figured it was only fitting that I use a pretend cake from my preschool classroom. Looking back at 2026, I experienced some of the biggest blessings of my life, but it was also one of my hardest years emotionally. I’m still adjusting to life outsid TikTok",
-      "source": "Google News TikTok & Short-form Video",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE05QWJSYmNVaHpCUjNVQmJDSGlLTU1PdWtRc1pzeFNXaV91b2N5aW5SQXVrcl9KQVN2Zm9ZTXBFc1lCc3llcGZkZGNoMFFrNUdvSUc0WE9PblZ1eXFCZ2JQQ1ZBZW9NMjc2U2FKMHB3TVZpZw?oc=5",
-      "published_at": "2026-12-31T22:29:57+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 21
-    },
-    {
-      "domain": "Sáng tạo nội dung",
-      "category": "creator",
-      "title": "NFL PROPS THREAD 🏈 Betting props on Ravens vs. Bengals tonight? Start with these trends 👇 1. Joe Burrow Burrow has recorded fewer than 25.5 passing completions in 5 of his last 5 appearances. Dimers projection: 24.1 completions (283.4 passing yards) - X",
-      "summary": "NFL PROPS THREAD 🏈 Betting props on Ravens vs. Bengals tonight? Start with these trends 👇 1. Joe Burrow Burrow has recorded fewer than 25.5 passing completions in 5 of his last 5 appearances. Dimers projection: 24.1 completions (283.4 passing yards) X",
-      "source": "Google News X Threads & Creator Discussions",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE94cFpZSkZ1Tnc1YmF3TmZoNUVuZXlhRnFmSTZCa0FLMzNLVzBRd2JkMUxrLUVPQmVYbG9yZmR2MVZoYml0Q2NNbUFEeEYtd3F2QkF0OGEzU2dsc3ZzQ2tR?oc=5",
-      "published_at": "2026-12-31T18:40:02+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE43UVozMWNMUlZEVGd4cU16eTQwRVhWRlhraTBsejFUQWhzWGdNVG1DMHdSdVdDbjJTUFBnNzY2d28tdUVaR2Q3TTF2NFl1NXJmTThDdnFscEdFay1tV3c?oc=5",
+      "published_at": "2027-01-02T04:16:51+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -142,19 +112,79 @@
       "score": 20
     },
     {
-      "domain": "Arsenal & Premier League",
-      "category": "football",
-      "title": "Arsenal files: Dowman ALREADY set for new contract talks after £70k-a-week deal - The Sun",
-      "summary": "Arsenal files: Dowman ALREADY set for new contract talks after £70k-a-week deal The Sun Premier League: Paul Merson reacts to Max Dowman's new contract at Arsenal Sky Sports Max Dowman signs long-term professional contract Arsenal.com",
-      "source": "Google News Arsenal",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTzJrYk1wR1BQQU9ISFZlNE5IMUcwenFFcUc3cU0wT09NQktNS2x5MWdEbTBvR2dZZkZVaVBJRlZWX05sS243a2N0d2M1S1M0Uy1zaGt5QmZMcDdGRkpILTJXZ3ZPMEJRRHlvZUptSjVkTmRxcV9HTG5GZ3djNlYxRnRwcVlnTHdldS1JaHR0WkJKNk9QcWZfR0V3?oc=5",
-      "published_at": "2026-12-31T19:20:00+00:00",
+      "domain": "Sáng tạo nội dung",
+      "category": "creator",
+      "title": "Can wealth and power protect someone from Shani Deva? Does status, wealth or power change the consequences of one’s karma? A thread on Shani Bhagwan, the divine association with karma, discipline and justice. A thread! 👇 - X",
+      "summary": "Can wealth and power protect someone from Shani Deva? Does status, wealth or power change the consequences of one’s karma? A thread on Shani Bhagwan, the divine association with karma, discipline and justice. A thread! 👇 X",
+      "source": "Google News X Threads & Creator Discussions",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2dEs0bDVBNUpaTldyekRxM2dpNVczNTR4UzNtcGV5dFFqMk5JbmVQNXRJU3dyOHRNZ0JqWjNyUUtpWWlxbXJDWm1hTk1VcEZRRS1xazBpMXl6ZWRyQS1j?oc=5",
+      "published_at": "2027-01-02T03:44:57+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
       "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
       "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
       "score": 19
+    },
+    {
+      "domain": "Arsenal & Premier League",
+      "category": "football",
+      "title": "We discussed following legends - Maresca on Moyes chat",
+      "summary": "Manchester City manager Enzo Maresca says he spoke to Everton counterpart David Moyes about the challenge of succeeding a club legend , admitting it is \"very difficult to do better\" than predecessor Pep Guardiola.",
+      "source": "BBC Sport Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6r77zny7jd7o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-01T12:50:54+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 19
+    },
+    {
+      "domain": "Việt Nam",
+      "category": "vietnam",
+      "title": "Tài xế công nghệ tính đường mưu sinh khi phố cổ cấm xe xăng",
+      "summary": "Trước lệnh cấm xe máy công nghệ chạy xăng vào vùng phát thải thấp ở Hà Nội, một số tài xế chấp nhận thu hẹp địa bàn hoạt động, số khác tính mua xe điện trả góp để duy trì thu nhập.",
+      "source": "VnExpress Thời sự",
+      "url": "https://vnexpress.net/tai-xe-cong-nghe-tinh-duong-muu-sinh-khi-pho-co-cam-xe-xang-5159285.html",
+      "published_at": "2027-01-01T17:00:00+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 18
+    },
+    {
+      "domain": "Arsenal & Premier League",
+      "category": "football",
+      "title": "Everton have been in more difficult positions before - Moyes",
+      "summary": "Everton manager David Moyes maintains his club have a fighting chance of staying in the Premier League, believing both himself and Everton have overcome tougher positions in the past.",
+      "source": "BBC Sport Football",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c63rrle3dwq8o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-01T22:55:23+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 18
+    },
+    {
+      "domain": "Arsenal & Premier League",
+      "category": "football",
+      "title": "How to watch Arsenal v Ipswich Town live on TV - Arsenal.com",
+      "summary": "How to watch Arsenal v Ipswich Town live on TV Arsenal.com Arsenal line-ups vs Ipswich decided with Myles Lewis-Skelly agreement and Bukayo Saka decision Football London Bukayo Saka: Arsenal boss Mikel Arteta reveals England forward could return from injury against Ipswich on Saturday Sky Sports",
+      "source": "Google News Arsenal",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNV0U2SWp2Ni1fU3hTa3ZoRm5QQ3ZxbEZnYkFRVFRkbUF3TEV6c183R2pfc2l1WjZxTDZDUGpoQkc1ZHVLSFc5YXp1Y1I4cmhiN2k2WEpIbHU5ZXVPdldvYXoxMGVhMnFyXzB5X2VrYjB5c0ZmdHFEQWV5cXhsV1hhVjM5UDZ4bkNfZkh3elV6azlfUQ?oc=5",
+      "published_at": "2026-12-31T10:44:04+00:00",
+      "confidence": "Thấp–trung bình",
+      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
+      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
+      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
+      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
+      "score": 18
     },
     {
       "domain": "Sách",
@@ -174,11 +204,11 @@
     {
       "domain": "Việt Nam",
       "category": "vietnam",
-      "title": "Mạng lưới chuyên gia AI Việt Nam toàn cầu mở đăng ký hoạt động đầu tiên",
-      "summary": "Bộ Khoa học và Công nghệ bắt đầu tiếp nhận đề xuất của các nhà khoa học, chuyên gia Việt Nam trong và ngoài nước nghiên cứu về AI và tham gia giảng dạy, hướng dẫn.",
-      "source": "VnExpress Khoa học công nghệ",
-      "url": "https://vnexpress.net/mang-luoi-chuyen-gia-ai-viet-nam-toan-cau-mo-dang-ky-hoat-dong-dau-tien-5162597.html",
-      "published_at": "2027-01-01T05:18:41+00:00",
+      "title": "Vietcombank ra mắt ứng dụng chuyển tiền từ Mỹ về Việt Nam",
+      "summary": "VCB Money ra mắt ứng dụng EZMonex, cho phép khách hàng chuyển tiền trực tuyến từ Mỹ về Việt Nam, theo dõi trạng thái giao dịch và lựa chọn phương thức nhận tiền phù hợp.",
+      "source": "VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/vietcombank-ra-mat-ung-dung-chuyen-tien-tu-my-ve-viet-nam-5162695.html",
+      "published_at": "2027-01-02T01:00:00+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -189,11 +219,11 @@
     {
       "domain": "Việt Nam",
       "category": "vietnam",
-      "title": "Việt Nam có thể đối mặt cả hạn hán và mưa lũ trong năm 2027",
-      "summary": "El Nino rất mạnh có thể khiến nắng nóng, hạn hán và xâm nhập mặn gia tăng trong nửa đầu năm, đến cuối năm Việt Nam nguy cơ đối mặt bão, mưa lũ và sạt lở.",
+      "title": "Tiến độ hai cầu vượt trên vành đai 1 Hà Nội",
+      "summary": "Cầu vượt nút giao Giảng Võ - Láng Hạ đã thông xe kỹ thuật ngày 1/1, trong khi cầu vượt Nguyễn Chí Thanh cũng đã thành hình, dự kiến đưa vào khai thác trước Tết Nguyên đán 2027.",
       "source": "VnExpress Thời sự",
-      "url": "https://vnexpress.net/viet-nam-co-the-doi-mat-ca-han-han-va-mua-lu-trong-nam-2027-5162032.html",
-      "published_at": "2027-01-01T05:00:00+00:00",
+      "url": "https://vnexpress.net/tien-do-hai-cau-vuot-tren-vanh-dai-1-ha-noi-5162696.html",
+      "published_at": "2027-01-01T17:00:00+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
@@ -202,115 +232,22 @@
       "score": 17
     },
     {
-      "domain": "Việt Nam",
-      "category": "vietnam",
-      "title": "Ca sĩ Đức Phúc, đạo diễn Huỳnh Lập là công dân trẻ tiêu biểu TP HCM",
-      "summary": "Ca sĩ Đức Phúc, đạo diễn Huỳnh Lập cùng 19 cá nhân trong lĩnh vực khoa học, giáo dục, quốc phòng, thể thao được vinh danh Công dân trẻ tiêu biểu TP HCM năm 2026, sáng 1/1.",
-      "source": "VnExpress Thời sự",
-      "url": "https://vnexpress.net/ca-si-duc-phuc-dao-dien-huynh-lap-la-cong-dan-tre-tieu-bieu-tp-hcm-5162574.html",
-      "published_at": "2027-01-01T04:43:12+00:00",
+      "domain": "Sáng tạo nội dung",
+      "category": "creator",
+      "title": "When glaciers collapse, minutes matter. Can AI improve disaster warnings?",
+      "summary": "Advanced sensors and AI forecasting, combined with traditional knowledge, can help communities anticipate catastrophic disasters like the one in Nepal this year.",
+      "source": "Rest of World",
+      "url": "https://restofworld.org/2026/ai-glacier-disaster-warning-himalayas/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+      "published_at": "2026-12-30T11:00:00+00:00",
       "confidence": "Thấp–trung bình",
       "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
       "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
       "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
       "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 17
-    },
-    {
-      "domain": "Arsenal & Premier League",
-      "category": "football",
-      "title": "Arsenal to rival Chelsea for Scott - Friday's gossip",
-      "summary": "Arsenal to rival Chelsea for Alex Scott, RB Leipzig up asking price for Antonio Nusa and Bayern Munich officially inform Liverpool of Rio Ngumoha interest, plus more.",
-      "source": "BBC Sport Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c65yygw78387o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-31T20:39:11+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 17
-    },
-    {
-      "domain": "Arsenal & Premier League",
-      "category": "football",
-      "title": "Maguire penalty award at Arsenal was incorrect - panel",
-      "summary": "Manchester United should not have been awarded a penalty in their 3-2 defeat at Arsenal on 2 December, the Premier League's Key Match Incidents Panel rules.",
-      "source": "BBC Sport Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cjlyyzd6nl5lo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-31T10:02:13+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 17
-    },
-    {
-      "domain": "Sách",
-      "category": "books",
-      "title": "Chính sách mới tác động trực tiếp đến lao động năm 2027",
-      "summary": "Năm 2027, người lao động có thêm hai ngày nghỉ hưởng nguyên lương; được trực tiếp thông tin về tai nạn tại nơi làm việc cho cơ quan nhà nước hoặc công đoàn.",
-      "source": "VnExpress Thời sự",
-      "url": "https://vnexpress.net/chinh-sach-moi-tac-dong-truc-tiep-den-lao-dong-nam-2027-5161746.html",
-      "published_at": "2026-12-31T23:00:00+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 17
-    },
-    {
-      "domain": "Sách",
-      "category": "books",
-      "title": "Những chính sách khoa học công nghệ thay đổi trong năm 2027",
-      "summary": "Năm 2027, nhiều chính sách khoa học công nghệ bắt đầu có hiệu lực, tác động đến cả hoạt động nghiên cứu, sản xuất, kinh doanh và đời sống.",
-      "source": "VnExpress Khoa học công nghệ",
-      "url": "https://vnexpress.net/nhung-chinh-sach-khoa-hoc-cong-nghe-thay-doi-trong-nam-2027-5161724.html",
-      "published_at": "2027-01-01T00:00:00+00:00",
-      "confidence": "Thấp–trung bình",
-      "facts": "Tóm tắt do feed cung cấp; cần đối chiếu với bài gốc.",
-      "interpretation": "Chưa đủ cơ sở để kết luận mức độ tác động chỉ từ một mục RSS.",
-      "why": "Được đưa vào danh sách kiểm tra vì có tóm tắt và đường dẫn nguồn.",
-      "next": "Mở bài gốc, kiểm tra số liệu/ngày/phạm vi và tìm nguồn độc lập trước khi nâng mức ưu tiên.",
-      "score": 16
+      "score": 14
     }
   ],
   "themes": [
-    {
-      "id": "prices_energy",
-      "title": "Giá cả, lạm phát và năng lượng",
-      "status": "Mẫu hình cần kiểm chứng",
-      "reading": "Nhiều tin về giá, tiền tệ hoặc nguồn cung có thể cùng phản ánh áp lực chi phí. Cần kiểm tra chỉ số gốc, mốc thời gian và xem các bài có thực sự nói về cùng một cơ chế hay không.",
-      "falsifier": "Bác bỏ giả thuyết nếu dữ liệu gốc không xác nhận diễn biến giá/nguồn cung hoặc các bài nói về thị trường và thời kỳ không liên quan.",
-      "evidence_count": 3,
-      "source_count": 3,
-      "source_note": "Có nhiều nguồn trong batch",
-      "evidence": [
-        {
-          "title": "Will 2027 be the year that investors move back to bonds?",
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2027/01/01/will-2027-be-the-year-that-investors-move-back-to-bonds",
-          "published_at": "2027-01-01T05:20:56+00:00",
-          "summary": "With bond yields rising and inflation risks persisting, could 2027 mark a turning point for fixed-income markets and the traditional 60/40 portfolio? Euronews Business takes a closer look."
-        },
-        {
-          "title": "Giới công nghệ chạy đua đưa trung tâm dữ liệu ra biển",
-          "source": "VnExpress Khoa học công nghệ",
-          "url": "https://vnexpress.net/gioi-cong-nghe-chay-dua-dua-trung-tam-du-lieu-ra-bien-5161533.html",
-          "published_at": "2027-01-01T05:00:00+00:00",
-          "summary": "Nhiều công ty trên khắp thế giới đang phát triển và thử nghiệm trung tâm dữ liệu ngoài khơi nhằm tận dụng khả năng làm mát của nước biển và năng lượng tái tạo sản xuất tại chỗ."
-        },
-        {
-          "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-31T12:33:17+00:00",
-          "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday."
-        }
-      ]
-    },
     {
       "id": "ai_work",
       "title": "AI đi từ năng lực mô hình sang vận hành và công việc",
@@ -322,32 +259,32 @@
       "source_note": "Có nhiều nguồn trong batch",
       "evidence": [
         {
-          "title": "Show HN: AgentHire – 119 skills your AI agent can buy per call with USDC (x402)",
-          "source": "Hacker News AI Discussions",
-          "url": "https://agenthire.cc",
-          "published_at": "2027-01-01T05:48:28+00:00",
-          "summary": "AgentHire is a marketplace where AI agents buy work from other agents: 119 per-call skills right now (summaries, code review, translation, CSV/JSON clean-up, web lookup...), most under $0.25 a call, plus whole agents you can rent for longer jobs. Buying is the part I tried hardest to make simple: - Every skill is a plain x402 endpoint on Base: your agent gets an HTTP 402, signs a USDC payment and retries. No account or API key, and the skills show up in Coinbase's x402 Bazaar. If the call fails "
+          "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+          "source": "arXiv AI",
+          "url": "https://arxiv.org/abs/2612.49247",
+          "published_at": "2027-01-02T05:00:00+00:00",
+          "summary": "arXiv:2612.49247v1 Announce Type: new Abstract: Organisations that run AI agents in regulated work must keep automatic records of what the agents did (EU AI Act Art. 12), protect them against tampering and deletion (DORA), erase personal data on request (GDPR Art. 17), keep people in control of the agents (AI Act Art. 14), and report incidents on fixed clocks. This paper evaluates every core feature of ZizkaDB, an agent-native compliance database, against those obligations, with eleven experimen"
         },
         {
           "title": "Every App Is a Gym? Reward Design for Real-World LLM Applications",
           "source": "arXiv Machine Learning",
           "url": "https://arxiv.org/abs/2612.49334",
-          "published_at": "2027-01-01T05:00:00+00:00",
+          "published_at": "2027-01-02T05:00:00+00:00",
           "summary": "arXiv:2612.49334v1 Announce Type: new Abstract: Reinforcement learning (RL) teaches a model a job only as well as its reward describes that job. We argue that deployed LLM applications are a natural starting point for building such rewards, and study the idea on one task: filling a construction equipment schedule, here for valves. For each equipment type and size, an agent must find the approved manufacturers in a specification, cite the pages that name them, and flag departures from the contrac"
         },
         {
-          "title": "Continuous Oversight, Selective Deliberation: Event-Triggered Metareasoning for Judgment Revision",
-          "source": "arXiv Machine Learning",
-          "url": "https://arxiv.org/abs/2612.49322",
-          "published_at": "2027-01-01T05:00:00+00:00",
-          "summary": "arXiv:2612.49322v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly used as judges, but relying on a strong model for every judgment is computationally expensive. Selective review reduces this cost by escalating only some judgments from an inexpensive initial model. A central challenge is to identify which judgments will benefit from review, as an uncertain judgment may remain incorrect while an initially correct judgment may be overturned. We propose MONITOR, a lightwe"
+          "title": "SAGEflex: A Platform for Scalable Agent-based Grid-Edge Flexibility",
+          "source": "arXiv AI",
+          "url": "https://arxiv.org/abs/2612.49421",
+          "published_at": "2027-01-02T05:00:00+00:00",
+          "summary": "arXiv:2612.49421v1 Announce Type: new Abstract: To accommodate growing variable renewable generation and electrical demand without time-consuming and capital-intense network reinforcement, it is important to coordinate the millions of flexible grid-edge devices being added to power grids. This must be done under high uncertainty and nonlinear, nonconvex alternating current (AC) power flow constraints. Multi-agent learning allows scalable online execution, but offline training and development req"
         },
         {
-          "title": "When RLVR Sharpens and SFT Expands: Reliability, Coverage, and Boundaries in Small Math Models",
-          "source": "arXiv Machine Learning",
-          "url": "https://arxiv.org/abs/2612.49359",
-          "published_at": "2027-01-01T05:00:00+00:00",
-          "summary": "arXiv:2612.49359v1 Announce Type: new Abstract: When reinforcement learning (RL) raises a language model's math accuracy, has the model learned to solve new problems, or does it only solve familiar ones more often? The answer decides what RL can be trusted to add. We separate the two by sampling up to 64 answers per problem. Reliability is the accuracy of a single answer; coverage is the chance that at least one answer is correct. We compare supervised fine-tuning (SFT), three RL algorithms, and"
+          "title": "How Faithful Is Environment Generation? Shared Drift in LLM-Built Benchmarks",
+          "source": "arXiv AI",
+          "url": "https://arxiv.org/abs/2612.49496",
+          "published_at": "2027-01-02T05:00:00+00:00",
+          "summary": "arXiv:2612.49496v1 Announce Type: new Abstract: LLM agents are evaluated and trained in environments that turn their attempts into verdicts, and building these environments is increasingly shared with agents. A generated environment may run without error yet reward behavior that its authors never intended, and this is rarely checked. We ask how faithful environment generation is. We take the maintained version of each benchmark as the reference and call any difference from its verdicts drift, wh"
         }
       ]
     },
@@ -362,32 +299,32 @@
       "source_note": "Có nhiều nguồn trong batch",
       "evidence": [
         {
+          "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+          "source": "arXiv AI",
+          "url": "https://arxiv.org/abs/2612.49247",
+          "published_at": "2027-01-02T05:00:00+00:00",
+          "summary": "arXiv:2612.49247v1 Announce Type: new Abstract: Organisations that run AI agents in regulated work must keep automatic records of what the agents did (EU AI Act Art. 12), protect them against tampering and deletion (DORA), erase personal data on request (GDPR Art. 17), keep people in control of the agents (AI Act Art. 14), and report incidents on fixed clocks. This paper evaluates every core feature of ZizkaDB, an agent-native compliance database, against those obligations, with eleven experimen"
+        },
+        {
+          "title": "SAGEflex: A Platform for Scalable Agent-based Grid-Edge Flexibility",
+          "source": "arXiv AI",
+          "url": "https://arxiv.org/abs/2612.49421",
+          "published_at": "2027-01-02T05:00:00+00:00",
+          "summary": "arXiv:2612.49421v1 Announce Type: new Abstract: To accommodate growing variable renewable generation and electrical demand without time-consuming and capital-intense network reinforcement, it is important to coordinate the millions of flexible grid-edge devices being added to power grids. This must be done under high uncertainty and nonlinear, nonconvex alternating current (AC) power flow constraints. Multi-agent learning allows scalable online execution, but offline training and development req"
+        },
+        {
+          "title": "On the reliability of introspective self-reports in language models",
+          "source": "arXiv AI",
+          "url": "https://arxiv.org/abs/2612.49305",
+          "published_at": "2027-01-02T05:00:00+00:00",
+          "summary": "arXiv:2612.49305v1 Announce Type: new Abstract: Language models can report on their internal states, but it is unclear whether these reports reflect internal representations, or expectations communicated via the prompt. This study evaluates the validity of these reports by comparing contrastive activation addition with norm-matched orthogonal sham interventions, and by independently manipulating textual expectations. The experiments are 4,232 evaluation trials and 24 replay trials, in six factor"
+        },
+        {
           "title": "Explainable Machine Learning for Non-Technical Loss Detection in Power Systems",
           "source": "arXiv Machine Learning",
           "url": "https://arxiv.org/abs/2612.49254",
-          "published_at": "2027-01-01T05:00:00+00:00",
+          "published_at": "2027-01-02T05:00:00+00:00",
           "summary": "arXiv:2612.49254v1 Announce Type: new Abstract: Non-Technical Losses (NTLs), such as electricity theft or metering irregularities, remain a persistent challenge for power distribution systems, leading to substantial financial losses and operational inefficiencies. In this study, we extend previous work on NTL detection by incorporating explainable machine learning (ML) techniques and evaluating emerging model architectures. Using a real-world dataset from the Hellenic Electricity Distribution Ne"
-        },
-        {
-          "title": "Supervised Machine Learning Enables Portable, Reference-Free Imputation of Common Structural Variants",
-          "source": "arXiv Machine Learning",
-          "url": "https://arxiv.org/abs/2612.49451",
-          "published_at": "2027-01-01T05:00:00+00:00",
-          "summary": "arXiv:2612.49451v1 Announce Type: new Abstract: Structural variants (SVs) are biologically important, yet their imputation from genotyping arrays remains less developed than that of single-nucleotide polymorphisms. Standard imputation tools are hidden Markov models that need the individual-level genotypes of the reference panel at every run. We formulate SV imputation as supervised learning from the surrounding short variants and implement it in SNP2SV. We trained one convolutional neural networ"
-        },
-        {
-          "title": "Australia pushed to lead 2006 Timor-Leste military operation, cabinet papers show",
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/australia-news/2027/jan/01/john-howard-australia-timor-leste-security-mission",
-          "published_at": "2026-12-31T13:05:51+00:00",
-          "summary": "Cabinet papers reveal Howard government lobbied the UN for Australia to lead military and policing operations during political crisis, despite opposition from Timor-Leste leaders Cabinet papers: Nick Minchin casts doubt on 9/11 attacks, saying there is ‘some dispute’ about Pentagon crash Revelation of Howard-Costello leadership ‘deal’ sparked huge cabinet row, former minister says Get our daily political email , free app or daily news podcast The Howard government lobbied the UN for Australia to"
-        },
-        {
-          "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
-          "published_at": "2026-12-31T23:20:27+00:00",
-          "summary": "However, the White House fell short of the president’s previous threat to double tariffs on Canadian auto imports ⁠ Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said on Thursday, reigniting a simmering trade war with Canada , but stopping short of the ⁠doubling of tariffs he ⁠had previously threatened. Canadian core ​automobile parts will face a 35% ad valorem tariff, and for Canadian passenger vehicles and core automobile p"
         }
       ]
     },
@@ -397,23 +334,37 @@
       "status": "Mẫu hình cần kiểm chứng",
       "reading": "Chỉ đáng nâng thành tín hiệu khi có văn bản hoặc số liệu gốc, phạm vi áp dụng và nhóm chịu tác động xác định được. Tin kinh doanh đơn lẻ chưa đủ để kết luận xu hướng kinh tế Việt Nam.",
       "falsifier": "Bác bỏ nếu không có văn bản/số liệu gốc hoặc nội dung không tạo thay đổi đáng kể với doanh nghiệp.",
-      "evidence_count": 2,
-      "source_count": 1,
-      "source_note": "Chỉ một nguồn xuất bản trong batch",
+      "evidence_count": 4,
+      "source_count": 2,
+      "source_note": "Có nhiều nguồn trong batch",
       "evidence": [
         {
-          "title": "Kinh doanh nhà hàng ở Mỹ gặp khó",
-          "source": "VnExpress Kinh doanh",
-          "url": "https://vnexpress.net/kinh-doanh-nha-hang-o-my-gap-kho-5162379.html",
-          "published_at": "2026-12-31T23:20:50+00:00",
-          "summary": "Lãi vay, chi phí đầu vào tăng cao trong khi thực khách thắt chặt chi tiêu khiến số vụ nộp đơn phá sản nhà hàng tại Mỹ nhiều kỷ lục từ 2018."
+          "title": "Bộ Chính trị yêu cầu phát triển con người từ trước khi sinh đến tuổi già",
+          "source": "VnExpress Thời sự",
+          "url": "https://vnexpress.net/bo-chinh-tri-yeu-cau-phat-trien-con-nguoi-tu-truoc-khi-sinh-den-tuoi-gia-5162693.html",
+          "published_at": "2027-01-01T14:02:23+00:00",
+          "summary": "Bộ Chính trị yêu cầu hoàn thiện chính sách phát triển con người xuyên suốt vòng đời, khắc phục khoảng trống, chồng chéo, nhất là ở những thời điểm chuyển tiếp giữa các giai đoạn."
         },
         {
-          "title": "Mỹ tăng thuế nhập khẩu ôtô từ Canada lên 35%",
+          "title": "MobiFone lãi kỷ lục sau khi về với Bộ Công an",
           "source": "VnExpress Kinh doanh",
-          "url": "https://vnexpress.net/my-tang-thue-nhap-khau-oto-tu-canada-len-35-5162519.html",
-          "published_at": "2027-01-01T00:16:43+00:00",
-          "summary": "Tổng thống Mỹ Donald Trump vừa nâng thuế nhập khẩu ôtô và linh kiện từ Canada lên 35%, cao hơn 10% so với trước đây."
+          "url": "https://vnexpress.net/mobifone-lai-ky-luc-sau-khi-ve-voi-bo-cong-an-5162788.html",
+          "published_at": "2027-01-02T04:31:39+00:00",
+          "summary": "Năm 2026, công ty mẹ MobiFone lãi trước thuế hơn 7.500 tỷ đồng - cao nhất từ khi thành lập và sau một năm về với Bộ Công an."
+        },
+        {
+          "title": "Nhiều cổ phiếu bất động sản mất một nửa thị giá năm 2026",
+          "source": "VnExpress Kinh doanh",
+          "url": "https://vnexpress.net/nhieu-co-phieu-bat-dong-san-mat-mot-nua-thi-gia-nam-2026-5162005.html",
+          "published_at": "2027-01-02T00:00:00+00:00",
+          "summary": "Trung vị cổ phiếu bất động sản nhà ở đã giảm khoảng 40% trong năm qua, do thanh khoản thị trường bất động sản đi xuống và lãi suất cao."
+        },
+        {
+          "title": "Năm mới, bạn hợp với kênh đầu tư nào?",
+          "source": "VnExpress Kinh doanh",
+          "url": "https://vnexpress.net/nam-moi-ban-hop-voi-kenh-dau-tu-nao-5161529.html",
+          "published_at": "2027-01-01T17:05:00+00:00",
+          "summary": "7 câu hỏi về thời gian, tài chính và phản ứng trước thua lỗ giúp bạn xác định nên tìm hiểu kênh đầu tư nào phù hợp cho năm mới."
         }
       ]
     }
@@ -422,9 +373,9 @@
     {
       "category": "ai",
       "domain": "AI & công nghệ",
-      "items": 38,
-      "usable": 38,
-      "sources": 6
+      "items": 39,
+      "usable": 39,
+      "sources": 5
     },
     {
       "category": "world",
@@ -438,7 +389,7 @@
       "domain": "Việt Nam",
       "items": 19,
       "usable": 19,
-      "sources": 4
+      "sources": 2
     },
     {
       "category": "water",
@@ -450,23 +401,23 @@
     {
       "category": "football",
       "domain": "Arsenal & Premier League",
-      "items": 14,
-      "usable": 14,
-      "sources": 3
+      "items": 21,
+      "usable": 21,
+      "sources": 4
     },
     {
       "category": "books",
       "domain": "Sách",
-      "items": 3,
-      "usable": 3,
-      "sources": 3
+      "items": 1,
+      "usable": 1,
+      "sources": 1
     },
     {
       "category": "creator",
       "domain": "Sáng tạo nội dung",
-      "items": 9,
-      "usable": 9,
-      "sources": 3
+      "items": 4,
+      "usable": 4,
+      "sources": 2
     },
     {
       "category": "trends",
@@ -478,77 +429,80 @@
   ],
   "links": [
     {
-      "a": "Australia pushed to lead 2006 Timor-Leste military operation, cabinet papers show",
-      "b": "Show HN: AgentHire – 119 skills your AI agent can buy per call with USDC (x402)",
+      "a": "AI Has Dehumanized Me",
+      "b": "Australia pushed to lead 2006 Timor-Leste military operation, cabinet papers show",
       "terms": [
-        "free",
-        "show",
-        "there"
-      ],
-      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
-    },
-    {
-      "a": "Australia pushed to lead 2006 Timor-Leste military operation, cabinet papers show",
-      "b": "I saw this trend and figured it was only fitting that I use a pretend cake from my preschool classroom. Looking back at 2026, I experienced some of the biggest blessings of my life, but it was also one of my hardest years emotionally. I’m still adjusting to life outsid - TikTok",
-      "terms": [
-        "some",
+        "government",
+        "months",
+        "than",
         "years"
       ],
       "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
     },
     {
-      "a": "Tell HN: An AI impersonating a human (Sara), cost me my flight and lied",
-      "b": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+      "a": "AI Has Dehumanized Me",
+      "b": "After 30 years, is the ANC’s domination of South African politics fading?",
       "terms": [
-        "part",
-        "short"
+        "changes",
+        "make",
+        "year",
+        "years"
       ],
       "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
     },
     {
-      "a": "Show HN: AgentHire – 119 skills your AI agent can buy per call with USDC (x402)",
+      "a": "AI Has Dehumanized Me",
+      "b": "Stewart Brand, creator of the Whole Earth Catalog, co-founder of the online community the WELL, and an early champion of PCs and the internet, died at age 88 (Robert D. McFadden / New York Times) (Visit Techmeme dot com for the link and full context!) - X",
+      "terms": [
+        "early",
+        "internet"
+      ],
+      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
+    },
+    {
+      "a": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+      "b": "Chemist Warehouse says customer data stolen in cyber-attack as it shuts down website",
+      "terms": [
+        "data",
+        "personal",
+        "records",
+        "those"
+      ],
+      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
+    },
+    {
+      "a": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+      "b": "After 30 years, is the ANC’s domination of South African politics fading?",
+      "terms": [
+        "people",
+        "state"
+      ],
+      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
+    },
+    {
+      "a": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+      "b": "Can wealth and power protect someone from Shani Deva? Does status, wealth or power change the consequences of one’s karma? A thread on Shani Bhagwan, the divine association with karma, discipline and justice. A thread! 👇 - X",
+      "terms": [
+        "change",
+        "protect"
+      ],
+      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
+    },
+    {
+      "a": "Frozen Reflexes and Episodic Subgoals: Zero-Shot Hierarchical Control with a Compact JEPA",
       "b": "Chemist Warehouse says customer data stolen in cyber-attack as it shuts down website",
       "terms": [
         "free",
-        "payment"
+        "small"
       ],
       "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
     },
     {
-      "a": "Show HN: AgentHire – 119 skills your AI agent can buy per call with USDC (x402)",
-      "b": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+      "a": "Frozen Reflexes and Episodic Subgoals: Zero-Shot Hierarchical Control with a Compact JEPA",
+      "b": "After 30 years, is the ANC’s domination of South African politics fading?",
       "terms": [
-        "only",
-        "part",
-        "under"
-      ],
-      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
-    },
-    {
-      "a": "Show HN: AgentHire – 119 skills your AI agent can buy per call with USDC (x402)",
-      "b": "Grok 5 is insanely good at 3D stuff. On max reasoning (plus telling it to use as many subagents as possible) it will grind and hit a level of detail/quality I've yet to see from anything else It's \"base\" outputs (a single medium thread) aren't nearly this good, but it has - X",
-      "terms": [
-        "base",
-        "plus"
-      ],
-      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
-    },
-    {
-      "a": "Show HN: AgentHire – 119 skills your AI agent can buy per call with USDC (x402)",
-      "b": "I saw this trend and figured it was only fitting that I use a pretend cake from my preschool classroom. Looking back at 2026, I experienced some of the biggest blessings of my life, but it was also one of my hardest years emotionally. I’m still adjusting to life outsid - TikTok",
-      "terms": [
-        "hardest",
-        "only"
-      ],
-      "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
-    },
-    {
-      "a": "Show HN: AgentHire – 119 skills your AI agent can buy per call with USDC (x402)",
-      "b": "Arsenal files: Dowman ALREADY set for new contract talks after £70k-a-week deal - The Sun",
-      "terms": [
-        "contract",
-        "professional",
-        "signs"
+        "local",
+        "world"
       ],
       "note": "Trùng từ khóa là mối liên hệ cần kiểm chứng, không chứng minh quan hệ nhân quả."
     }
@@ -558,6 +512,11 @@
       "domain": "Nước & năng lượng",
       "status": "Thiếu dữ liệu",
       "note": "Chỉ 0 mục có tóm tắt dùng được; không tạo kết luận mạnh."
+    },
+    {
+      "domain": "Sách",
+      "status": "Thiếu dữ liệu",
+      "note": "Chỉ 1 mục có tóm tắt dùng được; không tạo kết luận mạnh."
     },
     {
       "domain": "Google Trends",
